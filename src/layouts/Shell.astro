@@ -7,14 +7,16 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const rawPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const path = base && rawPath.startsWith(base) ? (rawPath.slice(base.length) || '/') : rawPath;
 
 const links = [
-  { label: 'Overview', href: '/' },
-  { label: 'In-Car', href: '/in-car' },
-  { label: 'MK2 Body Cam', href: '/body-camera' },
-  { label: 'Command', href: '/command' },
-  { label: 'Storage', href: '/storage' },
+  { label: 'Overview', href: `${base}/`, key: '/' },
+  { label: 'In-Car', href: `${base}/in-car/`, key: '/in-car' },
+  { label: 'MK2 Body Cam', href: `${base}/body-camera/`, key: '/body-camera' },
+  { label: 'Command', href: `${base}/command/`, key: '/command' },
+  { label: 'Storage', href: `${base}/storage/`, key: '/storage' },
 ];
 ---
 
@@ -26,27 +28,31 @@ const links = [
     <meta name="theme-color" content="#05080d" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="icon" href="/favicon.ico" sizes="48x48" />
-    <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preload" href="/fonts/barlow-600.ttf" as="font" type="font/ttf" crossorigin />
-    <link rel="preload" href="/fonts/barlow-400.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="icon" href={`${base}/favicon.ico`} sizes="48x48" />
+    <link rel="icon" href={`${base}/icon.svg`} type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
+    <link rel="preload" href={`${base}/fonts/barlow-600.ttf`} as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href={`${base}/fonts/barlow-400.ttf`} as="font" type="font/ttf" crossorigin />
+    <style set:html={`
+      @font-face { font-family: Barlow; src: url('${base}/fonts/barlow-400.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+      @font-face { font-family: Barlow; src: url('${base}/fonts/barlow-600.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+    `}></style>
   </head>
   <body>
     <header class="topbar">
-      <a class="brand-link" href="/" aria-label="10-8 Video home">
-        <img src="/brand/10-8-white.svg" width="152" height="45" alt="10-8 Video" />
+      <a class="brand-link" href={`${base}/`} aria-label="10-8 Video home">
+        <img src={`${base}/brand/10-8-white.svg`} width="152" height="45" alt="10-8 Video" />
       </a>
 
       <nav class="nav-pill" aria-label="Primary">
         {links.map((item) => (
-          <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>
+          <a href={item.href} aria-current={path === item.key ? 'page' : undefined}>
             {item.label}
           </a>
         ))}
       </nav>
 
-      <a class="topbar-cta" href="/quote">Request a Quote <span aria-hidden="true">↗</span></a>
+      <a class="topbar-cta" href={`${base}/quote/`}>Request a Quote <span aria-hidden="true">↗</span></a>
 
       <button class="menu-btn" type="button" id="open-menu" aria-expanded="false" aria-controls="mobile-drawer">
         Menu
@@ -55,13 +61,13 @@ const links = [
 
     <div class="mobile-drawer" id="mobile-drawer" hidden>
       <div class="mobile-drawer-head">
-        <img src="/brand/10-8-white.svg" width="132" height="39" alt="10-8 Video" />
+        <img src={`${base}/brand/10-8-white.svg`} width="132" height="39" alt="10-8 Video" />
         <button class="menu-btn" style="display:inline-flex" type="button" id="close-menu">Close ×</button>
       </div>
       {links.map((item) => (
-        <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>{item.label}</a>
+        <a href={item.href} aria-current={path === item.key ? 'page' : undefined}>{item.label}</a>
       ))}
-      <a href="/quote" aria-current={path === '/quote' ? 'page' : undefined}>Request a Quote ↗</a>
+      <a href={`${base}/quote/`} aria-current={path === '/quote' ? 'page' : undefined}>Request a Quote ↗</a>
     </div>
 
     <main id="main">
@@ -72,7 +78,7 @@ const links = [
       <div class="wrap">
         <div class="footer-grid">
           <div class="footer-brand">
-            <img src="/brand/10-8-white.svg" width="140" height="41" alt="10-8 Video" />
+            <img src={`${base}/brand/10-8-white.svg`} width="140" height="41" alt="10-8 Video" />
             <p>
               Agency-owned in-car video, body cameras, and on-premise evidence systems built in
               Tennessee since 2008.
@@ -82,18 +88,18 @@ const links = [
           <div class="footer-col">
             <h4>Hardware</h4>
             <ul>
-              <li><a href="/in-car">Arsenal In-Car Video</a></li>
-              <li><a href="/body-camera">Arsenal MK2 Body Camera</a></li>
-              <li><a href="/storage">Agency Storage Server</a></li>
+              <li><a href={`${base}/in-car/`}>Arsenal In-Car Video</a></li>
+              <li><a href={`${base}/body-camera/`}>Arsenal MK2 Body Camera</a></li>
+              <li><a href={`${base}/storage/`}>Agency Storage Server</a></li>
             </ul>
           </div>
 
           <div class="footer-col">
             <h4>Platform</h4>
             <ul>
-              <li><a href="/command">Arsenal Command Software</a></li>
-              <li><a href="/#pricing">Ownership &amp; Pro Pricing</a></li>
-              <li><a href="/quote">Request a Department Quote</a></li>
+              <li><a href={`${base}/command/`}>Arsenal Command Software</a></li>
+              <li><a href={`${base}/#pricing`}>Ownership &amp; Pro Pricing</a></li>
+              <li><a href={`${base}/quote/`}>Request a Department Quote</a></li>
             </ul>
           </div>
 

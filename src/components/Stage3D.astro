@@ -16,10 +16,12 @@ interface Props {
 }
 
 const { id = 'stage3d', items } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const viewerUrl = `${base}/vendor/model-viewer-4.1.0.min.js`;
 const first = items[0];
 ---
 
-<div class="stage3d" data-stage3d id={id} data-items={JSON.stringify(items)}>
+<div class="stage3d" data-stage3d id={id} data-viewer-url={viewerUrl} data-items={JSON.stringify(items)}>
   <div class="stage3d__list" role="group" aria-label="Select hardware model">
     {items.map((item, idx) => (
       <button
@@ -68,12 +70,12 @@ const first = items[0];
 
 <script is:inline>
   (function () {
-    var VIEWER_URL = '/vendor/model-viewer-4.1.0.min.js';
     var loaderPromise = null;
 
     document.querySelectorAll('[data-stage3d]').forEach(function (root) {
       if (root.dataset.wired) return;
       root.dataset.wired = '1';
+      var VIEWER_URL = root.dataset.viewerUrl || '/vendor/model-viewer-4.1.0.min.js';
 
       var items = JSON.parse(root.dataset.items || '[]');
       var byId = {};

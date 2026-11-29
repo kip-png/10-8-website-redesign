@@ -3,8 +3,7 @@
    Bespoke dark hardware showcase. Zero legacy light-theme DNA.
    ========================================================================== */
 
-@font-face { font-family: Barlow; src: url('/fonts/barlow-400.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: Barlow; src: url('/fonts/barlow-600.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+/* Fonts loaded in Shell.astro with BASE_URL */
 
 :root {
   --bg: #05080d;
