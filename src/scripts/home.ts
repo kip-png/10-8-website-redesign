@@ -13,12 +13,12 @@ const VIEWER_MODULE_URL = '/vendor/model-viewer-4.1.0.min.js';
 type Product = { name: string; file: string; text: string; poster: string; link: string };
 
 const PRODUCTS: Record<string, Product> = {
-  dvr: { name: 'In-car DVR', file: 'in-car-dvr', text: 'Multi-channel HD. Solid-state recording. Automatic Wi-Fi offload.', poster: 'in-car-dvr-hero.webp', link: '/products/arsenal-in-car' },
-  body: { name: 'Arsenal MK2', file: 'body-camera', text: '1080p recording. Hot-swappable power. With the officer.', poster: 'body-camera-hero.webp', link: '/products/arsenal-mk2-body-camera' },
-  front: { name: 'Front camera', file: 'front-camera', text: 'The forward view. Part of the Arsenal in-car system.', poster: 'front-camera-hero.webp', link: '/products/arsenal-in-car' },
-  rear: { name: 'Rear IR camera', file: 'rear-camera-ir', text: 'An additional view. Part of the Arsenal in-car system.', poster: 'rear-camera-ir-hero.webp', link: '/products/arsenal-in-car' },
-  mirror: { name: 'Mirror monitor', file: 'mirror-monitor', text: 'The in-vehicle display. Built into the mirror form.', poster: 'mirror-monitor-hero.webp', link: '/products/arsenal-in-car' },
-  charger: { name: 'Body-camera charger', file: 'body-camera-charger', text: 'Dock the camera. Get ready for the next shift.', poster: 'body-camera-charger-hero.webp', link: '/products/arsenal-mk2-body-camera' },
+  dvr: { name: 'In-car DVR', file: 'in-car-dvr', text: 'Multi-channel HD recording on solid-state storage with automatic Wi-Fi offload back to the station.', poster: 'in-car-dvr-hero.webp', link: '/products/arsenal-in-car' },
+  body: { name: 'Arsenal MK2', file: 'body-camera', text: 'Full-shift 1080p body camera with hot-swappable battery power and weather-sealed housing.', poster: 'body-camera-hero.webp', link: '/products/arsenal-mk2-body-camera' },
+  front: { name: 'Front camera', file: 'front-camera', text: 'Low-profile forward windshield camera engineered for crisp daytime and night patrol capture.', poster: 'front-camera-hero.webp', link: '/products/arsenal-in-car' },
+  rear: { name: 'Rear IR camera', file: 'rear-camera-ir', text: 'Wide-angle infrared backseat camera that captures clear cabin footage in zero ambient light.', poster: 'rear-camera-ir-hero.webp', link: '/products/arsenal-in-car' },
+  mirror: { name: 'Mirror monitor', file: 'mirror-monitor', text: 'Integrated rearview mirror display for live camera status and quick playback without cluttering the dash.', poster: 'mirror-monitor-hero.webp', link: '/products/arsenal-in-car' },
+  charger: { name: 'Body-camera charger', file: 'body-camera-charger', text: 'Drop-in shift dock that recharges the MK2 and preps it for the next watch without fuss.', poster: 'body-camera-charger-hero.webp', link: '/products/arsenal-mk2-body-camera' },
 };
 
 (() => {

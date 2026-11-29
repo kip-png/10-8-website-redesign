@@ -2,44 +2,41 @@
 route: "/support/faqs"
 kind: faq
 title: "Frequently Asked Questions"
-description: "Find answers to common questions about 10-8 Video Arsenal in-car video systems, body cameras, installation, features, and technical support."
-words: 274
+description: "Straight answers to common questions about 10-8 Video Arsenal in-car systems, MK2 body cameras, local storage, pricing, and technical support."
 ---
 
-Common questions and answers about the Arsenal ecosystem. Find solutions to your technical inquiries.
+Straight answers on Arsenal hardware, evidence management, pricing, and field troubleshooting.
 
-## General Questions
+## Ownership and Pricing
 
-### Q: Are there really zero monthly subscription fees?
+### Q: Are there really no mandatory monthly fees?
 
-A: Yes, for the software that runs the hardware you bought. 10-8 Video operates on a hardware-ownership model: once you purchase the equipment you own it, and everything required to capture, store, review and export evidence is included with no per-officer monthly fee and no storage "tax." Optional Pro workflow features are sold separately as a package for agencies that want them, and declining that package never disables the system you already own.
+A: Yes. You purchase the hardware outright, and core Arsenal Command software (ingest, tagging, search, playback, audit logs, and export) is included at no monthly fee. Optional Arsenal Command Pro features like multi-machine workflows, wireless offload, integrated redaction, and secure sharing are available as an optional package, and declining or cancelling Pro never locks you out of your cameras or evidence.
 
-### Q: How do I manage my evidence?
+### Q: How does our department manage and offload video?
 
-A: Our systems allow for local download via USB, SD card, or automated Wi-Fi offload to your department's local server.
+A: Footage offloads locally via USB, charging dock, SD card, or automatic station Wi-Fi directly to your agency-controlled Arsenal Storage Server.
 
 ## Arsenal In-Car Video Systems
 
-### Q: My monitor shows a blue screen or "No Signal." What do I do?
+### Q: My monitor shows a blue screen or "No Signal." What should I check first?
 
-A: This is usually a cable seating issue. Ensure the round 4-pin aviation connector is fully tightened on the back of the DVR and that the camera power lead is secure.
+A: Start with the physical cable connection. Confirm the round 4-pin aviation connector on the back of the MDVR is fully seated and tightened, and verify the camera power lead is secure.
 
-### Q: How do I sync the time zone on my DVR?
+### Q: How do I set or sync the time zone on the DVR?
 
-A: Access the Menu > System Settings > Time/Date. Ensure 'GPS Sync' is enabled for automatic updates, or manually set the offset (e.g., -6 for Central Time).
+A: Open Menu > System Settings > Time/Date. Enable GPS Sync for automatic clock updates, or set your local UTC offset manually (for example, -6 for Central Standard Time).
 
-### Q: Does the system record when the vehicle is off?
+### Q: Does the in-car system keep recording after the ignition is turned off?
 
-A: Yes, the Arsenal system features a programmable delay-shutoff, allowing the system to continue recording for a set duration after the ignition is turned off.
+A: Yes. The Arsenal MDVR includes a programmable delay-shutoff timer so recording continues cleanly for your configured window after the patrol car is shut down.
 
 ## Arsenal MK2 Body Cameras
 
-### Q: How long does the battery last on the MK2?
+### Q: How long does the Arsenal MK2 battery last on shift?
 
-A: The MK2 is designed for a full 12-hour shift of standby time and up to 10 hours of continuous HD recording.
+A: The MK2 is built for a full 12-hour patrol shift with up to 10+ hours of continuous HD recording, and its hot-swappable battery lets officers swap in fresh power in seconds without downtime.
 
-### Q: How do I assign a camera to a specific officer?
+### Q: How do I assign a body camera to a specific officer?
 
-A: Use the 10-8 Evidence Management software. Connect the camera via USB, select 'Device Settings,' and enter the Officer Name/ID.
-
-Still need help?
+A: Connect the camera via USB in Arsenal Command, open Device Settings, and enter the officer name and badge or unit ID.

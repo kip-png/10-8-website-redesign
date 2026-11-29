@@ -2,79 +2,58 @@
 route: "/compare/axon-alternative-for-small-agencies"
 kind: comparison
 title: "10-8 Video vs. Axon for Smaller Agencies"
-description: "A fair comparison of 10-8 Video and Axon for small and mid-sized police agencies, covering evidence storage, recurring costs, ecosystem depth, body cameras, in-car video, support, and best fit."
-words: 851
+description: "A candid comparison of 10-8 Video and Axon for small and mid-sized police departments covering ownership, storage, recurring costs, support, and best fit."
 ---
 
-Operating-Model Comparison
+No single vendor is right for every police department. Comparing 10-8 Video and Axon comes down to choosing between two genuinely different operating models: outright hardware ownership with local agency control, or a broad cloud-connected public-safety platform.
 
-This is not a claim that one vendor is best for every department. It compares two different approaches: a focused ownership and on-premises model from 10-8 Video, and Axon's broad connected public-safety ecosystem.
+## When 10-8 Video Is the Better Fit
 
-10-8 Video is strongest when
+- Your agency wants on-premise, agency-controlled evidence storage.
+- Mandatory multi-year per-officer cloud subscriptions do not fit your budget.
+- You want a focused, dependable in-car, body-camera, and evidence workflow without enterprise bloat.
+- Direct U.S. support from a smaller law-enforcement-owned team matters to your staff.
+- You prefer capital purchasing and grant-friendly ownership over perpetual leases.
 
-## Ownership and Local Control Matter Most
+## When Axon Is the Better Fit
 
-- ✓The agency wants on-premises, agency-controlled evidence storage.
-- ✓A mandatory monthly cloud-storage contract is not acceptable.
-- ✓The department prefers a focused camera and evidence workflow.
-- ✓Direct support and a smaller-vendor relationship are priorities.
-- ✓The purchasing model favors capital ownership and predictable expansion.
+- Your agency wants cameras tightly bundled with TASER devices, records, mobile ALPR, and real-time operations.
+- Cloud-first multi-agency collaboration and livestreaming are core requirements.
+- You want to consolidate multiple software platforms under one enterprise contract.
+- Your department has the recurring annual budget to sustain multi-year enterprise renewals.
 
-Axon is strongest when
-
-## A Broad Connected Ecosystem Matters Most
-
-- ✓The agency wants cameras tightly connected to a larger public-safety platform.
-- ✓Cloud collaboration, real-time services, mobile ALPR, and advanced integrations are priorities.
-- ✓The department wants to consolidate multiple applications with a major enterprise provider.
-- ✓The agency has the budget and personnel to manage a broader platform deployment.
-- ✓The procurement decision values ecosystem depth over a narrowly focused camera solution.
-
-## Side-by-Side Comparison
+## Side-by-Side Operating Model
 
 | Decision Area | 10-8 Video | Axon |
 | --- | --- | --- |
-| Primary operating model | Agency purchases equipment with no mandatory monthly cloud-storage contract. | Connected public-safety ecosystem built around Axon devices, Axon Evidence services, and optional integrated applications. |
-| Evidence management | Agency-controlled on-premises evidence storage is a central deployment option. | Axon Evidence is a cloud-based digital evidence platform; Axon documentation also references Axon Evidence Local for supported camera workflows. |
-| Body-camera emphasis | Arsenal MK2 emphasizes hot-swappable batteries, built-in field review, remote-activation options, and agency-controlled storage. | Axon Body 4 emphasizes full-shift battery life, a wide field of view, optional POV capability, connectivity, livestreaming, and integration with the Axon ecosystem. |
-| In-car video emphasis | Arsenal supports multi-camera synchronized recording, automatic activation, officer audio, local evidence workflow, and ownership without a mandatory storage subscription. | Axon Fleet 3 emphasizes integrated in-car video, LTE or Wi-Fi transfer, mobile ALPR, real-time awareness, and Axon Evidence integration. |
-| Recurring charges | No mandatory monthly cloud-storage fee. Agencies still budget for maintenance, connectivity, batteries, repairs, storage growth, and replacement equipment. | Pricing and contract terms are quote-based and vary by package. Agencies should identify all recurring software, storage, connectivity, support, refresh, and renewal obligations in the proposal. |
-| Ecosystem breadth | Focused product line for in-car video, body cameras, and agency-controlled evidence management. | Broad ecosystem that can include cameras, TASER devices, evidence, records, real-time operations, ALPR, redaction, and AI-assisted tools. |
-| Support model | Direct U.S.-based support from a smaller law-enforcement-focused company. | Enterprise vendor with broader implementation, partner, platform, and support resources. |
-| Likely best fit | Agencies prioritizing ownership, local control, simpler deployment, direct relationships, and predictable capital purchasing. | Agencies prioritizing a large connected ecosystem, cloud-based collaboration, advanced integrations, real-time services, and consolidated enterprise tools. |
+| Purchasing model | Outright hardware purchase with core software included and no mandatory cloud contract. | Quote-based enterprise ecosystem pairing devices with Axon Evidence subscriptions. |
+| Evidence storage | Agency-owned on-premise storage server under local retention and access policies. | Cloud-based Axon Evidence primary; local options exist for specific workflows. |
+| Body camera | Arsenal MK2: hot-swappable battery, built-in screen, Fight Mode slider, remote trigger. | Axon Body 4: full-shift battery, wide FOV, livestreaming, ecosystem integration. |
+| In-car video | Arsenal MDVR: 2 to 4 channels 1080p, 8 auto-triggers, standard Wi-Fi offload. | Axon Fleet 3: integrated in-car video, LTE/Wi-Fi transfer, ALPR options. |
+| Recurring cost | Zero mandatory monthly fees for core software; optional Pro tier ($32 to $35/officer/mo). | Multi-year subscription tiers covering software, cloud storage, and refresh cycles. |
+| Support model | Direct U.S. support from our Tennessee headquarters. | Large enterprise support and implementation organization. |
 
-Anonymized Bid Evidence
+## What Reviewed Bids Show
 
-## What Recent Axon Bids Have Shown 10-8 Video
+Written Axon proposals reviewed by 10-8 Video as of July 2026 have commonly run around **$150 per officer per month** for body-camera and cloud bundles and around **$11,000 per vehicle** for in-car packages. Those figures are illustrative only and not Axon's published price list; every agency should compare current written proposals side by side across a full five-year window.
 
-Written Axon bids reviewed by 10-8 Video have included approximately **$150 per officer per month*** for the body-camera/cloud component and approximately **$11,000 per vehicle*** for the in-car component.
+## Five Tests to Require From Every Vendor
 
-*Illustrative pricing is based on written Axon bids reviewed by 10-8 Video as of July 2026. It is not Axon's published price list or guaranteed current pricing. Actual pricing may vary by agency size, equipment configuration, storage, services, discounts, contract term, and bid date. Agencies should rely on a current written Axon proposal for final comparison.
+Before signing any purchase order, ask both vendors to demonstrate:
 
-## Require Both Vendors to Demonstrate
+1. A full shift from activation through offload, tagging, retention, redaction, and prosecutor export.
+2. Behavior during weak internet connectivity, power loss, or station maintenance.
+3. Day-to-day clerk workload for legal holds, public-records requests, and audit reviews.
+4. Every cost across years one through five, including renewals, storage overages, and exit terms.
+5. Replacement turnaround time, warranty coverage, and who answers the phone when something breaks.
 
-- ✓A complete shift from activation through transfer, review, classification, retention, export, and prosecutor delivery
-- ✓Operation during weak connectivity, network interruption, power loss, server maintenance, and equipment failure
-- ✓Actual administrator workload for users, devices, storage, legal holds, public records, redaction, and audit review
-- ✓Every cost in years one through five, plus renewal, expansion, refresh, migration, and end-of-term obligations
-- ✓The support escalation path, replacement process, response expectations, training, and software-update policy
+## Common Comparison Questions
 
-## Use a Weighted Evaluation
+### Is 10-8 Video trying to replace every Axon product?
+No. 10-8 Video focuses specifically on patrol in-car video, body cameras, and agency-controlled evidence management. If you need TASER integration, CAD/RMS, or real-time drone operations under one roof, Axon offers a wider suite.
 
-Do not let a single feature or a single five-year number decide the procurement. Score evidence workflow, officer usability, reliability, security, retention, sharing, support, implementation risk, total cost, contract flexibility, and long-term exit options.
+### Is on-premise storage always cheaper than cloud?
+Over five years, agency-owned storage typically avoids major recurring subscription fees, though your department takes responsibility for basic local backups, UPS protection, and periodic drive upgrades.
 
-A small agency with limited IT staff may value a hosted ecosystem. Another small agency may have capable local IT and strongly prefer evidence ownership. Both can be rational decisions.
-
-## Official Axon Sources Used
-
-## Frequently Asked Questions
-
-No. 10-8 Video is a focused alternative for in-car video, body-worn cameras, and agency-controlled evidence storage. Axon offers a much broader ecosystem that can include additional devices, cloud services, records, real-time operations, and AI-assisted applications.
-
-That depends on the actual agency configuration and vendor proposals. Compare the same camera count, vehicle count, storage, retention, connectivity, installation, training, support, replacement cycle, contract term, and migration obligations.
-
-Axon Evidence is presented as a cloud-based platform, and Axon Fleet 3 documentation describes integration with Axon Evidence. Axon camera documentation also references Axon Evidence Local. Agencies should confirm the exact deployment and licensing terms in writing.
-
-No. On-premises storage offers direct agency control and can reduce mandatory recurring storage fees, but the agency assumes more responsibility for infrastructure, backup, security, capacity, recovery, and IT operations.
-
-Start with operational requirements and evidence workflow, then compare total cost and risk. The right answer depends on staff, IT capability, retention, integrations, prosecutor workflow, connectivity, support expectations, and budget structure.
+### How should a small agency choose?
+Start with your actual patrol workflow and local IT comfort, then compare five-year total cost and contract exit freedom. Need an itemized 10-8 quote to benchmark against? [Request one here](/order).

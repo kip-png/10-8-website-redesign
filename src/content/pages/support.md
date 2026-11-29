@@ -1,63 +1,22 @@
 ---
 route: "/support"
 kind: hub
-title: "Mission Critical Support"
-description: "Access 10-8 Video technical support, product manuals, firmware downloads, and warranty request forms. We support our systems for the long haul."
-words: 273
+title: "Direct U.S. Support"
+description: "Direct technical support from Fayetteville, Tennessee, plus manuals, how-to guides, firmware downloads, and fast warranty parts replacement for 10-8 Video agencies."
 ---
 
-Direct deputy-to-deputy support from our **US-based team**. Speak with technicians who understand US law enforcement needs and legal requirements. We prioritize your uptime by shipping replacements within 1 business day.
+When a patrol car or evidence station needs help, you talk directly to technicians in Fayetteville, Tennessee who know police fleets and courtroom deadlines. No offshore call centers, no endless ticket queues, and fast replacement parts shipping when hardware needs service.
 
-### Direct Line
+- **Direct Phone:** [1-931-297-2292](tel:19312972292) or toll-free [888-788-1048](tel:18887881048) (Monday to Friday, 8 AM to 5 PM CST)
+- **Fast Warranty Parts:** Submit a [warranty request](/support/warranty-form) with your serial number; most replacement parts ship within one business day.
+- **Self-Service Resources:** Browse [FAQs](/support/faqs), [how-to installation guides](/support/how-to), [technical manuals](/support/manuals), and [firmware downloads](/downloads).
 
-### Remote Support
+## Drafting an RFP? Ask These Three Questions First
 
-### Manuals
+Before locking your agency into a multi-year bid, put three plain questions in every vendor RFP:
 
-### How-To Videos
+1. **Evidence Ownership:** Does the agency keep physical ownership and permanent access to its recordings if we stop paying recurring fees?
+2. **Firmware and Core Updates:** Are firmware patches and core playback/export updates included for the life of the hardware, or gated behind an active subscription?
+3. **True Five-Year Total:** What is the complete five-year outlay including hardware, storage growth, licensing renewals, and data export fees if we ever switch vendors?
 
-### Software
-
-## Warranty Replacement
-
-No RMA required. Shipments finalized within 24 hours.
-
-## The Cloud Tax Reclaim Tool
-
-Calculate how much your department saves by eliminating subscription fees. Learn more about [why no contracts matter](/why-no-contracts) and how [10-8 Video eliminates hidden costs](/about). Read about [data ownership](/why-no-contracts) and [on-premise storage solutions](/products/arsenal-storage-server).
-
-Monthly cloud tax: $150 per officer
-
-Axon price per vehicle: $11,000
-
-## Drafting an RFP? Ask these 3 questions first:
-
-### 1. Data Ownership
-
-Does the agency maintain 100% physical ownership and control of the evidence, or is it subject to third-party cloud access and recurring fees?
-
-### 2. Firmware Integrity
-
-Are firmware updates and system patches included for the life of the product, or are they tied to a subscription?
-
-### 3. The 'Cloud Tax'
-
-What is the guaranteed 5-year cost inclusive of all storage and licensing?
-
-Get our full list of 10 RFP questions in the [Procurement & Risk Summary (PDF)](/downloads/10-8-procurement-and-risk-mitigation-summary.pdf).
-
-Our procurement guide includes ready-made RFP questions. When comparing vendors, ask: "Is firmware provided at no additional cost for the life of the product?" and "Does the agency maintain 100% physical ownership of the evidence storage?"
-
-## Downloads
-
-### Free Agency Resource Bundle
-
-Get the 2026 Operational Guide PLUS our ROI Briefing on how body cameras reduce complaints by 87.5% and save $4,000 per officer.
-
-We respect your privacy. No spam, just judicial-grade intelligence.
-
-![Arsenal Brochure](/uploads/brochure-preview.jpg)
-
-Technical Deployment Guide
-
-Product Brochure
+Download our ready-to-use checklist in the [Procurement & Risk Summary (PDF)](/downloads/10-8-procurement-and-risk-mitigation-summary.pdf) or review our [camera system evaluation checklist](/resources/camera-system-evaluation-checklist).

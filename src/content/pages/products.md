@@ -1,101 +1,58 @@
 ---
 route: "/products"
 kind: prose
-title: "The Arsenal Ecosystem"
-description: "Explore our full lineup of judicial-grade evidence solutions, from Arsenal in-car systems to rugged body cameras. High performance, zero monthly fees."
-words: 424
+title: "Arsenal Hardware Lineup"
+description: "Police in-car video, MK2 body cameras, and on-premise storage servers built for agency ownership with core software included and zero mandatory monthly fees."
 ---
 
-"Everything you need to outfit your department — from in-car cameras to body cameras to storage. No contracts. No monthly fees."
-
-### In-Car 
-Video Systems
-
-### Body‑Worn 
-Cameras
-
-### Evidence 
-Storage Servers
+Everything your department needs to record patrol, wear on shift, and archive under your own roof. Buy the hardware outright, run the core software at no monthly fee, and skip five-year cloud leases.
 
 ## Built for Patrol. Priced for Real Budgets.
 
-Reliable systems designed to keep your agency in control — without subscription lock‑in.
+Every piece of the Arsenal lineup is engineered to work as one system without forcing your agency into per-officer cloud subscriptions just to keep cameras recording.
 
-### Court‑Ready Evidence
+### Court-Ready Evidence Integrity
+Bit-for-bit hash verification, AES-256 encryption, and unbroken chain-of-custody tracking from the moment a recording starts to the moment you hand an export to a prosecutor.
 
-Workflows designed for real-world evidence handling and confident, bit-for-bit exports.
+### Fast Rollout, Low Training Overhead
+Interfaces and physical controls designed for officers and evidence clerks, not IT consultants. Less time troubleshooting gear means more time on patrol.
 
-### Fast Deploy, Simple Training
+### Outright Hardware Ownership
+Cameras, vehicle recorders, and storage servers belong to your agency from day one. Your recordings stay on your hardware, governed by your retention policy.
 
-Straightforward for officers and admins — less time learning, more time serving.
+### Direct U.S. Technical Support
+When something needs attention, you talk to technicians in Tennessee who know police fleets and small-agency budgets firsthand.
 
-### Ownership Model
+## Arsenal In-Car Video System
 
-Avoid vendor lock‑in. Own the equipment and keep your agency data under your roof.
+Multi-channel 1080p recording on rugged solid-state storage with automatic Wi-Fi offload back to the station.
 
-### Low‑Light Clarity
+- Up to 4 synchronized channels of 1080p HD audio and video
+- Built-in Wi-Fi automatic offload standard on every unit
+- Solid-state reliability with zero moving parts inside the recorder
+- 60-second pre-event buffer and 8 automatic vehicle triggers
 
-Hardware focused on strong performance in the dark conditions patrol actually faces.
-
-### Storage That Fits You
-
-From on‑prem storage to flexible offload workflows — choose what fits your policy.
-
-### US‑Based Support
-
-Direct-line support that understands law enforcement realities and small‑agency constraints.
-
-IN‑CAR CAMERAS
-
-## Arsenal In‑Car Video System
-
-Multi-channel audio/video capture with automatic Wi‑Fi offload and a reliability‑first, solid‑state design.
-
-### Technical Highlights
-
-- ▶ Up to 4 channels of simultaneous audio & video recording
-- ▶ Built‑in Wi‑Fi with automatic offload (standard)
-- ▶ Zero‑moving‑parts reliability (solid‑state design)
-- ▶ Expandable storage options based on agency requirements
-
-### Why agencies choose it
-
-Built for the long haul: dependable recording, practical installation, and workflows that reduce administrative friction and judicial risk. [Installation guides](/support/how-to) and [technical docs](/support/manuals) available.
-
-Founded & operated by Law Enforcement Professionals.
-
-BODY CAMERAS
+Read the full specs on the [Arsenal In-Car Video System](/products/arsenal-in-car), or explore [multi-camera vehicle configurations](/products/multi-camera-coverage). [Installation guides](/support/how-to) and [manuals](/support/manuals) are available anytime.
 
 ## Arsenal MK2 Body Camera
 
-A contract‑free alternative with officer-ready workflows — built for high-stress reliability in the field.
+A full-shift body camera built for harsh weather, low light, and fast calls without locking your department into recurring cloud bills.
 
-### MK2 Highlights
+- 12+ hour shift runtime with hot-swappable battery power
+- Physical Fight Mode activation slider built for high-stress stops
+- Automatic remote activation from your patrol lights or 10-8 in-car system
+- Built-in screen for instant field review with no phone app required
+- Lifetime firmware and core software updates included
 
-- ▶ Hot‑swappable power for long shifts and remote activation
-- ▶ Proprietary "Fight Mode" physical activation slider
-- ▶ Stabilization features and ultra-low light clarity
-- ▶ Perpetual hardware updates and judicial integrity protection
-
-### Agency-friendly model
-
-Instead of subscription lock‑in, keep predictable costs and control. Designed for small and mid‑sized agencies that need technical power without the "Cloud Tax."
-
-STORAGE SERVERS
+Explore the [Arsenal MK2 Body Camera](/products/arsenal-mk2-body-camera) or review [how ownership compares to five-year cloud contracts](/why-no-contracts).
 
 ## Arsenal Storage Server
 
-Department-sized storage built to your specifications — scalable and practical on‑prem options.
+Dedicated on-premise evidence storage sized to your fleet count and state retention rules, delivered ready to plug into your agency network.
 
-### Main Features
+- Scalable usable capacity from 6 TB to 60 TB+ with internal RAID redundancy
+- Near-silent tower chassis suited for station offices
+- Ships complete with 27-inch IPS monitor, keyboard, mouse, speakers, and UPS battery backup
+- Configured for Arsenal Command evidence workflows out of the box
 
-- ▶ Scalable capacity from 6TB to 60TB+
-- ▶ Designed for predictable agency budgeting
-- ▶ Standard monitor and UPS backup options included
-- ▶ Configured specifically for 10-8 evidence workflows
-
-### Right‑sized for your agency
-
-A practical on‑prem option for agencies that want predictable costs and total control over their evidence storage. No third-party data handlers.
-
-## Mission Intelligence
+See full details on the [Arsenal Storage Server](/products/arsenal-storage-server) or walk through the [on-premises evidence workflow](/evidence-management/on-premises-workflow).

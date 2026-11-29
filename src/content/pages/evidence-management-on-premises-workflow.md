@@ -1,72 +1,66 @@
 ---
 route: "/evidence-management/on-premises-workflow"
 kind: comparison
-title: "On-Premises Police Evidence Workflow"
-description: "Understand the complete on-premises police video evidence workflow from capture and transfer through classification, retention, review, export, audit, backup, and recovery."
-words: 482
+title: "Arsenal Command & On-Premises Evidence Workflow"
+description: "How Arsenal Command manages police video from capture and Wi-Fi offload through classification, retention, review, redaction, courtroom export, and backup."
 ---
 
-Agency-Controlled Digital Evidence
+A camera is only half the job. A dependable evidence program covers every step from the traffic stop to the courtroom export without turning your clerks into full-time IT staff. Arsenal Command gives your agency that entire lifecycle on hardware you control.
 
-A camera program succeeds only when the complete evidence lifecycle is designed. The workflow must account for capture, secure transfer, integrity, classification, access, retention, disclosure, backup, and recovery.
+## Eight Steps From Capture to Court
 
-## Capture
+### 1. Capture
+In-car and body-worn cameras record synchronized HD video stamped with device ID, date, time, officer, vehicle, and activation trigger.
 
-Body-worn and in-car systems record the event with device, date, time, officer, vehicle, and activation information available to the configured workflow.
+### 2. Automatic Transfer
+Files move off the unit through charging docks, station Wi-Fi, or your local agency network directly into your evidence repository.
 
-## Secure Transfer
+### 3. Ingest and Integrity Verification
+Arsenal Command receives each recording, locks the untouched original, and verifies its cryptographic hash so any tampering is immediately detectable.
 
-Evidence moves from the camera or vehicle recorder through a dock, local network, Wi-Fi, or another configured transfer method.
+### 4. Tagging and Case Assignment
+Officers and admins attach incident numbers, categories, retention schedules, and case notes so footage is searchable in seconds.
 
-## Ingest and Integrity Check
+### 5. Retention and Access Control
+Role-based permissions govern who can view, export, place legal holds, or approve retention purges according to your agency policy.
 
-The evidence system receives the file, preserves the original, and uses available integrity controls to detect unauthorized modification.
+### 6. Review and Playback
+Supervisors and investigators search by officer, date, vehicle, or case number and play synchronized angles with full audit logging.
 
-## Assignment and Classification
+### 7. Export and Sharing
+Generate controlled, verifiable copies for prosecutors, defense discovery, courts, and public-records requests. Optional Arsenal Command Pro adds integrated redaction and secure external sharing.
 
-Authorized users associate evidence with an officer, vehicle, incident, case number, category, or other agency-defined metadata.
+### 8. Backup and Recovery
+Protect your archive with hardware RAID, UPS battery backup, capacity monitoring, and tested recovery procedures.
 
-## Retention and Access
+## What Agency Ownership Requires
 
-Agency policy determines retention, permissions, evidentiary holds, deletion approval, and who may review or export a file.
+Running evidence on-premise puts your department in charge. Good governance takes six straightforward habits:
 
-## Review and Search
-
-Authorized personnel locate evidence by available metadata, review synchronized recordings, and document activity according to agency procedure.
-
-## Export and Disclosure
-
-The agency creates controlled copies for prosecutors, courts, public-records responses, partner agencies, or other authorized recipients.
-
-## Backup and Recovery
-
-The agency protects the evidence repository with tested backups, power protection, monitoring, recovery procedures, and capacity planning.
-
-## What Agency Control Actually Requires
-
-- ✓Named system owners for evidence administration, policy, records, IT, and backup responsibilities
-- ✓Role-based access and an approval process for exports, deletion, retention changes, and privileged administration
-- ✓Documented retention categories, legal holds, public-records procedures, and prosecutor workflows
-- ✓Capacity monitoring and a plan for predictable growth before storage becomes critical
-- ✓Tested recovery procedures, protected backup copies, UPS protection, and incident-response contacts
-- ✓Training for officers, supervisors, evidence personnel, administrators, and outside recipients
+- Assign clear owners for evidence administration, policy, IT, and backups.
+- Enforce role-based access and supervisor approval for exports, holds, and deletions.
+- Document retention categories, legal hold procedures, and prosecutor handoffs.
+- Watch storage utilization so expansion is planned calmly, never during an emergency.
+- Maintain UPS protection and tested backup recovery copies.
+- Train officers, supervisors, and clerks on the same clear workflow.
 
 ## Security Is a Shared Responsibility
 
-The FBI CJIS Security Policy applies controls across the creation, viewing, modification, transmission, dissemination, storage, and destruction of criminal justice information. A server or camera cannot make an agency compliant by itself.
+The FBI CJIS Security Policy covers the full lifecycle of criminal justice information: creation, viewing, transmission, storage, and destruction. No camera or server makes an agency compliant by itself; real compliance pairs encrypted hardware and software with sound local network, physical, and personnel controls.
 
-NIST also emphasizes that preservation of digital evidence requires attention to authenticity, integrity, accessibility, documentation, storage media, and long-term handling.
+## Common Workflow Questions
 
-## Deployment Acceptance Checklist
+### Does an on-premise server have to be connected to the public internet?
+No. You can run an isolated local deployment on your agency network and handle updates, backups, and external sharing strictly under your IT policy.
 
-## Frequently Asked Questions
+### Does buying an encrypted server automatically make us CJIS compliant?
+No. Encryption is one essential layer, while full CJIS alignment also covers physical access, authentication, auditing, network controls, and agency procedures.
 
-Not necessarily. The deployment can be designed around the agency network and transfer requirements. Isolation, remote access, updates, backup, and sharing should be addressed during system design.
+### Who owns the backup plan?
+Your agency owns the backup policy. Many departments partner with their local IT provider alongside 10-8 support to keep backup schedules documented and tested.
 
-No. CJIS requirements apply to the full lifecycle of criminal justice information and involve technology, access, policy, personnel, networks, physical security, authentication, auditing, and operating procedures.
+### How much storage capacity does our department need?
+Capacity depends on camera count, daily shift hours, resolution, and state retention laws. We run a realistic storage calculation with you before you order a server.
 
-The agency must ensure a documented and tested backup and recovery plan exists. Responsibilities may be shared with an IT provider or support vendor, but they should be explicit in the deployment plan.
-
-Capacity depends on camera count, resolution, recording hours, retention rules, evidentiary holds, duplicate or redundant copies, growth, and backup strategy. A current workload estimate should be completed before purchase.
-
-Yes, but the method depends on agency software, recipient requirements, security policy, file size, redaction needs, and local procedure. The export and disclosure process should be tested before full deployment.
+### Can we still share video digitally with prosecutors?
+Yes. Free handles standard controlled exports, and optional Arsenal Command Pro adds integrated redaction and secure external sharing workflows.

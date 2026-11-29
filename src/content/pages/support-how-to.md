@@ -1,63 +1,27 @@
 ---
 route: "/support/how-to"
 kind: prose
-title: "Tactical Training"
-description: "Watch step-by-step installation and training videos for 10-8 Video Arsenal systems. Learn how to install, configure, and operate in-car video and body camera systems."
-words: 164
+title: "How-To Guides & Setup"
+description: "Step-by-step installation and configuration guides for Arsenal in-car video systems, cameras, wireless microphones, mirror monitors, and firmware updates."
 ---
 
-Field-ready video guides for the Arsenal ecosystem. Direct instruction for mission-critical tasks.
+Practical installation and setup walkthroughs for fleet upfitters, evidence clerks, and patrol administrators. Need live help during a cruiser install? Call our Tennessee support line at [1-931-297-2292](tel:19312972292).
 
-## Arsenal In-Car Installation & Setup
+## Patrol Vehicle Installation
 
-#### 1) Power Connection
+1. **Power Connection:** Wire the primary vehicle power harness and ignition-sense lead for clean startup and delay-shutoff.
+2. **Forward Camera Mount:** Position the Sony StarVis forward lens for unobstructed windshield sightlines and route leads back to the MDVR.
+3. **Rear & Cabin Camera Install:** Mount the infrared interior camera and sync backseat audio channels.
+4. **900 MHz Wireless Mic Setup:** Place the receiver and antenna for clean line-of-sight range up to one mile.
+5. **Trigger Harness & Audio:** Tie light-bar, siren, door, and gun-lock leads into the automatic activation inputs.
+6. **Mirror Monitor Install:** Mount the integrated rearview display and dress cabling cleanly along the headliner.
 
-Standard vehicle power harness and ignition sense wiring.
+## Configuration & Daily Operation
 
-#### 2) Front Camera Install
+7. **GPS Antenna Placement:** Route the GPS puck for fast satellite lock and accurate speed/location stamping.
+8. **DVR Controls & Playback:** Navigate camera views, event markers, and field playback from the mirror or remote.
+9. **Firmware Updates:** Apply free Arsenal firmware releases cleanly across your fleet.
+10. **Retention & Officer IDs:** Configure recording triggers, officer assignments, and retention schedules in Arsenal Command.
+11. **Trigger vs. Continuous Recording:** Choose the recording mode that aligns with your department policy.
 
-Mounting the StarVis front lens and routing leads to the DVR.
-
-#### 3) Rear Camera Install
-
-Mounting and syncing the rear/passenger compartment camera.
-
-#### 4) Wireless Mic Install
-
-Mounting the 900MHz receiver and antenna for maximum range.
-
-#### 5) Alarm Harness & Mic Audio
-
-Integrating light-bar triggers and hardwired microphones.
-
-#### 6) Mirror Monitor Install
-
-Touchscreen mirror monitor replacement and cable management.
-
-## System Configuration & Operations
-
-#### 7) GPS Antenna Install
-
-Optimal placement for satellite lock and evidence geotagging.
-
-#### 8) Remote Control Functions
-
-Navigating the DVR interface and playback controls via remote.
-
-#### 9) Arsenal Firmware Upgrade
-
-Step-by-step guide to updating your system firmware.
-
-#### 10) System Options Overview
-
-Configuration of retention, triggers, and officer IDs.
-
-#### 11) Constant Recording Reasons
-
-Understanding trigger-based vs. constant-state recording.
-
-#### 12) Other Constant Recording Reasons
-
-Advanced recording settings and logic overrides.
-
-Require On-Site Training?
+Looking for downloadable PDFs or drivers? Visit [Manuals](/support/manuals) and [Downloads](/downloads), or [contact support](/contact) to schedule guided setup assistance.

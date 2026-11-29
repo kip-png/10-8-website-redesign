@@ -2,167 +2,55 @@
 route: "/products/arsenal-storage-server"
 kind: product
 title: "Arsenal On-Premises Evidence Storage"
-description: "Scalable on-premise evidence storage for Law Enforcement. AES-256 encryption with agency-controlled access policies. Predictable agency budgeting and total data ownership."
-words: 631
+description: "Dedicated on-premise police evidence storage server (6 TB to 60 TB+) with RAID redundancy, AES-256 encryption, UPS backup, and zero monthly cloud storage fees."
 ---
 
-Agency-Owned Evidence Storage
+The Arsenal Storage Server keeps your department's evidence inside your building on hardware you own outright. Size it for your fleet and state retention schedule once, pay once, and stop watching per-gigabyte cloud storage invoices climb every year.
 
-Agency-owned storage. Predictable costs. Direct control.
-
-The Arsenal Storage Server eliminates the "Cloud Tax." Retain 100% ownership of your evidence on your own secure hardware. No monthly fees. No third-party access. Complete control. [Calculate your 5-year savings](/support) compared to cloud subscriptions. Learn more about [the on-premises evidence workflow](/evidence-management/on-premises-workflow).
+Walk through the full [on-premises evidence workflow](/evidence-management/on-premises-workflow) or see [why agencies choose ownership over cloud leases](/why-no-contracts).
 
 ![On-premise evidence storage server with AES-256 encryption and agency-controlled access for police video management](/uploads/NewServer.png)
 
-On-Premise
+## Built Ready to Deploy
 
-Zero Cloud Tax
+### 6 TB to 60 TB+ Usable Capacity
+Configured with internal hardware RAID redundancy so a single drive failure never puts case files at risk. Start with what your fleet needs today and expand as retention grows.
 
-## Main Features
+### Near-Silent Office Chassis
+Engineered to sit in a normal station office or evidence room without server-rack jet noise.
 
-### Scalable Storage Capacity
-
-6 to 60 TB usable storage with redundant backup inside. Expand as your department grows.
-
-### Near Silent Operation
-
-Designed for office environments. No loud fans or distracting noise during operation.
-
-### Complete Workstation Included
-
-27" IPS monitor, Logitech keyboard, mouse, and speakers all included. Ready to use out of the box.
-
-### Custom Configuration
-
-Can be custom ordered based on department needs. We configure it specifically for your agency's requirements.
-
-### UPS Battery Backup
-
-Uninterruptible Power Supply included to protect your evidence during power outages.
+### Complete Evidence Workstation Included
+Every server ships with a 27-inch IPS monitor, Logitech keyboard and mouse, speakers, and an Uninterruptible Power Supply (UPS) battery backup to protect active transfers during power flickers.
 
 ### Agency-Controlled Security
+AES-256 encryption at rest and in transit, aligned with CJIS encryption standards and governed entirely by your department's access rules.
 
-100% on-premise storage with AES-256 encryption at rest and in transit. Agency-controlled encryption and access policies.
+## Why Agencies Keep Evidence On-Premise
 
-## Why Choose On-Premise Storage?
-
-### Eliminate Cloud Costs
-
-No monthly subscription fees. One-time purchase means predictable budgeting for your department.
-
-### Complete Data Control
-
-Your evidence stays on your hardware, under your control. No third-party cloud access.
-
-### Faster Access
-
-On-premise storage means faster evidence retrieval without internet dependency.
-
-### Scalable Solution
-
-Start with 6TB and expand to 60TB+ as your department grows. No need to migrate data.
+- **Predictable Budgets:** One capital purchase instead of perpetual monthly cloud storage fees.
+- **Instant Local Access:** Review, redact, and export multi-gigabyte HD case files at LAN speed even if your station's internet connection is slow or down.
+- **Direct Custody:** Your video never leaves your physical control unless an authorized user exports or shares it.
 
 ## Technical Specifications
 
-The Arsenal Storage Server is configured specifically for 10-8 evidence workflows. Every component is selected for reliability and performance in law enforcement environments.
-
-Storage Capacity
-
-6TB to 60TB Usable (Expandable)
-
-Data Redundancy
-
-Internal Hardware RAID Backup
-
-Deployment
-
-Bespoke Tower Server Configuration
-
-Protection
-
-Included UPS Battery Backup System
-
-Display
-
-27" IPS Monitor Included
-
-Input Devices
-
-Logitech Keyboard & Mouse Included
-
-Audio
-
-Speakers Included
-
-Operation
-
-Near Silent Operation
-
-Customization
-
-Configurable to Department Needs
-
-Encryption
-
-AES-256 at Rest & In Transit — CJIS Encryption Standards
+- **Usable Storage:** 6 TB to 60 TB+ (custom-configured per agency)
+- **Redundancy:** Internal hardware RAID backup
+- **Power Protection:** Included UPS battery backup
+- **Workstation Bundle:** 27-inch IPS monitor, Logitech keyboard and mouse, speakers
+- **Acoustics:** Near-silent tower chassis
+- **Encryption:** AES-256 at rest and in transit
 
 ![Law Enforcement Evidence Management](/uploads/DeputyImage.png)
 
-### Your Data. 
-Under Your Roof.
+## Sized to Your Fleet
 
-Complete control over your evidence. No cloud dependencies. No monthly fees. Just secure, reliable storage that grows with your department.
+Whether you are outfitting a 6-officer municipal department (6 to 20 TB) or a county sheriff's office (30 to 60 TB+), we calculate your storage footprint from your actual camera count, shift hours, and state retention law before you buy.
 
-## Designed for Your Department
+### Publicly Announced Storage Deployments
+- **[Scottsboro Police Department](/agency-deployments/scottsboro-police-department-body-camera-deployment):** 40 Arsenal body cameras backed by a 50 TB on-premise Arsenal server.
+- **[Parker City Police Department](/agency-deployments/parker-city-police-integrated-camera-deployment):** Integrated in-car and body-camera workflow managed locally.
+- **[Independence County Sheriff's Office](/agency-deployments/independence-county-sheriff-integrated-camera-deployment):** Fleet and body-camera deployment under county control.
 
-### Perfect For:
+*Source disclosure: Deployment summaries reflect sponsored Police1 announcements supplied by 10-8 Video, not independent third-party performance studies.*
 
-- ▶Small to medium departments (6-20TB)
-- ▶Large agencies requiring 30-60TB+
-- ▶Departments seeking predictable costs. [Calculate savings](/support)
-- ▶CJIS-aligned on-premise evidence storage with agency-controlled encryption. [No cloud tax](/why-no-contracts)
-
-### Custom Configuration:
-
-Every server is configured based on your department's specific needs. We work with you to determine the right storage capacity, backup requirements, and deployment options.
-
-- ✓Storage capacity tailored to your fleet size
-- ✓RAID configuration for your redundancy needs
-- ✓Network integration support
-
-Published evidence-control examples
-
-## Connect Camera Counts to Storage Planning
-
-Public deployments show why camera quantities, upload volume, retention, backup, and agency access should be planned as one evidence workflow.
-
-### Scottsboro Police Department
-
-Body cameras + local evidence storage
-
-A department-wide body-camera and local evidence-storage deployment built around 40 ARSENAL body cameras and a 50-terabyte ARSENAL server.
-
-### Parker City Police Department
-
-Integrated in-car + body-worn video
-
-An integrated patrol deployment combining dual-camera in-car systems with ARSENAL MK2 body-worn cameras and additional ARSENAL CORE units.
-
-### Independence County Sheriff's Office
-
-Sheriff fleet + body-camera integration
-
-An integrated fleet and body-camera deployment using eleven ARSENAL CORE kits and four ARSENAL TITAN Patrol Bundles.
-
-**Source disclosure:** These are summaries of sponsored Police1 deployment announcements supplied by 10-8 Video, not independent reviews or verified performance studies.
-
-## Eliminate The 
- Cloud Tax.
-
-Get a custom-configured storage server that fits your department's needs. One-time purchase. Lifetime control.
-
-![Arsenal Technical Brochure](/uploads/brochure-preview.jpg)
-
-Technical Specs
-
-Download Brochure
+Want help sizing storage for your retention rules? [Request a custom server quote](/order) or [contact our team](/contact).

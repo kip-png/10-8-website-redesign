@@ -2,191 +2,67 @@
 route: "/products/arsenal-in-car"
 kind: product
 title: "Arsenal In-Car Video System"
-description: "10-8 Video's Arsenal system features remote activation, dual-drive redundancy, and zero monthly fees. The most reliable in-car evidence solution for police fleets."
-words: 823
+description: "Multi-channel 1080p police in-car video with automatic Wi-Fi offload, solid-state storage, AES-256 encryption, and zero mandatory monthly fees."
 ---
 
-Agency-Grade Dash Cameras | Patrol-Proven Video
+The Arsenal In-Car Video System is a rugged Mobile Digital Video Recorder (MDVR) built for daily patrol fleets. It combines multi-channel 1080p capture, AES-256 file encryption backed by a FIPS 140-2 validated cryptographic library, and bit-for-bit hash verification so your footage holds up from traffic stop to courtroom.
 
-The witness that never blinks.
+You buy the hardware outright with [no forced subscription fees](/why-no-contracts), configure [2 to 4 synchronized camera channels](/products/multi-camera-coverage), and offload automatically to [on-premise agency storage](/products/arsenal-storage-server). Full [manuals](/support/manuals) and [installation guides](/support/how-to) ship with every order.
 
-The Arsenal In-Car System is the front line of agency protection. **CJIS-capable architecture** with **AES-256 file encryption** via a **FIPS 140-2 validated cryptographic library** and **bit-for-bit integrity** that withstands the most aggressive courtroom subpoenas. This **MDVR (Mobile Digital Video Recorder)** system maintains complete **chain of custody** from capture to evidence storage. [No subscription fees](/why-no-contracts)—own your evidence infrastructure. Supports [2-4 channel multi-camera coverage](/products/multi-camera-coverage). See [technical specifications](/support/manuals) and [installation guides](/support/how-to).
-
-- ✓2–4 channel synchronized 1080p
-- ✓60s pre-event buffer
-- ✓8 auto-activation triggers (lights/siren/door/etc.)
-- ✓AES-256 encryption + hash verification
-- ✓Own your evidence (no subscription fees)
+- 2 to 4 synchronized 1080p HD camera channels
+- 60-second pre-event buffer to capture probable cause before activation
+- 8 automatic vehicle triggers (lights, siren, speed, G-force, gun lock, door, collision, and Code 2/3)
+- AES-256 encryption and bit-for-bit hash verification
+- Built-in automatic Wi-Fi offload with optional LTE/5G expansion
 
 ![Arsenal 4-channel 1080p AHD in-car video system for police patrol vehicles with integrated MDVR and Wi-Fi offload](/uploads/10-8-DVRpkg.PNG)
 
-## Why Consumer Dash Cams Fail the Judicial Test
+## Why Patrol Fleets Need a Real MDVR
 
-**Engineered for Patrol, not Commuting.** Consumer dash cameras lack **AES-256 encryption**, **FIPS 140-2 validated cryptography**, **bit-for-bit hash verification**, and **chain of custody** protocols required for law enforcement evidence. The Arsenal In-Car Video System is built as an **agency-grade MDVR** with **judicial-grade reliability**.
+Consumer dash cameras are built for commuters, not evidentiary discovery. They lack FIPS 140-2 validated encryption, unbroken chain-of-custody hashing, automated vehicle triggers, and multi-channel synchronization. The Arsenal MDVR is engineered from the circuit board up for law-enforcement reliability.
 
-### Evidence Encryption
+### Built for Heat, Cold, and Vibration
+The solid-state compute engine runs a locked-down Linux OS with zero moving parts, vibration-rated and tested from -40°F to 176°F so summer heat and rough roads never interrupt a recording.
 
-Consumer dash cams lack AES-256 encryption at rest and in transit, FIPS 140-2 validated cryptography, and agency-controlled access policies required for law enforcement evidence.
+### Automatic Triggers That Capture the Context
+The system does not wait for an officer to reach for a button during a fast stop. Vehicle telemetry starts recording automatically, and the 60-second pre-event buffer preserves what happened before the lights came on.
 
-### Chain of Custody
+### Direct Offload Under Your Control
+When a patrol car pulls back to the station, built-in 802.11ax Wi-Fi transfers encrypted recordings straight to your agency server. No manual SD card swaps and no third-party cloud middleman.
 
-Agency-grade dash cameras maintain unbroken chain of custody with bit-for-bit hash verification from capture to courtroom.
+## What Ships in the Vehicle Kit
 
-### MDVR Architecture
-
-Patrol-proven video systems use MDVR technology designed for multi-channel recording, auto-activation, and evidence management.
-
-### Evidentiary Integrity
-
-Chain of custody starts at the lens. Our proprietary hashing ensures that every frame captured is bit-for-bit authentic. [Store on-premise](/products/arsenal-storage-server) or choose your own cloud.
-
-- • No Cloud Intermediaries
-- • On-Premise AES Encryption
-- • Subpoena-Ready Exports
-
-### Tactical Uptime
-
-The Arsenal compute engine is vibration-rated and heat-tested to operate from -20°C to 70°C, ensuring zero-fail recording during critical moments.
-
-- • Ruggedized Solid State Media
-- • Zero-Maintenance OS
-- • High-Vibration Mounting
-
-### Data Sovereignty
-
-Eliminate the "Cloud Tax." We believe an agency should own its data. Our systems upload directly to your internal servers, keeping evidence under your roof.
-
-- • One-Time Purchase Model
-- • No Recurring License Fees
-- • Total Admin Control
-
-## What's In The Car
-
-Included in every Arsenal In-Car System:
-
-MDVR Unit
-
-Ruggedized compute engine with secure storage
-
-Front Camera
-
-Sony StarVis™ low-light sensor
-
-Interior Camera
-
-Cabin monitoring and officer safety
-
-Mic / Wireless Mic Options
-
-900MHz wireless mic with up to 1-mile range
-
-Cabling + Mounts
-
-Complete installation hardware included
-
-Wi-Fi Offload
-
-High-speed WiFi (802.11ax) and LTE/5G optional
-
-## Build Your Patrol Coverage
-
-The Arsenal **MDVR (Mobile Digital Video Recorder)** supports up to 4 simultaneous 1080p AHD channels with **AES-256 encrypted** evidence capture and **chain of custody** protection.
-
-### Dual Coverage
-
-“ Front + cabin. Standard package for most patrol vehicles. ”
-
-Common Package
-
-front + cabin
+- **MDVR Compute Unit:** Rugged solid-state recorder with secure storage
+- **Forward Camera:** Sony StarVis low-light sensor tuned for night clarity and plate legibility
+- **Interior Cabin Camera:** Wide-angle infrared coverage with integrated audio for officer and prisoner safety
+- **Wireless Officer Microphone:** 900 MHz transmitter with up to 1-mile line-of-sight range
+- **Complete Mounting and Cabling:** Vehicle-ready harnesses and brackets included
 
 ## Technical Specifications
 
-#### Processing
+### Processing and Storage
+- Arsenal ruggedized compute engine on secure Linux OS
+- H.265 high-efficiency video encoding
+- 128 GB SD card standard; optional 512 GB to 2 TB industrial SSD
+- AES-256 encryption and bit-for-bit hash verification
 
-- Arsenal Ruggedized Compute Engine
-- H.265 High-Efficiency Encoding
-- Linux-based Secure OS
+### Optics and Audio
+- Up to 4 simultaneous 1080p AHD camera channels
+- Sony StarVis low-light forward sensor
+- 900 MHz wireless officer mic plus integrated cabin audio
 
-#### Optics
+### Connectivity and Environment
+- Standard 802.11ax Wi-Fi offload; LTE/5G expansion ready
+- Operating range: -40°F to 176°F, 8V to 36V DC input, Mil-Spec vibration rated
 
-- 4-Channel 1080p Sync
-- Sony StarVis™ Low-Light
-- License Plate Optimization
+## Publicly Announced Fleet Deployments
 
-#### Evidence Management
+See how departments pair in-car video, body cameras, and local storage in the field:
 
-- 512GB - 2TB Industrial SSD
-- 128GB SD Card Expansion
-- AES-256 Data Encryption
-- Bit-for-Bit Hash Verification
+- **[Parker City Police Department](/agency-deployments/parker-city-police-integrated-camera-deployment):** Integrated dual-camera in-car systems paired with Arsenal MK2 body cameras and Arsenal Core units.
+- **[Lakeshire Police Department](/agency-deployments/lakeshire-police-in-car-video-deployment):** Four-vehicle expansion with low-light front cameras, infrared backseat coverage, wireless mics, and automatic triggers.
+- **[Independence County Sheriff's Office](/agency-deployments/independence-county-sheriff-integrated-camera-deployment):** Eleven Arsenal Core kits and four Arsenal Titan Patrol Bundles across the sheriff's fleet.
 
-#### Connectivity
+*Source disclosure: Deployment summaries reflect sponsored Police1 announcements supplied by 10-8 Video, not independent third-party performance studies.*
 
-- High-Speed WiFi (802.11ax)
-- LTE/5G Expansion Ready
-- Remote Real-Time Stream Support
-
-#### Operating Range
-
-- Temperature: -40°F to 176°F
-- Power: 8V-36V DC Input
-- Vibration Rated: Mil-Spec
-
-### Intelligent Triggering: 
-Capturing the "Why"
-
-The Arsenal system doesn't wait for the officer to react. Built-in logic triggers recording based on fleet telemetry.
-
-Pre-Event Buffer: Captures 60 seconds before a trigger—essential for showing probable cause.
-
-Crash Sensor: Automatic recording upon high-impact collisions or tactical maneuvers.
-
-Auto-Activation Triggers: Lights, Siren, Speed, G-Force, Gun Lock, Collision, Door, Code 2/3
-
-#### Tactical Advantage
-
-Optics
-
-Sony StarVis™ Sensors: Ultimate night-time video
-
-Audio
-
-900MHz Wireless Mic: Up to 1-mile range
-
-Published in-car deployments
-
-## Review Public Patrol-System Configurations
-
-See how departments have combined roadway, rear-seat, officer-audio, body-worn, and agency-controlled evidence workflows in publicly announced deployments.
-
-### Parker City Police Department
-
-Integrated in-car + body-worn video
-
-An integrated patrol deployment combining dual-camera in-car systems with ARSENAL MK2 body-worn cameras and additional ARSENAL CORE units.
-
-### Lakeshire Police Department
-
-Four-vehicle in-car video expansion
-
-A four-vehicle in-car video deployment with multi-channel recording, low-light front cameras, infrared rear-seat coverage, wireless microphones, and automatic triggers.
-
-### Independence County Sheriff's Office
-
-Sheriff fleet + body-camera integration
-
-An integrated fleet and body-camera deployment using eleven ARSENAL CORE kits and four ARSENAL TITAN Patrol Bundles.
-
-**Source disclosure:** These are summaries of sponsored Police1 deployment announcements supplied by 10-8 Video, not independent reviews or verified performance studies.
-
-## Protect Your Agency. 
-Own Your Data.
-
-Stop paying the "Cloud Tax." Deploy **agency-grade dash cameras** with **patrol-proven video** reliability. Shift away from restrictive contracts and subscription-based evidence models.
-
-![Arsenal Brochure Preview](/uploads/brochure-preview.jpg)
-
-Full Specs Guide
-
-Download Brochure
+Ready to spec a fleet? [Request a custom quote](/order) with your vehicle count and camera layout.

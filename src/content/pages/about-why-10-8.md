@@ -1,27 +1,26 @@
 ---
 route: "/about/why-10-8"
 kind: prose
-title: "The 10-8 Difference"
-description: "Discover why agencies switch to 10-8 Video: Law enforcement owned, no contracts, and CJIS-capable evidence security with agency-controlled encryption."
-words: 189
+title: "Why Agencies Switch to 10-8 Video"
+description: "Why law enforcement agencies choose 10-8 Video: law-enforcement ownership, outright hardware control, zero forced contracts, and direct U.S. technical support."
 ---
 
-Professional-grade technology designed to reduce agency liability and protect the integrity of your evidence.
+Police video equipment exists for one reason: to protect the officer, the agency, and the public record when an incident is questioned months later.
 
-## Protect the Officer, Protect the Agency
+## The Real Cost of Gear That Fails
 
-#### The Hidden Cost of "Cheap"
+When a camera misses a critical stop or corrupts a file before court, the loss is never the price of the hardware. It is the liability, the lost case, and the erosion of public trust. The most expensive camera you can buy is the one that failed to record.
 
-If a camera fails during a use-of-force incident, the cost isn't the price of the camera—it's the multi-million dollar liability and loss of public trust. **The most expensive video is the one that didn't record.**
+### Integrity From the Lens Out
+Chain of custody starts the second recording begins. Arsenal systems pair AES-256 encryption with bit-for-bit hash verification so your department can prove every frame is untouched from traffic stop to subpoena.
 
-#### Chain of Custody
+### Automated In-Car Capture
+Our patrol MDVRs run on solid-state storage with automatic triggers tied to lights, sirens, speed, doors, and crash sensors, backed by a 60-second pre-event buffer that captures probable cause before the officer touches a switch.
 
-Chain of custody starts at the lens, not the server. Our bit-for-bit hashing ensures your video holds up under the toughest subpoenas, eliminating evidentiary gaps.
+### Full-Shift Body Cameras
+The Arsenal MK2 delivers 12+ hours per charge with hot-swappable batteries, a tactile Fight Mode slider, and automatic remote activation from your patrol lights so officers stay focused on the scene.
 
-## In-Car Video Reliability
+### Ownership Without Cloud Lock-In
+You buy your hardware outright, keep your archive on your own server, and get core Arsenal Command software included at no monthly fee. Optional Pro workflows are available whenever your agency wants them, with zero penalty if you ever step back to Free.
 
-Our dash cameras are engineered for 99.9% uptime. With automatic triggers for lights, sirens, and crash detection, we remove human error so the record is always there when you need it most.
-
-## Arsenal Body Cameras
-
-Designed for 12+ hours of shift coverage. When an officer is in the field, their camera is their most important witness. We ensure that witness never blinks.
+See the [full Arsenal lineup](/products) or [compare 10-8 Video against Axon](/compare/axon-alternative-for-small-agencies).
