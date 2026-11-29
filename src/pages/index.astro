@@ -1,242 +1,263 @@
 ---
-import Base from '../layouts/Base.astro';
-import '../styles/home.css';
-import OwnershipNote from '../components/OwnershipNote.astro';
+import Shell from '../layouts/Shell.astro';
+import Stage3D, { type StageItem } from '../components/Stage3D.astro';
 
-const jsonLd = {
-  '@type': 'WebSite',
-  name: '10-8 Video Systems',
-  url: 'https://www.10-8video.com',
-  publisher: { '@id': 'https://www.10-8video.com/#organization' },
-};
+const hardwareItems: StageItem[] = [
+  {
+    id: 'dvr',
+    name: 'Arsenal In-Car DVR',
+    subtitle: '4-channel 1080p MDVR',
+    description: 'Solid-state vehicle compute engine with 8 automatic patrol triggers, 60-second pre-event buffer, and automatic Wi-Fi offload.',
+    poster: '/products/in-car-dvr-hero.webp',
+    glb: '/models/in-car-dvr.glb',
+    href: '/in-car',
+    linkLabel: 'Explore In-Car',
+  },
+  {
+    id: 'mk2',
+    name: 'Arsenal MK2 Body Camera',
+    subtitle: '12+ hr hot-swap power',
+    description: 'Weather-sealed 1080p patrol camera with tactile Fight Mode slider, built-in field review screen, and automatic remote activation.',
+    poster: '/products/body-camera-hero.webp',
+    glb: '/models/body-camera.glb',
+    href: '/body-camera',
+    linkLabel: 'Explore MK2',
+  },
+  {
+    id: 'front',
+    name: 'Forward StarVis Camera',
+    subtitle: 'Night-tuned patrol optics',
+    description: 'Low-profile windshield optics engineered for crisp nighttime roadway capture and license-plate legibility.',
+    poster: '/products/front-camera-hero.webp',
+    glb: '/models/front-camera.glb',
+    href: '/in-car',
+    linkLabel: 'In-Car System',
+  },
+  {
+    id: 'rear',
+    name: 'Rear IR Cabin Camera',
+    subtitle: 'Zero-light interior view',
+    description: 'Wide-angle infrared backseat camera with integrated audio that records clear cabin footage in complete darkness.',
+    poster: '/products/rear-camera-ir-hero.webp',
+    glb: '/models/rear-camera-ir.glb',
+    href: '/in-car',
+    linkLabel: 'In-Car System',
+  },
+  {
+    id: 'mirror',
+    name: 'Mirror Monitor',
+    subtitle: 'Integrated dash display',
+    description: 'Replaces the factory rearview mirror with live multi-channel status and instant playback without cluttering the cabin.',
+    poster: '/products/mirror-monitor-hero.webp',
+    glb: '/models/mirror-monitor.glb',
+    href: '/in-car',
+    linkLabel: 'In-Car System',
+  },
+  {
+    id: 'charger',
+    name: 'MK2 Shift Dock',
+    subtitle: 'Drop-in shift charging',
+    description: 'Single-hand docking station that recharges the MK2 between shifts and preps the unit for immediate redeployment.',
+    poster: '/products/body-camera-charger-hero.webp',
+    glb: '/models/body-camera-charger.glb',
+    href: '/body-camera',
+    linkLabel: 'Explore MK2',
+  },
+];
 ---
 
-<Base
-  title="Police In-Car Video & Body Camera Systems | 10-8 Video"
-  description="Agency-owned police in-car video, MK2 body cameras, and Arsenal Command evidence software. Buy the hardware outright with core software included and zero forced monthly contracts."
-  ogImage="/og/default.png"
-  preloadImage="/stills/dvr.webp"
-  jsonLd={jsonLd}
+<Shell
+  title="10-8 Video | Agency-Owned Police Video & Evidence Systems"
+  description="Scroll-driven overview of the Arsenal hardware family: in-car video, MK2 body cameras, Arsenal Command software, and agency-owned storage with zero mandatory monthly fees."
 >
   <section class="flight-shell" id="top" aria-label="Arsenal hardware camera flight">
     <div id="world"></div>
     <noscript>
-      <div class="flight-fallback">
+      <div class="wrap section">
         <p class="eyebrow">Arsenal by 10-8 Video</p>
-        <p>From the patrol car to the officer to your agency evidence vault.</p>
-        <img src="/stills/dvr.webp" alt="Vehicle-mounted in-car DVR and camera system" />
-        <img src="/stills/mk2.webp" alt="Arsenal MK2 body camera" />
-        <img src="/stills/server.webp" alt="Agency server and evidence storage unit" />
+        <h1>One system. Every angle on shift.</h1>
+        <p class="lede">In-car video, MK2 body cameras, and agency-owned evidence storage with zero forced cloud leases.</p>
       </div>
     </noscript>
   </section>
 
-  <div class="home-after-flight">
-    <section class="hardware-head" id="hardware" aria-labelledby="hero-title">
+  <div class="after-flight">
+    <!-- Interactive 3D Hardware Deck -->
+    <section class="section grid-atmosphere" id="hardware" aria-labelledby="hw-heading">
       <div class="wrap">
-        <div class="hardware-intro">
+        <div class="section-head" data-reveal>
           <div>
-            <p class="eyebrow">Arsenal Hardware Lineup</p>
-            <h1 id="hero-title">One system.<br />Every angle on shift.</h1>
+            <p class="eyebrow">Interactive 3D Lineup</p>
+            <h1 id="hw-heading">Inspect every unit<br />before it hits a cruiser.</h1>
           </div>
-          <div class="hardware-action">
-            <p>
-              In-car video, body cameras, and agency-hosted evidence software designed to work
-              together without trapping your budget in five-year cloud leases.
-            </p>
-            <a class="button" href="/order">Request a department quote <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="hardware section-pad" aria-labelledby="hardware-title">
-      <div class="wrap">
-        <div class="section-top">
-          <h2 id="hardware-title">Inspect the gear up close.</h2>
-          <a class="text-link" href="/products">Explore all systems <span aria-hidden="true">↗</span></a>
-        </div>
-
-        <div class="hardware-browser">
-          <div class="product-picker" role="group" aria-label="Choose hardware" hidden>
-            <button type="button" data-product="dvr" aria-pressed="true">In-car DVR</button>
-            <button type="button" data-product="body" aria-pressed="false">Body camera</button>
-            <button type="button" data-product="front" aria-pressed="false">Front camera</button>
-            <button type="button" data-product="rear" aria-pressed="false">Rear camera</button>
-            <button type="button" data-product="mirror" aria-pressed="false">Mirror monitor</button>
-            <button type="button" data-product="charger" aria-pressed="false">Charger</button>
-          </div>
-
-          <div class="product-stage" id="product-stage" role="region" aria-label="Selected hardware preview">
-            <img
-              id="product-poster"
-              src="/products/in-car-dvr-hero.webp"
-              width="1400"
-              height="1050"
-              loading="lazy"
-              alt="Studio visualization of the Arsenal in-car DVR"
-            />
-            <div id="viewer-host" hidden></div>
-            <div class="viewer-controls">
-              <button id="enable-3d" type="button" class="button button--white" hidden>Inspect in 3D <span aria-hidden="true">↗</span></button>
-              <button id="reset-view" type="button" class="plain-button" hidden>Reset view</button>
-              <button id="close-3d" type="button" class="plain-button" hidden>Back to image</button>
-            </div>
-            <p id="viewer-status" class="viewer-status" role="status" aria-live="polite"></p>
-          </div>
-
-          <div class="product-caption">
-            <div>
-              <p class="eyebrow">Arsenal hardware</p>
-              <h3 id="selected-title">In-car DVR</h3>
-            </div>
-            <p id="selected-description">Multi-channel HD recording on solid-state storage with automatic Wi-Fi offload back to the station.</p>
-            <a class="text-link" id="selected-link" href="/products/arsenal-in-car">Full specifications <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="visualization-note">Interactive 3D product visualizations. Refer to official specification sheets for final dimensional details.</p>
-        </div>
-
-        <noscript>
-          <p class="no-script-note">
-            Interactive 3D hardware inspection requires JavaScript.
-            <a href="/products/arsenal-mk2-body-camera">View the Arsenal MK2 body camera</a>.
+          <p>
+            Pick any component from the Arsenal hardware family and launch the interactive 3D
+            viewer right in your browser. Drag to orbit, zoom into ports and mounts, or jump
+            straight to full specifications.
           </p>
-        </noscript>
+        </div>
+
+        <div data-reveal>
+          <Stage3D id="home-stage" items={hardwareItems} />
+        </div>
       </div>
     </section>
 
-    <section class="software section-pad" id="software" aria-labelledby="software-title">
+    <!-- 4-System Bento Showcase -->
+    <section class="section" aria-labelledby="eco-heading">
       <div class="wrap">
-        <div class="software-brand">
-          <img src="/brand/arsenal-dark.svg" width="5226" height="1247" alt="Arsenal" />
-          <p>Evidence software by 10-8 Video</p>
-        </div>
-        <div class="software-heading">
-          <h2 id="software-title">Arsenal Command.<br />Built for everything after the stop.</h2>
-          <a class="text-link" href="/evidence-management/on-premises-workflow">See the workflow <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="software-capabilities">
+        <div class="section-head" data-reveal>
           <div>
-            <span>Core evidence platform</span>
-            <h3>Ingest. Find.<br />Review. Export.</h3>
-            <p>
-              Included with supported 10-8 hardware at no monthly fee. Every recording stays
-              indexed, searchable, and courtroom-ready under your own roof.
-            </p>
+            <p class="eyebrow">The Complete Ecosystem</p>
+            <h2 id="eco-heading">Four pieces.<br />One unbroken chain of custody.</h2>
           </div>
-          <div>
-            <span>Optional Pro tier</span>
-            <h3>Redact. Share.<br />Work together.</h3>
-            <p>
-              Add multi-machine workflows, wireless offload, integrated redaction, and secure
-              prosecutor sharing when your department wants them.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="storage section-pad" id="storage" aria-labelledby="storage-title">
-      <div class="storage-copy">
-        <p class="eyebrow">Agency-controlled storage</p>
-        <h2 id="storage-title">Your evidence.<br />Inside your walls.</h2>
-        <p>
-          Run your archive on a dedicated Arsenal storage server sized for your fleet and state
-          retention schedule, with zero per-gigabyte cloud surprises.
-        </p>
-        <a class="text-link" href="/products/arsenal-storage-server">Explore agency storage <span aria-hidden="true">↗</span></a>
-        <button type="button" class="text-link film-trigger" hidden>Watch the equipment clips <span aria-hidden="true">▷</span></button>
-      </div>
-      <figure>
-        <img
-          src="/products/arsenal-storage-server-photo.png"
-          width="700"
-          height="900"
-          loading="lazy"
-          alt="Arsenal agency evidence storage server"
-        />
-      </figure>
-    </section>
-
-    <section class="pricing section-pad" id="pricing" aria-labelledby="pricing-title">
-      <div class="wrap">
-        <div class="section-top">
-          <h2 id="pricing-title">Core included.<br />Pro on your terms.</h2>
-          <p>Straightforward licensing with zero multi-year lock-in.</p>
+          <p>
+            Every camera, recorder, server, and software screen is engineered to move evidence from
+            a 2 a.m. traffic stop to a courtroom export without middlemen or five-year cloud traps.
+          </p>
         </div>
 
-        <div class="plans">
-          <article class="plan">
-            <div class="plan-label">
-              <h3>Free</h3>
-              <span>Core evidence platform</span>
+        <div class="bento">
+          <a class="bento-card bento-card--span7" href="/in-car" data-reveal>
+            <span class="eyebrow">01 · Vehicle Capture</span>
+            <h3>Arsenal In-Car Video System</h3>
+            <p>
+              Up to 4 synchronized 1080p AHD channels, 60-second pre-event buffer, 8 automatic
+              triggers, and built-in Wi-Fi offload on solid-state storage.
+            </p>
+            <div class="bento-media">
+              <img src="/stills/dvr.webp" alt="Arsenal in-car DVR inside patrol vehicle" loading="lazy" />
             </div>
-            <p class="plan-price">Included<span>with supported hardware</span></p>
-            <p>Ingest, search, review, audit logs, and courtroom export on local storage. Your evidence stays accessible permanently.</p>
-            <a class="text-link" href="/order">Configure your fleet <span aria-hidden="true">↗</span></a>
+            <span class="card-link">Explore In-Car Video ↗</span>
+          </a>
+
+          <a class="bento-card bento-card--span5" href="/body-camera" data-reveal>
+            <span class="eyebrow">02 · Officer Worn</span>
+            <h3>Arsenal MK2 Body Camera</h3>
+            <p>
+              12+ hour shift runtime, hot-swappable battery, physical Fight Mode slider, built-in
+              field review screen, and automatic remote trigger from patrol lights.
+            </p>
+            <div class="bento-media">
+              <img src="/stills/mk2.webp" alt="Arsenal MK2 body camera worn on patrol" loading="lazy" />
+            </div>
+            <span class="card-link">Explore MK2 Body Cam ↗</span>
+          </a>
+
+          <a class="bento-card bento-card--span5" href="/storage" data-reveal>
+            <span class="eyebrow">03 · Agency Vault</span>
+            <h3>Arsenal Storage Server</h3>
+            <p>
+              6 TB to 60 TB+ usable on-premise storage with internal RAID redundancy, AES-256
+              encryption, UPS battery backup, and complete workstation peripherals.
+            </p>
+            <div class="bento-media">
+              <img src="/stills/server.webp" alt="Arsenal agency storage server" loading="lazy" />
+            </div>
+            <span class="card-link">Size Your Storage ↗</span>
+          </a>
+
+          <a class="bento-card bento-card--span7" href="/command" data-reveal>
+            <span class="eyebrow">04 · Evidence Software</span>
+            <img src="/brand/arsenal-dark.svg" width="240" height="57" alt="Arsenal Command" style="margin: 4px 0 8px;" />
+            <h3>Arsenal Command</h3>
+            <p>
+              Ingest, verify cryptographic hashes, tag cases, enforce retention policies, and
+              export courtroom-ready video. Core platform ships free with supported hardware; add
+              optional Pro workflows for redaction, multi-machine teams, and secure prosecutor
+              sharing whenever your agency wants them.
+            </p>
+            <div class="telemetry-strip" style="margin-top: 12px; grid-template-columns: repeat(3, minmax(0, 1fr));">
+              <div class="telemetry-cell">
+                <strong>AES-256</strong>
+                <span>FIPS 140-2 validated</span>
+              </div>
+              <div class="telemetry-cell">
+                <strong>$0 / mo</strong>
+                <span>Core evidence tier</span>
+              </div>
+              <div class="telemetry-cell">
+                <strong>Zero Lock</strong>
+                <span>Drop Pro anytime</span>
+              </div>
+            </div>
+            <span class="card-link">Walk Through Arsenal Command ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ownership & Pricing -->
+    <section class="section grid-atmosphere" id="pricing" aria-labelledby="price-heading">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Ownership Model</p>
+            <h2 id="price-heading">Buy the gear once.<br />Keep the evidence forever.</h2>
+          </div>
+          <p>
+            No mandatory multi-year contracts. Core software is included with your hardware, and
+            Pro is priced plainly in the open.
+          </p>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card bento-card--span6" data-reveal>
+            <span class="eyebrow">Core Platform</span>
+            <h3>Arsenal Command Free</h3>
+            <div class="stat">Included<span>.</span></div>
+            <p>
+              Ships with supported 10-8 Video hardware at no monthly fee. Full video ingestion,
+              tagging, search, playback, audit logs, chain-of-custody tracking, retention rules,
+              and manual courtroom export on local storage.
+            </p>
+            <div class="tag-row">
+              <span class="tag">No per-officer fee</span>
+              <span class="tag">Local storage</span>
+              <span class="tag">Lifetime updates</span>
+            </div>
+            <a class="card-link" href="/quote">Configure a Core Fleet ↗</a>
           </article>
 
-          <article class="plan plan--pro">
-            <div class="plan-label">
-              <h3>Pro</h3>
-              <span>Optional workflow package</span>
+          <article class="bento-card bento-card--span6" style="border-color: rgba(82, 185, 255, 0.36);" data-reveal>
+            <span class="eyebrow">Optional Upgrade</span>
+            <h3>Arsenal Command Pro</h3>
+            <div class="stat">$35<span> / officer / mo</span></div>
+            <p>
+              <strong>1 to 15 officers:</strong> $35/mo &nbsp;·&nbsp; <strong>16 to 30 officers:</strong> $32/mo &nbsp;·&nbsp; <strong>31+:</strong> Custom.
+              Adds multi-machine workflows, integrated redaction, Wireless Download integration,
+              advanced roles, and secure external sharing. Choose month-to-month or voluntary
+              1-, 2-, or 5-year terms. Cancel anytime and keep running Free without migrating a byte.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Integrated redaction</span>
+              <span class="tag">Secure sharing</span>
+              <span class="tag">No lock-in</span>
             </div>
-            <div class="price-row">
-              <p class="plan-price">$35<span>per officer / month</span></p>
-              <span>1 to 15 officers</span>
-            </div>
-            <div class="price-row">
-              <p class="plan-price">$32<span>per officer / month</span></p>
-              <span>16 to 30 officers</span>
-            </div>
-            <p class="custom-price">31+ officers <a href="/order">Request custom pricing ↗</a></p>
+            <a class="card-link" href="/quote">Request Pro &amp; Hardware Quote ↗</a>
           </article>
         </div>
-
-        <details class="terms">
-          <summary>Terms and feature breakdown <span aria-hidden="true">+</span></summary>
-          <div class="terms-body">
-            <div>
-              <h3>Choose the term that fits your budget cycle.</h3>
-              <p>Month-to-month, 1-year, 2-year, 5-year, or custom terms. Billing cadence is separate from the license term, and fixed-term cancellation follows your purchasing agreement.</p>
-              <p>Cancel Pro at any time and stay on Free. No reinstall, no migration, and zero loss of evidence access.</p>
-            </div>
-            <div>
-              <h3>Included in Free</h3>
-              <p>Video ingestion, tagging, search, playback, core permissions, chain-of-custody tracking, audit logs, manual export, automatic updates, and retention-policy automation.</p>
-              <h3>Added with Pro</h3>
-              <p>Multi-machine workflows, secure external sharing, advanced roles and case-building tools, Wireless Download integration, and integrated redaction.</p>
-            </div>
-          </div>
-        </details>
       </div>
     </section>
 
-    <OwnershipNote variant="full" />
-
-    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
-      <div>
-        <p class="eyebrow">Law enforcement owned since 2008</p>
-        <h2 id="contact-title">Equip your agency<br />without the lease.</h2>
-        <p>Tell us your patrol count and camera mix. We will send a clear, itemized quote.</p>
+    <!-- Closing CTA -->
+    <section class="section" aria-labelledby="cta-heading">
+      <div class="wrap">
+        <div class="bento-card bento-card--span12" style="padding: clamp(36px, 5vw, 64px); background: radial-gradient(60% 90% at 85% 40%, rgba(54, 168, 255, 0.18), transparent 72%), rgba(10, 19, 32, 0.85);" data-reveal>
+          <p class="eyebrow">Law Enforcement Owned Since 2008</p>
+          <h2 id="cta-heading">Ready to price your fleet without the five-year lease?</h2>
+          <p class="lede" style="margin-top: 12px;">
+            Tell us your officer count, patrol vehicles, and retention schedule. Our team in
+            Fayetteville, Tennessee will return a clear, itemized quote within one business day.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="/quote">Request a Department Quote ↗</a>
+            <a class="btn btn--ghost" href="tel:19312972292">Call 1-931-297-2292</a>
+          </div>
+        </div>
       </div>
-      <a class="button" href="/order">Get a custom quote <span aria-hidden="true">↗</span></a>
     </section>
   </div>
-
-  <dialog id="field-film" aria-labelledby="film-title">
-    <div class="film-header">
-      <h2 id="film-title">From patrol capture to agency control.</h2>
-      <button type="button" id="close-film" aria-label="Close field video">Close ×</button>
-    </div>
-    <video id="field-video" controls playsinline preload="none" poster="/stills/dvr.webp" aria-label="Cinematic equipment journey, silent video"></video>
-    <div class="film-picker" role="group" aria-label="Choose field scene">
-      <button type="button" data-film="dvr" aria-pressed="true">In-car</button>
-      <button type="button" data-film="mk2" aria-pressed="false">Body camera</button>
-      <button type="button" data-film="server" aria-pressed="false">Storage</button>
-    </div>
-    <p>Cinematic visualization. Pick a scene, then press play.</p>
-  </dialog>
 
   <script is:inline src="/vendor/scrub-engine.js"></script>
   <script is:inline>
@@ -245,7 +266,7 @@ const jsonLd = {
       if (!world || typeof window.mountScrollWorld !== 'function') return;
       window.mountScrollWorld(world, {
         brand: { name: '10-8 VIDEO', href: '#top' },
-        cta: { label: 'Request a quote', href: '/order' },
+        cta: { label: 'Request a Quote', href: '/quote' },
         hint: 'scroll to follow the record',
         diveScroll: 1.45,
         connScroll: 0.6,
@@ -262,7 +283,7 @@ const jsonLd = {
             linger: 0.24,
             eyebrow: '01 / In-car capture',
             title: 'Every stop starts with a clear frame.',
-            body: 'Multi-channel HD video and solid-state recording capture the scene before the door even opens.',
+            body: 'Multi-channel 1080p video and solid-state recording capture the scene before the patrol door even opens.',
             tags: ['Vehicle-mounted DVR', 'Automatic Wi-Fi offload']
           },
           {
@@ -274,8 +295,8 @@ const jsonLd = {
             linger: 0.3,
             eyebrow: '02 / On the officer',
             title: 'The record moves when you move.',
-            body: 'The Arsenal MK2 stays locked on through a full shift, built for rain, low light, and fast calls.',
-            tags: ['Arsenal MK2', 'Full-shift battery']
+            body: 'The Arsenal MK2 stays locked on through a full 12-hour shift, built for rain, low light, and fast calls.',
+            tags: ['Arsenal MK2', 'Hot-swap power']
           },
           {
             id: 'finale',
@@ -289,8 +310,8 @@ const jsonLd = {
             body: 'Offload straight into agency-owned storage and Arsenal Command with zero mandatory monthly fees.',
             tags: ['On-premise vault', 'No forced contracts'],
             cta: {
-              primary: { label: 'Inspect the hardware', href: '#hardware' },
-              secondary: { label: 'Request a quote', href: '/order' }
+              primary: { label: 'Inspect in 3D', href: '#hardware' },
+              secondary: { label: 'Request a Quote', href: '/quote' }
             }
           }
         ]
@@ -300,16 +321,11 @@ const jsonLd = {
       if (shell) {
         var onScroll = function () {
           var rect = shell.getBoundingClientRect();
-          var passed = rect.bottom <= window.innerHeight * 0.35;
-          document.body.classList.toggle('sw-flight-passed', passed);
+          document.body.classList.toggle('sw-flight-passed', rect.bottom <= window.innerHeight * 0.35);
         };
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
       }
     })();
   </script>
-
-  <script>
-    import '../scripts/home';
-  </script>
-</Base>
+</Shell>

@@ -1,0 +1,174 @@
+---
+import Shell from '../layouts/Shell.astro';
+import Stage3D, { type StageItem } from '../components/Stage3D.astro';
+
+const mk2Items: StageItem[] = [
+  {
+    id: 'mk2',
+    name: 'Arsenal MK2 Body Camera',
+    subtitle: 'Full-shift 1080p / 1296p',
+    description: 'Weather-sealed patrol body camera with hot-swappable battery, physical Fight Mode slider, built-in review screen, and remote light-bar activation.',
+    poster: '/products/body-camera-hero.webp',
+    glb: '/models/body-camera.glb',
+  },
+  {
+    id: 'charger',
+    name: 'MK2 Shift Charging Dock',
+    subtitle: 'Drop-in shift turnaround',
+    description: 'Rugged desktop dock that recharges the camera between watches and keeps spare batteries topped off for double shifts.',
+    poster: '/products/body-camera-charger-hero.webp',
+    glb: '/models/body-camera-charger.glb',
+  },
+];
+---
+
+<Shell
+  title="Arsenal MK2 Body Camera | 10-8 Video"
+  description="Rugged police body camera with 12+ hour hot-swappable power, Fight Mode physical slider, built-in field review screen, and zero mandatory monthly fees."
+>
+  <section class="cinema-hero">
+    <div class="cinema-hero__bg">
+      <img src="/stills/mk2.webp" alt="Arsenal MK2 police body camera in field conditions" />
+    </div>
+    <div class="wrap cinema-hero__grid">
+      <div class="cinema-hero__copy">
+        <p class="eyebrow">02 · Officer Worn</p>
+        <h1>Arsenal MK2<br />Body Camera.</h1>
+        <p class="lede">
+          Designed around the reality of patrol: hot-swappable shift power, an unmistakable
+          physical Fight Mode slider, built-in field playback, and automatic remote activation from
+          any patrol car light switch.
+        </p>
+        <div class="tag-row">
+          <span class="tag">12+ Hr Hot-Swap Battery</span>
+          <span class="tag">Fight Mode Slider</span>
+          <span class="tag">Built-In Review Screen</span>
+          <span class="tag">Zero Monthly Fees</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="/quote">Quote MK2 Units ↗</a>
+          <a class="btn btn--ghost" href="#mk2-3d">Inspect MK2 in 3D ↓</a>
+        </div>
+      </div>
+
+      <div class="telemetry-strip" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+        <div class="telemetry-cell">
+          <strong>140°</strong>
+          <span>Ultra-wide stabilized FOV</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>IP65</strong>
+          <span>Weather-sealed + Mil-Spec drop</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>$199</strong>
+          <span>Optional Remote Activation Kit</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>Lifetime</strong>
+          <span>Free firmware &amp; core updates</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 3D Stage -->
+  <section class="section grid-atmosphere" id="mk2-3d">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Interactive 3D Inspection</p>
+          <h2>Built for gloved hands and rough shifts.</h2>
+        </div>
+        <p>Rotate the MK2 and its charging dock to inspect the physical slider, lens shroud, and screen.</p>
+      </div>
+      <div data-reveal>
+        <Stage3D id="mk2-stage" items={mk2Items} />
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Bento -->
+  <section class="section">
+    <div class="wrap">
+      <div class="bento">
+        <article class="bento-card bento-card--span6" data-reveal>
+          <span class="eyebrow">Zero Downtime Power</span>
+          <h3>Hot-swappable battery system.</h3>
+          <p>
+            A single charge covers a full 12-hour patrol watch. When a call runs into overtime or a
+            double shift, officers swap in a fresh battery in seconds instead of pulling a camera
+            out of service.
+          </p>
+        </article>
+
+        <article class="bento-card bento-card--span6" data-reveal>
+          <span class="eyebrow">Tactile Control</span>
+          <h3>Fight Mode physical slider.</h3>
+          <p>
+            You should never have to look down at a tiny recessed button during a high-stress stop.
+            The positive physical slider confirms recording by touch and prevents accidental
+            shutoff during physical struggles.
+          </p>
+        </article>
+
+        <article class="bento-card bento-card--span4" data-reveal>
+          <span class="eyebrow">Hands-Free Start</span>
+          <h3>Remote activation from any car.</h3>
+          <p>
+            Pair with a 10-8 MDVR or add the $199 Remote Activation Kit (includes an extra battery)
+            to trigger MK2 recording automatically from any patrol car light switch.
+          </p>
+        </article>
+
+        <article class="bento-card bento-card--span4" data-reveal>
+          <span class="eyebrow">No Phone App Required</span>
+          <h3>Built-in field review.</h3>
+          <p>
+            Play back recordings directly on the rear screen on scene to confirm statements and
+            details without pairing a smartphone or needing cell service.
+          </p>
+        </article>
+
+        <article class="bento-card bento-card--span4" data-reveal>
+          <span class="eyebrow">Own Your Gear</span>
+          <h3>No subscription ransom.</h3>
+          <p>
+            Store footage on your own server with core Arsenal Command software included free and
+            lifetime firmware updates built into the purchase price.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Evolution Comparison -->
+  <section class="section grid-atmosphere">
+    <div class="wrap" data-reveal>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Generation Upgrade</p>
+          <h2>MK2 vs. Legacy Arsenal</h2>
+        </div>
+        <a class="btn btn--primary" href="/quote">Request MK2 Quote ↗</a>
+      </div>
+
+      <table class="spec-matrix">
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>Legacy Arsenal</th>
+            <th>Arsenal MK2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th>Activation</th><td>Manual button only</td><td>Physical Fight Mode slider + automatic remote trigger</td></tr>
+          <tr><th>Battery</th><td>Fixed internal pack</td><td>Hot-swappable 12+ hour patrol battery</td></tr>
+          <tr><th>Field of View</th><td>120° wide lens</td><td>140° ultra-wide with smart image stabilization</td></tr>
+          <tr><th>Field Playback</th><td>Station review</td><td>Built-in on-device screen, no smartphone app required</td></tr>
+          <tr><th>Updates</th><td>Free core software</td><td>Lifetime firmware and core Arsenal Command updates</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</Shell>

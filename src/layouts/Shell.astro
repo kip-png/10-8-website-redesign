@@ -1,0 +1,154 @@
+---
+import '../styles/obsidian.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+
+const links = [
+  { label: 'Overview', href: '/' },
+  { label: 'In-Car', href: '/in-car' },
+  { label: 'MK2 Body Cam', href: '/body-camera' },
+  { label: 'Command', href: '/command' },
+  { label: 'Storage', href: '/storage' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#05080d" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/barlow-600.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/fonts/barlow-400.ttf" as="font" type="font/ttf" crossorigin />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand-link" href="/" aria-label="10-8 Video home">
+        <img src="/brand/10-8-white.svg" width="152" height="45" alt="10-8 Video" />
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary">
+        {links.map((item) => (
+          <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>
+            {item.label}
+          </a>
+        ))}
+      </nav>
+
+      <a class="topbar-cta" href="/quote">Request a Quote <span aria-hidden="true">↗</span></a>
+
+      <button class="menu-btn" type="button" id="open-menu" aria-expanded="false" aria-controls="mobile-drawer">
+        Menu
+      </button>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="mobile-drawer-head">
+        <img src="/brand/10-8-white.svg" width="132" height="39" alt="10-8 Video" />
+        <button class="menu-btn" style="display:inline-flex" type="button" id="close-menu">Close ×</button>
+      </div>
+      {links.map((item) => (
+        <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>{item.label}</a>
+      ))}
+      <a href="/quote" aria-current={path === '/quote' ? 'page' : undefined}>Request a Quote ↗</a>
+    </div>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="/brand/10-8-white.svg" width="140" height="41" alt="10-8 Video" />
+            <p>
+              Agency-owned in-car video, body cameras, and on-premise evidence systems built in
+              Tennessee since 2008.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Hardware</h4>
+            <ul>
+              <li><a href="/in-car">Arsenal In-Car Video</a></li>
+              <li><a href="/body-camera">Arsenal MK2 Body Camera</a></li>
+              <li><a href="/storage">Agency Storage Server</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Platform</h4>
+            <ul>
+              <li><a href="/command">Arsenal Command Software</a></li>
+              <li><a href="/#pricing">Ownership &amp; Pro Pricing</a></li>
+              <li><a href="/quote">Request a Department Quote</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Headquarters</h4>
+            <ul>
+              <li><a href="tel:19312972292">1-931-297-2292</a></li>
+              <li><a href="tel:18887881048">Toll-free 888-788-1048</a></li>
+              <li><a href="mailto:sales@10-8video.com">sales@10-8video.com</a></li>
+              <li><span>Fayetteville, TN 37334</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-base">
+          <span>© 2026 10-8 Video Systems, LLC. Law enforcement owned and operated.</span>
+          <span>Work-in-progress dark showcase build.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (function () {
+        var openBtn = document.getElementById('open-menu');
+        var closeBtn = document.getElementById('close-menu');
+        var drawer = document.getElementById('mobile-drawer');
+        if (openBtn && closeBtn && drawer) {
+          openBtn.addEventListener('click', function () {
+            drawer.hidden = false;
+            openBtn.setAttribute('aria-expanded', 'true');
+          });
+          closeBtn.addEventListener('click', function () {
+            drawer.hidden = true;
+            openBtn.setAttribute('aria-expanded', 'false');
+          });
+        }
+
+        var reveals = document.querySelectorAll('[data-reveal]');
+        if ('IntersectionObserver' in window && reveals.length) {
+          var io = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-in');
+                  io.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 }
+          );
+          reveals.forEach(function (el) { io.observe(el); });
+        } else {
+          reveals.forEach(function (el) { el.classList.add('is-in'); });
+        }
+      })();
+    </script>
+  </body>
+</html>

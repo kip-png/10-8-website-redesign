@@ -1,0 +1,190 @@
+---
+export interface StageItem {
+  id: string;
+  name: string;
+  subtitle: string;
+  description: string;
+  poster: string;
+  glb: string;
+  href?: string;
+  linkLabel?: string;
+}
+
+interface Props {
+  id?: string;
+  items: StageItem[];
+}
+
+const { id = 'stage3d', items } = Astro.props;
+const first = items[0];
+---
+
+<div class="stage3d" data-stage3d id={id} data-items={JSON.stringify(items)}>
+  <div class="stage3d__list" role="group" aria-label="Select hardware model">
+    {items.map((item, idx) => (
+      <button
+        type="button"
+        class="stage3d__tab"
+        data-stage-pick={item.id}
+        aria-pressed={idx === 0 ? 'true' : 'false'}
+      >
+        <strong>{item.name}</strong>
+        <small>{item.subtitle}</small>
+      </button>
+    ))}
+  </div>
+
+  <div class="stage3d__canvas">
+    <div class="stage3d__viewport">
+      <span class="stage3d__status" data-stage-status>Studio render · Click Inspect in 3D to orbit</span>
+      <img
+        class="stage3d__poster"
+        data-stage-poster
+        src={first.poster}
+        alt={`3D visualization of ${first.name}`}
+        loading="lazy"
+      />
+      <div class="stage3d__host" data-stage-host hidden></div>
+      <div class="stage3d__controls">
+        <button type="button" class="btn btn--white" data-stage-launch>Inspect in 3D ↗</button>
+        <button type="button" class="btn btn--ghost" data-stage-reset hidden>Reset orbit</button>
+        <button type="button" class="btn btn--ghost" data-stage-close hidden>Back to render</button>
+      </div>
+    </div>
+
+    <div class="stage3d__bar">
+      <div>
+        <h3 data-stage-title>{first.name}</h3>
+        <p data-stage-desc>{first.description}</p>
+      </div>
+      {first.href && (
+        <a class="btn btn--ghost" data-stage-link href={first.href}>
+          {first.linkLabel || 'Explore specs'} ↗
+        </a>
+      )}
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    var VIEWER_URL = '/vendor/model-viewer-4.1.0.min.js';
+    var loaderPromise = null;
+
+    document.querySelectorAll('[data-stage3d]').forEach(function (root) {
+      if (root.dataset.wired) return;
+      root.dataset.wired = '1';
+
+      var items = JSON.parse(root.dataset.items || '[]');
+      var byId = {};
+      items.forEach(function (i) { byId[i.id] = i; });
+      var activeId = items[0] ? items[0].id : null;
+
+      var poster = root.querySelector('[data-stage-poster]');
+      var host = root.querySelector('[data-stage-host]');
+      var status = root.querySelector('[data-stage-status]');
+      var launch = root.querySelector('[data-stage-launch]');
+      var reset = root.querySelector('[data-stage-reset]');
+      var close = root.querySelector('[data-stage-close]');
+      var title = root.querySelector('[data-stage-title]');
+      var desc = root.querySelector('[data-stage-desc]');
+      var link = root.querySelector('[data-stage-link]');
+      var tabs = Array.from(root.querySelectorAll('[data-stage-pick]'));
+
+      var viewer = null;
+      var token = 0;
+
+      function showPoster() {
+        token += 1;
+        if (viewer) { viewer.removeAttribute('src'); viewer.remove(); viewer = null; }
+        host.hidden = true;
+        poster.hidden = false;
+        launch.hidden = false;
+        launch.disabled = false;
+        reset.hidden = true;
+        close.hidden = true;
+        status.textContent = 'Studio render · Click Inspect in 3D to orbit';
+      }
+
+      async function open3D() {
+        var myToken = ++token;
+        var item = byId[activeId];
+        if (!item) return;
+        launch.disabled = true;
+        close.hidden = false;
+        status.textContent = 'Loading interactive 3D model...';
+        try {
+          if (!loaderPromise) loaderPromise = import(VIEWER_URL);
+          await loaderPromise;
+          await customElements.whenDefined('model-viewer');
+          if (myToken !== token) return;
+
+          if (viewer) { viewer.removeAttribute('src'); viewer.remove(); }
+          viewer = document.createElement('model-viewer');
+          viewer.setAttribute('alt', 'Interactive 3D model of ' + item.name);
+          viewer.setAttribute('camera-controls', '');
+          viewer.setAttribute('touch-action', 'pan-y');
+          viewer.setAttribute('interaction-prompt', 'none');
+          viewer.setAttribute('shadow-intensity', '0.7');
+          viewer.setAttribute('exposure', '1.15');
+          viewer.setAttribute('src', item.glb);
+          viewer.addEventListener('load', function () {
+            if (myToken !== token) return;
+            host.hidden = false;
+            poster.hidden = true;
+            launch.hidden = true;
+            launch.disabled = false;
+            reset.hidden = false;
+            status.textContent = item.name + ' · Drag to orbit, scroll to zoom';
+          });
+          viewer.addEventListener('error', function () {
+            if (myToken !== token) return;
+            showPoster();
+            status.textContent = 'Could not load 3D model. Showing studio render.';
+          });
+          host.appendChild(viewer);
+        } catch (e) {
+          if (myToken === token) {
+            showPoster();
+            status.textContent = 'Could not load 3D viewer. Showing studio render.';
+          }
+        }
+      }
+
+      function selectItem(id) {
+        if (!byId[id] || id === activeId) return;
+        activeId = id;
+        var item = byId[id];
+        var was3D = !host.hidden;
+        tabs.forEach(function (t) {
+          t.setAttribute('aria-pressed', String(t.dataset.stagePick === id));
+        });
+        poster.src = item.poster;
+        poster.alt = '3D visualization of ' + item.name;
+        title.textContent = item.name;
+        desc.textContent = item.description;
+        if (link && item.href) {
+          link.href = item.href;
+          link.textContent = (item.linkLabel || 'Explore specs') + ' ↗';
+        }
+        if (was3D) {
+          open3D();
+        } else {
+          showPoster();
+        }
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () { selectItem(t.dataset.stagePick); });
+      });
+      launch.addEventListener('click', open3D);
+      close.addEventListener('click', showPoster);
+      reset.addEventListener('click', function () {
+        if (viewer && typeof viewer.resetTurntableRotation === 'function') {
+          viewer.cameraOrbit = 'auto auto auto';
+          viewer.fieldOfView = 'auto';
+        }
+      });
+    });
+  })();
+</script>

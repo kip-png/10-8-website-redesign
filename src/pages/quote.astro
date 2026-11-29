@@ -1,0 +1,130 @@
+---
+import Shell from '../layouts/Shell.astro';
+---
+
+<Shell
+  title="Request a Department Quote | 10-8 Video"
+  description="Configure your patrol fleet count, body cameras, agency storage, and optional Arsenal Command Pro seats for a clear, itemized quote from 10-8 Video."
+>
+  <section class="cinema-hero grid-atmosphere" style="min-height: auto; padding-bottom: 84px;">
+    <div class="wrap">
+      <div style="max-width: 720px; margin-bottom: 44px;">
+        <p class="eyebrow">Direct Department Quote</p>
+        <h1>Build your quote<br />without the sales runaround.</h1>
+        <p class="lede" style="margin-top: 16px;">
+          Tell us your patrol count and what gear you are evaluating. A real specialist in
+          Fayetteville, Tennessee will return an itemized ownership quote within one business day.
+        </p>
+      </div>
+
+      <div class="bento">
+        <div class="bento-card bento-card--span7">
+          <form id="quote-form" class="form-grid" novalidate>
+            <div class="field">
+              <label for="q-agency">Agency or Department Name *</label>
+              <input id="q-agency" name="agency" type="text" required placeholder="e.g. Lincoln County Sheriff's Office" />
+            </div>
+            <div class="field">
+              <label for="q-name">Your Name &amp; Rank *</label>
+              <input id="q-name" name="name" type="text" required placeholder="e.g. Chief Jordan Ellis" />
+            </div>
+            <div class="field">
+              <label for="q-email">Work Email *</label>
+              <input id="q-email" name="email" type="email" required placeholder="chief@agency.gov" />
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone Number</label>
+              <input id="q-phone" name="phone" type="tel" placeholder="(931) 555-0148" />
+            </div>
+            <div class="field">
+              <label for="q-officers">Sworn Officers / Body Cameras</label>
+              <input id="q-officers" name="officers" type="number" min="0" value="12" />
+            </div>
+            <div class="field">
+              <label for="q-cars">Patrol Vehicles</label>
+              <input id="q-cars" name="cars" type="number" min="0" value="6" />
+            </div>
+
+            <div class="field field--full">
+              <label>Systems to Include</label>
+              <div class="chip-grid">
+                <label class="chip-check"><input type="checkbox" name="sys" value="Arsenal In-Car Video" checked /> Arsenal In-Car Video</label>
+                <label class="chip-check"><input type="checkbox" name="sys" value="Arsenal MK2 Body Cameras" checked /> Arsenal MK2 Body Cameras</label>
+                <label class="chip-check"><input type="checkbox" name="sys" value="Agency Storage Server" checked /> Agency Storage Server</label>
+                <label class="chip-check"><input type="checkbox" name="sys" value="Arsenal Command Pro" /> Arsenal Command Pro</label>
+              </div>
+            </div>
+
+            <div class="field field--full">
+              <label for="q-notes">Timeline, Grant Window, or Notes</label>
+              <textarea id="q-notes" name="notes" placeholder="Share retention requirements, current camera setup, or target budget date..."></textarea>
+            </div>
+
+            <div class="field field--full">
+              <button type="submit" class="btn btn--primary" style="width: max-content;">Preview &amp; Submit Quote Request ↗</button>
+              <p id="q-status" style="margin-top: 12px; font-size: 14.5px; color: var(--accent);" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="bento-card bento-card--span5" style="justify-content: space-between;">
+          <div>
+            <span class="eyebrow">Live Configuration Summary</span>
+            <h3>Your Draft Scope</h3>
+            <p id="q-summary" style="margin-top: 10px;">
+              12 officers · 6 patrol vehicles · Arsenal In-Car Video, Arsenal MK2 Body Cameras,
+              Agency Storage Server. Core Arsenal Command software included at $0/mo.
+            </p>
+          </div>
+
+          <div style="margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--border); display: grid; gap: 14px;">
+            <span class="eyebrow" style="margin-bottom: 0;">Talk to Tennessee Directly</span>
+            <div>
+              <strong style="display: block; font-size: 20px;"><a href="tel:19312972292">1-931-297-2292</a></strong>
+              <span style="font-size: 14px; color: var(--ink-soft);">Toll-free: <a href="tel:18887881048" style="color: var(--accent);">888-788-1048</a></span>
+            </div>
+            <div style="font-size: 14.5px; color: var(--ink-soft);">
+              <a href="mailto:sales@10-8video.com" style="color: var(--accent);">sales@10-8video.com</a><br />
+              1423 Huntsville HWY. Suite F<br />
+              Fayetteville, TN 37334<br />
+              Monday to Friday, 8 AM to 5 PM CST
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var form = document.getElementById('quote-form');
+      var summary = document.getElementById('q-summary');
+      var status = document.getElementById('q-status');
+      if (!form || !summary || !status) return;
+
+      function refreshSummary() {
+        var officers = Number(document.getElementById('q-officers').value || 0);
+        var cars = Number(document.getElementById('q-cars').value || 0);
+        var checks = Array.from(form.querySelectorAll('input[name="sys"]:checked')).map(function (c) { return c.value; });
+        var hasPro = checks.indexOf('Arsenal Command Pro') !== -1;
+        var proNote = hasPro
+          ? (officers <= 15 ? 'Optional Pro est: $35/officer/mo.' : officers <= 30 ? 'Optional Pro est: $32/officer/mo.' : 'Optional Pro: custom 31+ tier.')
+          : 'Core Arsenal Command software included at $0/mo.';
+        summary.textContent =
+          officers + ' officers · ' + cars + ' patrol vehicles · ' +
+          (checks.length ? checks.join(', ') : 'Custom equipment mix') + '. ' + proNote;
+      }
+
+      form.addEventListener('input', refreshSummary);
+      form.addEventListener('change', refreshSummary);
+      refreshSummary();
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.reportValidity()) return;
+        var agency = document.getElementById('q-agency').value.trim();
+        status.textContent = 'Quote scope captured for ' + agency + ' (local showcase preview; live submission endpoint wired at launch).';
+      });
+    })();
+  </script>
+</Shell>

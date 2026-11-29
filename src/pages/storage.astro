@@ -1,0 +1,181 @@
+---
+import Shell from '../layouts/Shell.astro';
+---
+
+<Shell
+  title="Arsenal Agency Storage Server | 10-8 Video"
+  description="Dedicated on-premise police evidence storage (6 TB to 60 TB+) with RAID redundancy, AES-256 encryption, UPS backup, and complete workstation hardware."
+>
+  <section class="cinema-hero">
+    <div class="cinema-hero__bg">
+      <img src="/stills/server.webp" alt="Arsenal on-premise evidence storage server" />
+    </div>
+    <div class="wrap cinema-hero__grid">
+      <div class="cinema-hero__copy">
+        <p class="eyebrow">03 · Agency Vault</p>
+        <h1>Your evidence.<br />Inside your walls.</h1>
+        <p class="lede">
+          A dedicated, near-silent tower server built specifically for 10-8 Video workflows. Sized
+          for your fleet and retention rules once, owned outright, with zero per-gigabyte cloud
+          invoices climbing every fiscal year.
+        </p>
+        <div class="tag-row">
+          <span class="tag">6 TB to 60 TB+ Usable</span>
+          <span class="tag">Hardware RAID</span>
+          <span class="tag">UPS Backup Included</span>
+          <span class="tag">AES-256 Encryption</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#estimator">Estimate Your Storage ↓</a>
+          <a class="btn btn--ghost" href="/quote">Request Server Quote ↗</a>
+        </div>
+      </div>
+
+      <div class="telemetry-strip" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+        <div class="telemetry-cell">
+          <strong>6 to 60 TB+</strong>
+          <span>Expandable usable RAID storage</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>AES-256</strong>
+          <span>Encrypted at rest &amp; in transit</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>27" IPS</strong>
+          <span>Monitor, keyboard &amp; UPS included</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>$0 / mo</strong>
+          <span>Zero per-GB cloud invoices</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Storage Estimator -->
+  <section class="section grid-atmosphere" id="estimator">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Interactive Sizing Tool</p>
+          <h2>Estimate your agency's storage tier.</h2>
+        </div>
+        <p>
+          Move the sliders to match your roster and retention window. This gives a quick planning
+          ballpark before we run an exact engineering calculation for your quote.
+        </p>
+      </div>
+
+      <div class="bento" data-reveal>
+        <div class="bento-card bento-card--span7">
+          <div class="field" style="margin-bottom: 18px;">
+            <label for="est-officers">Body cameras deployed: <strong id="val-officers" style="color: var(--accent);">12</strong></label>
+            <input id="est-officers" type="range" min="1" max="80" value="12" />
+          </div>
+          <div class="field" style="margin-bottom: 18px;">
+            <label for="est-cars">In-car patrol systems: <strong id="val-cars" style="color: var(--accent);">6</strong></label>
+            <input id="est-cars" type="range" min="0" max="50" value="6" />
+          </div>
+          <div class="field" style="margin-bottom: 18px;">
+            <label for="est-hours">Average recorded hours / unit / day: <strong id="val-hours" style="color: var(--accent);">2.0</strong> hrs</label>
+            <input id="est-hours" type="range" min="0.5" max="6" step="0.5" value="2" />
+          </div>
+          <div class="field">
+            <label for="est-days">Standard retention period: <strong id="val-days" style="color: var(--accent);">180</strong> days</label>
+            <input id="est-days" type="range" min="30" max="730" step="30" value="180" />
+          </div>
+        </div>
+
+        <div class="bento-card bento-card--span5" style="border-color: rgba(82, 185, 255, 0.36); justify-content: center;">
+          <span class="eyebrow">Recommended Planning Tier</span>
+          <div class="stat" id="out-tier">12 TB<span> RAID</span></div>
+          <p id="out-detail" style="margin-top: 8px;">
+            Estimated active archive footprint: ~5.2 TB (includes 35% headroom for evidentiary holds
+            and case growth).
+          </p>
+          <div class="btn-row" style="margin-top: 20px;">
+            <a class="btn btn--primary" href="/quote">Quote This Configuration ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workstation-in-a-Box Bento -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Ready Out of the Box</p>
+          <h2>A complete evidence workstation, not a bare rack box.</h2>
+        </div>
+        <p>Every Arsenal Storage Server arrives preconfigured for your department's workflow.</p>
+      </div>
+
+      <div class="bento">
+        <article class="bento-card bento-card--span4" data-reveal>
+          <span class="eyebrow">Redundancy</span>
+          <h3>Internal Hardware RAID</h3>
+          <p>Built-in drive redundancy keeps your archive running even if an individual drive fails.</p>
+        </article>
+        <article class="bento-card bento-card--span4" data-reveal>
+          <span class="eyebrow">Power Protection</span>
+          <h3>UPS Battery Backup Included</h3>
+          <p>Protects active Wi-Fi offloads and open database writes during station power flickers.</p>
+        </article>
+        <article class="bento-card bento-card--span4" data-reveal>
+          <span class="eyebrow">Turnkey Station</span>
+          <h3>27" IPS Monitor &amp; Peripherals</h3>
+          <p>Ships with a 27-inch IPS display, Logitech keyboard and mouse, and speakers in a near-silent tower.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var o = document.getElementById('est-officers');
+      var c = document.getElementById('est-cars');
+      var h = document.getElementById('est-hours');
+      var d = document.getElementById('est-days');
+      var vo = document.getElementById('val-officers');
+      var vc = document.getElementById('val-cars');
+      var vh = document.getElementById('val-hours');
+      var vd = document.getElementById('val-days');
+      var tier = document.getElementById('out-tier');
+      var detail = document.getElementById('out-detail');
+
+      function update() {
+        var officers = Number(o.value);
+        var cars = Number(c.value);
+        var hours = Number(h.value);
+        var days = Number(d.value);
+        vo.textContent = String(officers);
+        vc.textContent = String(cars);
+        vh.textContent = hours.toFixed(1);
+        vd.textContent = String(days);
+
+        // ~1.4 GB/hr H.265 1080p per body cam, ~2.2 GB/hr dual-channel in-car
+        var gbPerDay = officers * hours * 1.4 + cars * hours * 2.2;
+        var rawTB = (gbPerDay * days) / 1000;
+        var plannedTB = rawTB * 1.35;
+
+        var rec = '6 TB';
+        if (plannedTB > 48) rec = '60 TB+';
+        else if (plannedTB > 32) rec = '48 TB';
+        else if (plannedTB > 20) rec = '32 TB';
+        else if (plannedTB > 12) rec = '20 TB';
+        else if (plannedTB > 6) rec = '12 TB';
+
+        tier.innerHTML = rec + '<span> RAID</span>';
+        detail.textContent =
+          'Estimated active archive footprint: ~' +
+          plannedTB.toFixed(1) +
+          ' TB (includes 35% headroom for evidentiary holds and fleet growth).';
+      }
+
+      [o, c, h, d].forEach(function (el) { el.addEventListener('input', update); });
+      update();
+    })();
+  </script>
+</Shell>

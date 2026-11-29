@@ -1,0 +1,139 @@
+---
+import Shell from '../layouts/Shell.astro';
+
+const stages = [
+  { num: '01', title: 'Capture', body: 'In-car and body-worn cameras stamp every clip with officer ID, vehicle ID, timestamp, and activation trigger.' },
+  { num: '02', title: 'Automatic Transfer', body: 'Recordings move via charging docks, station 802.11ax Wi-Fi, or your local agency network without manual SD handling.' },
+  { num: '03', title: 'Hash Verification', body: 'Arsenal Command locks the untouched original and records a cryptographic hash to prove bit-for-bit courtroom authenticity.' },
+  { num: '04', title: 'Tag & Classify', body: 'Attach incident numbers, offense categories, retention schedules, and case notes so clerks locate clips in seconds.' },
+  { num: '05', title: 'Role-Based Access', body: 'Department policy dictates who can view, place legal holds, export discovery copies, or approve scheduled purges.' },
+  { num: '06', title: 'Synchronized Review', body: 'Inspect multi-angle in-car and body-camera clips side by side with every playback and export recorded in the audit log.' },
+  { num: '07', title: 'Redact & Disclose', body: 'Export verifiable courtroom packages in Free, or unlock integrated redaction and secure prosecutor sharing in Pro.' },
+  { num: '08', title: 'Local Recovery', body: 'Protected by hardware RAID, UPS battery backup, and agency-controlled local backups with zero cloud ransom.' },
+];
+---
+
+<Shell
+  title="Arsenal Command Evidence Software | 10-8 Video"
+  description="Agency-controlled digital evidence software: ingest, hash verification, review, audit logging, and courtroom export included free with supported hardware, plus optional Pro workflows."
+>
+  <section class="cinema-hero grid-atmosphere" style="min-height: 66vh;">
+    <div class="wrap cinema-hero__grid">
+      <div class="cinema-hero__copy">
+        <p class="eyebrow">04 · Evidence Platform</p>
+        <img src="/brand/arsenal-dark.svg" width="320" height="76" alt="Arsenal" style="margin-bottom: 22px;" />
+        <h1>Everything after<br />the recording stops.</h1>
+        <p class="lede">
+          Arsenal Command turns raw shift video into courtroom-ready evidence under your own roof.
+          Core ingest, search, audit logging, and export ship included with supported 10-8 hardware
+          at zero monthly fee.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="/quote">Request a Demo &amp; Quote ↗</a>
+          <a class="btn btn--ghost" href="#tiers">Compare Free vs. Pro ↓</a>
+        </div>
+      </div>
+
+      <div class="telemetry-strip" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+        <div class="telemetry-cell">
+          <strong>$0 / mo</strong>
+          <span>Core platform with hardware</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>$35 / mo</strong>
+          <span>Optional Pro (1 to 15 officers)</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>$32 / mo</strong>
+          <span>Optional Pro (16 to 30 officers)</span>
+        </div>
+        <div class="telemetry-cell">
+          <strong>0 Lock-In</strong>
+          <span>Cancel Pro, stay on Free</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8-Stage Lifecycle -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Chain of Custody</p>
+          <h2>Eight steps from stop to subpoena.</h2>
+        </div>
+        <p>
+          Designed for real evidence clerks and supervisors, not dedicated IT departments. Every
+          handoff is logged and verifiable.
+        </p>
+      </div>
+
+      <div class="bento">
+        {stages.map((s) => (
+          <article class="bento-card bento-card--span3" style="grid-column: span 3;" data-reveal>
+            <span class="eyebrow">{s.num}</span>
+            <h3>{s.title}</h3>
+            <p>{s.body}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Free vs Pro Matrix -->
+  <section class="section grid-atmosphere" id="tiers">
+    <div class="wrap" data-reveal>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Transparent Licensing</p>
+          <h2>Free vs. Arsenal Command Pro</h2>
+        </div>
+        <p>
+          Declining or cancelling Pro never disables your cameras, never requires a reinstall, and
+          never cuts off access to recordings your agency already owns.
+        </p>
+      </div>
+
+      <table class="spec-matrix">
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>Arsenal Command Free (Included)</th>
+            <th>Arsenal Command Pro ($35 / $32 / Custom)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th>Ingest, Tagging &amp; Search</th><td>Included</td><td>Included</td></tr>
+          <tr><th>Playback &amp; Chain-of-Custody Logs</th><td>Included</td><td>Included</td></tr>
+          <tr><th>Manual Courtroom Export</th><td>Included</td><td>Included</td></tr>
+          <tr><th>Retention-Policy Automation &amp; Updates</th><td>Included</td><td>Included</td></tr>
+          <tr><th>Multi-Machine Team Workflows</th><td>Single workstation</td><td>Included across authorized agency seats</td></tr>
+          <tr><th>Integrated Video Redaction</th><td>External workflow</td><td>Built directly into Arsenal Command</td></tr>
+          <tr><th>Wireless Download Integration</th><td>Standard station workflow</td><td>Automated Pro fleet integration</td></tr>
+          <tr><th>Secure External Prosecutor Sharing</th><td>Manual export</td><td>Controlled digital case sharing</td></tr>
+          <tr><th>Advanced Roles &amp; Case Building</th><td>Core permissions</td><td>Granular roles and multi-clip case packages</td></tr>
+        </tbody>
+      </table>
+
+      <div class="bento-card bento-card--span12" style="margin-top: 24px;">
+        <span class="eyebrow">Honest Security Note</span>
+        <h3>CJIS compliance is a shared responsibility.</h3>
+        <p>
+          No camera or software package makes an agency compliant by itself. Arsenal Command pairs
+          AES-256 encryption, FIPS 140-2 validated cryptography, role permissions, and audit trails
+          with your department's physical security, network controls, and retention policy.
+        </p>
+      </div>
+    </div>
+  </section>
+</Shell>
+
+<style>
+  @media (max-width: 1040px) {
+    .bento-card--span3 { grid-column: span 6 !important; }
+  }
+  @media (max-width: 680px) {
+    .bento-card--span3 { grid-column: span 12 !important; }
+  }
+</style>
