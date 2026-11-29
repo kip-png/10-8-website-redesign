@@ -1,0 +1,26 @@
+{
+  "name": "10-8 Video Systems",
+  "short_name": "10-8 Video",
+  "description": "In-car video, body cameras, and agency-controlled evidence storage for U.S. law enforcement.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f5f6f8",
+  "theme_color": "#f5f6f8",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
