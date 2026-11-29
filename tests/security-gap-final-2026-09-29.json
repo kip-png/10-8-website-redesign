@@ -1,0 +1,520 @@
+{
+  "schema": 1,
+  "observed_at": "2026-09-30T03:46:07.662661+00:00",
+  "phase": "followup",
+  "scope": "10-8video.com",
+  "request_count": 6,
+  "scripts_omitted_by_budget": 0,
+  "results": [
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/app/page.js",
+      "observed_at": "2026-09-30T03:46:04.238001+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/app/page.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://develop.10-8video.com/_next/static/chunks/app/page.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:46:04 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303d08ec1eabef-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 911416,
+        "sha256": "bb93f517eb84d7c739c50c9361665c7a5c79d75466ed9b5706a5269357301625",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [
+          "/api/image.js",
+          "/api/link.js"
+        ],
+        "owned_urls": [
+          "https://www.10-8video.com",
+          "https://www.10-8video.com/search?[query-redacted]"
+        ],
+        "inline_source_map_count": 46,
+        "source_maps": [],
+        "decoded_source_maps": 46,
+        "maps_with_source_content": 14,
+        "application_source_paths": [
+          "webpack://_N_E/./app/page.tsx?7603",
+          "webpack://_N_E/./components/FaqSection.tsx?c587",
+          "webpack://_N_E/./components/FeatureGrid.tsx?da8d",
+          "webpack://_N_E/./components/ImpactStats.tsx?d683",
+          "webpack://_N_E/./components/ScrollReveal.tsx?9f3c"
+        ],
+        "application_sources_with_content": [
+          "webpack://_N_E/./app/page.tsx?7603",
+          "webpack://_N_E/./components/FaqSection.tsx?c587",
+          "webpack://_N_E/./components/FeatureGrid.tsx?da8d",
+          "webpack://_N_E/./components/ImpactStats.tsx?d683",
+          "webpack://_N_E/./components/ScrollReveal.tsx?9f3c"
+        ],
+        "embedded_next_versions": [],
+        "development_markers": [
+          "webpack-internal://"
+        ],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 2,
+          "sourceMappingURL": 82
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/app/layout.js",
+      "observed_at": "2026-09-30T03:46:04.882825+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/app/layout.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://develop.10-8video.com/_next/static/chunks/app/layout.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:46:05 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303d0cedb75839-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 771972,
+        "sha256": "d784555f2ea27f25d89c32f7d4ec5bc1ec193289d9c88a690d69acc81e5adbf0",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [
+          "/api/image.js",
+          "/api/link.js",
+          "/api/navigation.js"
+        ],
+        "owned_urls": [],
+        "inline_source_map_count": 52,
+        "source_maps": [],
+        "decoded_source_maps": 52,
+        "maps_with_source_content": 16,
+        "application_source_paths": [
+          "webpack://_N_E/./app/globals.css?f11b",
+          "webpack://_N_E/./components/MainHeader.tsx?750e"
+        ],
+        "application_sources_with_content": [
+          "webpack://_N_E/./app/globals.css?f11b",
+          "webpack://_N_E/./components/MainHeader.tsx?750e"
+        ],
+        "embedded_next_versions": [],
+        "development_markers": [
+          "webpack-internal://"
+        ],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 13,
+          "sourceMappingURL": 93
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/apply/dealer",
+      "observed_at": "2026-09-30T03:46:05.540135+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/apply/dealer"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://dealers.10-8video.com/apply/dealer",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:46:05 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000"
+        ],
+        "vary": [
+          "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303d112ec84bab-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 9573,
+        "sha256": "dbcc171338ccd954167a77eadc281e7e38555544203b455b0e8a455bdcd87e81",
+        "looks_html": true,
+        "title": "Dealer Onboarding Request | 10-8 Dealer Portal",
+        "links": [
+          "https://dealers.10-8video.com/",
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/apply/dealer/page-fee1ad7d0828c69e.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js",
+          "https://dealers.10-8video.com/_next/static/css/1ffe99b5611e48c0.css",
+          "https://dealers.10-8video.com/auth/sign-in/dealer"
+        ],
+        "script_urls": [
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/apply/dealer/page-fee1ad7d0828c69e.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js"
+        ],
+        "form_actions": [
+          "https://dealers.10-8video.com/apply/dealer"
+        ],
+        "input_names": [
+          "$ACTION_1:0",
+          "$ACTION_1:1",
+          "$ACTION_KEY",
+          "$ACTION_REF_1",
+          "company",
+          "email",
+          "faxNumber",
+          "formStartedAt",
+          "message",
+          "name",
+          "phone",
+          "stateOrTerritory",
+          "website"
+        ],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/apply/sales-rep",
+      "observed_at": "2026-09-30T03:46:06.133603+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/apply/sales-rep"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://dealers.10-8video.com/apply/sales-rep",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:46:06 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000"
+        ],
+        "vary": [
+          "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303d14bf7d8045-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 9214,
+        "sha256": "59a4e2688494e24cff1bbb005bcf4942c79e5f2b4189c3b95600d5bad1dcbb84",
+        "looks_html": true,
+        "title": "Sales Rep Application | 10-8 Dealer Portal",
+        "links": [
+          "https://dealers.10-8video.com/",
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/apply/sales-rep/page-1f1aa78385b7e031.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js",
+          "https://dealers.10-8video.com/_next/static/css/1ffe99b5611e48c0.css",
+          "https://dealers.10-8video.com/auth/sign-in/sales-rep"
+        ],
+        "script_urls": [
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/apply/sales-rep/page-1f1aa78385b7e031.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js"
+        ],
+        "form_actions": [
+          "https://dealers.10-8video.com/apply/sales-rep"
+        ],
+        "input_names": [
+          "$ACTION_1:0",
+          "$ACTION_1:1",
+          "$ACTION_KEY",
+          "$ACTION_REF_1",
+          "address",
+          "company",
+          "email",
+          "faxNumber",
+          "formStartedAt",
+          "name",
+          "phone"
+        ],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/auth/sign-in/dealer",
+      "observed_at": "2026-09-30T03:46:06.703618+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/auth/sign-in/dealer"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://dealers.10-8video.com/auth/sign-in/dealer",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:46:06 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000"
+        ],
+        "vary": [
+          "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303d184e1169b1-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 9316,
+        "sha256": "0f9657986bf1c49aaa68758f138abfc21370648204291e5882e64c48e619773f",
+        "looks_html": true,
+        "title": "Dealer Sign-In | 10-8 Dealer Portal",
+        "links": [
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/auth/sign-in/dealer/page-c5eb94406b838b89.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js",
+          "https://dealers.10-8video.com/_next/static/css/1ffe99b5611e48c0.css",
+          "https://dealers.10-8video.com/auth/forgot-password?[query-redacted]",
+          "https://dealers.10-8video.com/auth/sign-in"
+        ],
+        "script_urls": [
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/auth/sign-in/dealer/page-c5eb94406b838b89.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js"
+        ],
+        "form_actions": [
+          "https://dealers.10-8video.com/auth/sign-in/dealer"
+        ],
+        "input_names": [
+          "$ACTION_1:0",
+          "$ACTION_1:1",
+          "$ACTION_KEY",
+          "$ACTION_REF_1",
+          "email",
+          "intentRole",
+          "password"
+        ],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/auth/sign-in/sales-rep",
+      "observed_at": "2026-09-30T03:46:07.245381+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/auth/sign-in/sales-rep"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://dealers.10-8video.com/auth/sign-in/sales-rep",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:46:07 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000"
+        ],
+        "vary": [
+          "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303d1baaf5b696-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 9325,
+        "sha256": "79e6342eb20a66346850989408e23f91261dff37a2fd01d5fd02dd1797b9d48c",
+        "looks_html": true,
+        "title": "Sales Rep Sign-In | 10-8 Dealer Portal",
+        "links": [
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/auth/sign-in/sales-rep/page-c5eb94406b838b89.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js",
+          "https://dealers.10-8video.com/_next/static/css/1ffe99b5611e48c0.css",
+          "https://dealers.10-8video.com/auth/forgot-password?[query-redacted]",
+          "https://dealers.10-8video.com/auth/sign-in"
+        ],
+        "script_urls": [
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/auth/sign-in/sales-rep/page-c5eb94406b838b89.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js"
+        ],
+        "form_actions": [
+          "https://dealers.10-8video.com/auth/sign-in/sales-rep"
+        ],
+        "input_names": [
+          "$ACTION_1:0",
+          "$ACTION_1:1",
+          "$ACTION_KEY",
+          "$ACTION_REF_1",
+          "email",
+          "intentRole",
+          "password"
+        ],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    }
+  ]
+}

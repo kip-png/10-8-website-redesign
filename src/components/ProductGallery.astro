@@ -1,0 +1,45 @@
+---
+/**
+ * Product hero media for the four hardware pages. Static art rather than the
+ * 3D viewer: the viewer stays on the homepage where it has room to breathe, and
+ * these pages keep a fast first paint.
+ */
+interface Props {
+  route: string;
+}
+
+const MEDIA: Record<string, { image: string; alt: string; caption: string }> = {
+  '/products/arsenal-in-car': {
+    image: '/products/in-car-dvr-hero.webp',
+    alt: 'Arsenal in-car video system: windshield-mounted front camera, DVR body and rear IR camera',
+    caption: 'Front camera, DVR body, rear IR camera. Records on lights, not on a login.',
+  },
+  '/products/arsenal-mk2-body-camera': {
+    image: '/products/body-camera-hero.webp',
+    alt: 'Arsenal MK2 body camera front view with mounting clip',
+    caption: '12+ hour runtime, hot-swappable battery, field review with no app.',
+  },
+  '/products/multi-camera-coverage': {
+    image: '/products/rear-camera-ir-hero.webp',
+    alt: 'Rear-facing infrared camera for low-light vehicle coverage',
+    caption: 'Coverage where a single lens cannot reach.',
+  },
+  '/products/arsenal-storage-server': {
+    image: '/products/arsenal-storage-server-photo.png',
+    alt: 'Arsenal on-premises evidence storage server',
+    caption: 'Evidence on hardware your agency owns, in the building you control.',
+  },
+};
+
+const { route } = Astro.props;
+const media = MEDIA[route];
+---
+
+{
+  media && (
+    <figure class="product-hero">
+      <img src={media.image} alt={media.alt} width="1200" height="800" loading="eager" decoding="async" />
+      <figcaption>{media.caption}</figcaption>
+    </figure>
+  )
+}

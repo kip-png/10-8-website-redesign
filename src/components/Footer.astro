@@ -1,0 +1,47 @@
+---
+import { NAV, ORG, LEGAL_LINKS } from '../lib/site';
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="/brand/10-8-color.svg" width="162" height="48" alt={ORG.name} />
+        <p>{ORG.tagline}. {ORG.legalName} — law enforcement owned and operated since {ORG.founded}.</p>
+      </div>
+
+      {NAV.filter((g) => g.label !== 'Company').map((group) => (
+        <div class="footer-col">
+          <h2>{group.label}</h2>
+          <ul>
+            {group.items.map((item) => (
+              <li><a href={item.href}>{item.label}</a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <div class="footer-contact">
+          <a href={ORG.phoneHref}>{ORG.phone}</a>
+          <a href={ORG.tollFreeHref}>Toll-free {ORG.tollFree}</a>
+          <a href={ORG.emailHref}>{ORG.email}</a>
+          <span>{ORG.street}</span>
+          <span>{ORG.city}, {ORG.region} {ORG.postal}</span>
+          <span>{ORG.hours}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© {year} {ORG.legalName}. All rights reserved.</span>
+      <nav aria-label="Legal and policy">
+        {LEGAL_LINKS.map((link) => <a href={link.href}>{link.label}</a>)}
+        <a href="/about/published-coverage">Published coverage</a>
+        <button type="button" data-consent-reopen>Cookie preferences</button>
+      </nav>
+    </div>
+  </div>
+</footer>

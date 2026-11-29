@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.astro/
+qa/screens-chrome/
+.DS_Store
+*.log

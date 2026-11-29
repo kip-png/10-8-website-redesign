@@ -1,0 +1,89 @@
+---
+/**
+ * The single place the ownership model is stated, so it says the same thing on
+ * every route it appears on.
+ *
+ * Reconciles the live site's two competing claims: the marketing line "no
+ * monthly fees" and the pricing table that lists Free and Pro tiers. The
+ * reconciled position, in the client's own words: you buy the hardware, the
+ * software needed to make it work comes with it at no monthly fee, and the
+ * premium options are sold as a package for agencies that want them.
+ *
+ * Audit item 4 (pricing contradiction) is fixed here and nowhere else.
+ */
+interface Props {
+  /** 'full' for the standalone explanation, 'inline' for a compact callout. */
+  variant?: 'full' | 'inline';
+  heading?: string;
+}
+
+const { variant = 'inline', heading = 'How ownership actually works' } = Astro.props;
+---
+
+{
+  variant === 'full' ? (
+    <section class="band-ink section-pad ownership">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Ownership</p>
+          <h2>{heading}</h2>
+          <p>
+            Three plain sentences, because this is where most camera vendors get vague on purpose.
+          </p>
+        </div>
+
+        <div class="ownership-grid">
+          <article>
+            <p class="ownership-step">01</p>
+            <h3>You buy the hardware outright</h3>
+            <p>
+              Cameras, DVRs, body cameras and the storage server are purchased once. They belong to
+              your agency from day one, and they keep working whether or not you ever call us again.
+            </p>
+          </article>
+
+          <article>
+            <p class="ownership-step">02</p>
+            <h3>The software that runs it is included</h3>
+            <p>
+              Everything required to make that hardware do its job, capture, store, review and
+              export evidence, is included with no monthly fee and no per-user licence. You are not
+              renting your own evidence back.
+            </p>
+          </article>
+
+          <article>
+            <p class="ownership-step">03</p>
+            <h3>Premium options are a package, if you want them</h3>
+            <p>
+              Agencies that want the advanced tier buy it as a package. It is optional, it is priced
+              up front, and declining it never disables the system you already own.
+            </p>
+          </article>
+        </div>
+
+        <p class="ownership-close">
+          No contract required either way. If a vendor needs a multi-year agreement before your
+          cameras will record, you are not buying a system, you are leasing access to one.
+        </p>
+
+        <div class="page-actions">
+          <a class="button" href="/order">Get a custom quote <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="/why-no-contracts">Why we do not use contracts</a>
+        </div>
+      </div>
+    </section>
+  ) : (
+    <aside class="ownership-inline" aria-label="How ownership works">
+      <h3>{heading}</h3>
+      <p>
+        Hardware is bought outright. The software needed to make it work is included at no monthly
+        fee. Premium options are available as a package for agencies that want them, and they are
+        never required to keep your cameras recording.
+      </p>
+      <a class="text-link" href="/body-cameras/no-monthly-fees">
+        Read the full explanation <span aria-hidden="true">→</span>
+      </a>
+    </aside>
+  )
+}

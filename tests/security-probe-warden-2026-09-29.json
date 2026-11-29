@@ -1,0 +1,173 @@
+{
+  "domain": "10-8video.com",
+  "results": [
+    {
+      "id": "DNS-00",
+      "check": "CT subdomain inventory",
+      "status": "PASS",
+      "evidence": "*.10-8video.com, 10-8video.com, dealers.10-8video.com, develop.10-8video.com, develop.services.10-8video.com, files.10-8video.com, services.10-8video.com, updates.10-8video.com, www.10-8video.com"
+    },
+    {
+      "id": "DNS-01",
+      "check": "No wildcard DNS",
+      "status": "WARN",
+      "evidence": "random label resolves to ['172.67.162.164', '104.21.15.132']"
+    },
+    {
+      "id": "DNS-02",
+      "check": "No hostname exposes a non-CDN IP",
+      "status": "FAIL",
+      "evidence": "ftp.10-8video.com->173.248.140.111; mail.10-8video.com->198.57.200.61; webmail.10-8video.com->198.57.200.61"
+    },
+    {
+      "id": "DNS-03",
+      "check": "CAA record present",
+      "status": "FAIL",
+      "evidence": "none"
+    },
+    {
+      "id": "DNS-04",
+      "check": "DNSSEC (DS at registrar)",
+      "status": "FAIL",
+      "evidence": "no DS record"
+    },
+    {
+      "id": "MAIL-01",
+      "check": "DMARC enforcing (quarantine/reject)",
+      "status": "FAIL",
+      "evidence": "\"v=DMARC1; p=none;\""
+    },
+    {
+      "id": "MAIL-02",
+      "check": "DMARC aggregate reporting (rua)",
+      "status": "WARN",
+      "evidence": "no rua"
+    },
+    {
+      "id": "MAIL-03",
+      "check": "SPF present",
+      "status": "PASS",
+      "evidence": "\"v=spf1 include:_spf.google.com include:zcsend.net include:one.zoho.com ~all\""
+    },
+    {
+      "id": "MAIL-04",
+      "check": "MTA-STS published",
+      "status": "WARN",
+      "evidence": "missing"
+    },
+    {
+      "id": "HDR-www",
+      "check": "Security headers on www",
+      "status": "FAIL",
+      "evidence": "status 200; missing: strict-transport-security, content-security-policy, x-content-type-options, referrer-policy, x-frame-options/frame-ancestors"
+    },
+    {
+      "id": "LEAK-www",
+      "check": "No stack disclosure on www",
+      "status": "WARN",
+      "evidence": "x-powered-by: Next.js, ARR/3.0, ASP.NET"
+    },
+    {
+      "id": "FW-www",
+      "check": "Next.js supported and patched on www",
+      "status": "FAIL",
+      "evidence": "14.2.35 (floor major unsupported)"
+    },
+    {
+      "id": "HDR-dealers",
+      "check": "Security headers on dealers",
+      "status": "FAIL",
+      "evidence": "status 200; missing: strict-transport-security, content-security-policy, x-content-type-options, referrer-policy, x-frame-options/frame-ancestors"
+    },
+    {
+      "id": "LEAK-dealers",
+      "check": "No stack disclosure on dealers",
+      "status": "WARN",
+      "evidence": "x-powered-by: Next.js, ARR/3.0, ASP.NET"
+    },
+    {
+      "id": "FW-dealers",
+      "check": "Next.js supported and patched on dealers",
+      "status": "FAIL",
+      "evidence": "15.5.20 (floor 15.5.26)"
+    },
+    {
+      "id": "HDR-develop",
+      "check": "Security headers on develop",
+      "status": "FAIL",
+      "evidence": "status 200; missing: strict-transport-security, content-security-policy, x-content-type-options, referrer-policy, x-frame-options/frame-ancestors"
+    },
+    {
+      "id": "LEAK-develop",
+      "check": "No stack disclosure on develop",
+      "status": "WARN",
+      "evidence": "x-powered-by: Next.js, ARR/3.0, ASP.NET"
+    },
+    {
+      "id": "FW-develop",
+      "check": "Next.js version on develop",
+      "status": "PASS",
+      "evidence": "Next.js present, version string not exposed"
+    },
+    {
+      "id": "STG-01",
+      "check": "Staging (develop) not publicly reachable",
+      "status": "FAIL",
+      "evidence": "status 200 without auth"
+    },
+    {
+      "id": "TLS-tls1",
+      "check": "TLS1 rejected",
+      "status": "WARN",
+      "evidence": "accepted (ECDHE-ECDSA-AES128-SHA)"
+    },
+    {
+      "id": "TLS-tls1_1",
+      "check": "TLS1.1 rejected",
+      "status": "WARN",
+      "evidence": "accepted (ECDHE-ECDSA-AES128-SHA)"
+    },
+    {
+      "id": "TLS-cert",
+      "check": "Certificate",
+      "status": "PASS",
+      "evidence": "notAfter=Nov 30 15:43:56 2026 GMT | issuer= /C=US/O=Google Trust Services/CN=WE1 |"
+    },
+    {
+      "id": "TLS-redirect",
+      "check": "HTTP redirects to HTTPS",
+      "status": "PASS",
+      "evidence": "final status 200"
+    },
+    {
+      "id": "ORG-01",
+      "check": "Origin 173.248.140.111 refuses direct web traffic",
+      "status": "FAIL",
+      "evidence": "direct request returned HTTP 200"
+    },
+    {
+      "id": "ORG-02",
+      "check": "Origin 173.248.140.111 admin/file ports closed (21,22,3306,3389)",
+      "status": "FAIL",
+      "evidence": "open: 21"
+    },
+    {
+      "id": "API-01",
+      "check": "API rejects hostile CORS origin",
+      "status": "PASS",
+      "evidence": "no ACAO for evil.example"
+    },
+    {
+      "id": "API-02",
+      "check": "No sensitive files served",
+      "status": "PASS",
+      "evidence": "all non-200"
+    },
+    {
+      "id": "POL-01",
+      "check": "security.txt published",
+      "status": "WARN",
+      "evidence": "HTTP 404"
+    }
+  ]
+}

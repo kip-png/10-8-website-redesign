@@ -1,0 +1,195 @@
+{
+  "observed_at": "2026-09-30T03:56:22.189328+00:00",
+  "local_date": "2026-09-29",
+  "legacy_counts": {
+    "PASS": 7,
+    "WARN": 9,
+    "FAIL": 12
+  },
+  "legacy_verdict_changes": [],
+  "legacy_gate_warning": "Historical compatibility only. Contains unconditional/fail-open PASS logic; not a launch certification.",
+  "expanded_http_request_count": 131,
+  "expanded_results": [
+    {
+      "id": "R-01",
+      "severity": "High",
+      "verdict": "FAIL",
+      "confidence": "verified",
+      "description": "Software and firmware downloads are available over cleartext HTTP.",
+      "observed_at": "2026-09-30T03:44:58.720102+00:00",
+      "record_ids": [
+        "HEAD http://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+        "HEAD http://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+        "HEAD http://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+        "HEAD http://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+        "HEAD http://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+        "HEAD http://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+        "HEAD http://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+        "HEAD http://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+        "GET http://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+        "GET https://files.10-8video.com/Downloads/10-8_Player_SD.zip"
+      ],
+      "evidence": {
+        "http_head_200_count": 8,
+        "sample_bytes": 804005,
+        "sample_sha256": "ed654764fe5cf8eb88683c1653dc7648b686f7f638f84840ffff90128e7c379b",
+        "signature_enforcement": "unverified"
+      }
+    },
+    {
+      "id": "R-02",
+      "severity": "Medium",
+      "verdict": "FAIL",
+      "confidence": "verified",
+      "description": "Public staging bundles disclose 7 application source files through inline maps.",
+      "observed_at": "2026-09-30T03:46:04.882825+00:00",
+      "record_ids": [
+        "GET https://develop.10-8video.com/_next/static/chunks/app/page.js",
+        "GET https://develop.10-8video.com/_next/static/chunks/app/layout.js"
+      ],
+      "evidence": {
+        "source_paths": [
+          "webpack://_N_E/./app/globals.css?f11b",
+          "webpack://_N_E/./app/page.tsx?7603",
+          "webpack://_N_E/./components/FaqSection.tsx?c587",
+          "webpack://_N_E/./components/FeatureGrid.tsx?da8d",
+          "webpack://_N_E/./components/ImpactStats.tsx?d683",
+          "webpack://_N_E/./components/MainHeader.tsx?750e",
+          "webpack://_N_E/./components/ScrollReveal.tsx?9f3c"
+        ],
+        "runtime_development_mode": "likely; process configuration not inspected",
+        "server_source_or_secrets": "not established"
+      }
+    },
+    {
+      "id": "R-03",
+      "severity": "High",
+      "verdict": "FAIL",
+      "confidence": "verified",
+      "description": "Staging API CORS responder is reachable directly at production origin despite edge TLS failure.",
+      "observed_at": "2026-09-30T03:44:59.640640+00:00",
+      "record_ids": [
+        "OPTIONS https://develop.services.10-8video.com/api/Mail/SendContactNotificationEmail [origin 173.248.140.111] [cors https://develop.10-8video.com]"
+      ],
+      "evidence": {
+        "status": 204,
+        "allow_origin": [
+          "https://develop.10-8video.com"
+        ],
+        "backend_POST_auth_and_route_execution": "unverified; OPTIONS can be middleware-wide"
+      }
+    },
+    {
+      "id": "R-04",
+      "severity": "Medium",
+      "verdict": "FAIL",
+      "confidence": "verified",
+      "description": "Origin also accepts TLS 1.0 and TLS 1.1; edge-only remediation is incomplete.",
+      "observed_at": "2026-09-30T03:44:49.835510+00:00",
+      "record_ids": [
+        "openssl s_client -tls1 -connect 173.248.140.111:443 -servername www.10-8video.com </dev/null [output filtered to protocol/cipher/verification]",
+        "openssl s_client -tls1_1 -connect 173.248.140.111:443 -servername www.10-8video.com </dev/null [output filtered to protocol/cipher/verification]"
+      ],
+      "evidence": [
+        "New, TLSv1/SSLv3, Cipher is ECDHE-RSA-AES256-SHA\n    Protocol  : TLSv1\n    Cipher    : ECDHE-RSA-AES256-SHA\n    Verify return code: 0 (ok)",
+        "New, TLSv1/SSLv3, Cipher is ECDHE-RSA-AES256-SHA\n    Protocol  : TLSv1.1\n    Cipher    : ECDHE-RSA-AES256-SHA\n    Verify return code: 0 (ok)"
+      ]
+    },
+    {
+      "id": "P-01",
+      "severity": "Pass",
+      "verdict": "PASS",
+      "confidence": "verified",
+      "description": "Contact and warranty preflights permit www and withhold ACAO from hostile, null, and staging origins.",
+      "observed_at": "2026-09-30T03:42:03.985245+00:00",
+      "record_ids": [
+        "OPTIONS https://services.10-8video.com/api/Mail/SendContactNotificationEmail [cors https://www.10-8video.com]",
+        "OPTIONS https://services.10-8video.com/api/Mail/SendContactNotificationEmail [cors https://evil.example]",
+        "OPTIONS https://services.10-8video.com/api/Mail/SendContactNotificationEmail [cors null]",
+        "OPTIONS https://services.10-8video.com/api/Mail/SendContactNotificationEmail [cors https://develop.10-8video.com]",
+        "OPTIONS https://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest [cors https://www.10-8video.com]",
+        "OPTIONS https://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest [cors https://evil.example]",
+        "OPTIONS https://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest [cors null]",
+        "OPTIONS https://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest [cors https://develop.10-8video.com]"
+      ],
+      "evidence": {
+        "preflights": 8,
+        "does_not_prove": "POST authorization, anti-spam, rate limits or CSRF protection"
+      }
+    },
+    {
+      "id": "P-02",
+      "severity": "Pass",
+      "verdict": "PASS",
+      "confidence": "verified",
+      "description": "Expanded sensitive-file and Swagger sample returns 404.",
+      "observed_at": "2026-09-30T03:41:59.708147+00:00",
+      "record_ids": [
+        "GET https://dealers.10-8video.com/.env",
+        "GET https://dealers.10-8video.com/.git/HEAD",
+        "GET https://dealers.10-8video.com/web.config",
+        "GET https://develop.10-8video.com/.env",
+        "GET https://develop.10-8video.com/.git/HEAD",
+        "GET https://develop.10-8video.com/web.config",
+        "GET https://files.10-8video.com/.env",
+        "GET https://files.10-8video.com/.git/HEAD",
+        "GET https://files.10-8video.com/web.config",
+        "GET https://services.10-8video.com/.env",
+        "GET https://services.10-8video.com/.git/HEAD",
+        "GET https://services.10-8video.com/web.config",
+        "GET https://services.10-8video.com/swagger/index.html",
+        "GET https://services.10-8video.com/swagger/v1/swagger.json"
+      ],
+      "evidence": {
+        "count": 14,
+        "scope": "Exact paths only; not all possible files."
+      }
+    },
+    {
+      "id": "P-03",
+      "severity": "Pass",
+      "verdict": "PASS",
+      "confidence": "verified",
+      "description": "Listing requests denied at sampled download roots and directory.",
+      "observed_at": "2026-09-30T03:42:16.352867+00:00",
+      "record_ids": [
+        "GET https://files.10-8video.com/",
+        "GET https://updates.10-8video.com/",
+        "GET https://files.10-8video.com/Downloads/"
+      ],
+      "evidence": {
+        "does_not_prove": "Private object access control or download transport security"
+      }
+    },
+    {
+      "id": "P-04",
+      "severity": "Pass",
+      "verdict": "PASS",
+      "confidence": "verified",
+      "description": "Observed redirect hops target HTTPS on apex/www/dealers/develop/updates.",
+      "observed_at": "2026-09-30T03:40:00.405859+00:00",
+      "record_ids": [
+        "GET http://10-8video.com/",
+        "GET https://10-8video.com/",
+        "GET http://www.10-8video.com/",
+        "GET http://dealers.10-8video.com/",
+        "GET http://develop.10-8video.com/",
+        "GET http://updates.10-8video.com/"
+      ],
+      "evidence": {
+        "excluded": "files and services are not global redirect passes"
+      }
+    }
+  ],
+  "expanded_counts": {
+    "FAIL": 4,
+    "PASS": 4
+  },
+  "limitations": [
+    "No exploit, auth, POST, load, customer-system or third-party-host probes.",
+    "Newly identified observations cannot be dated to the first audit.",
+    "Edge TLS failure on develop.services remains operationally unverified as to cause.",
+    "No server configuration, OS support entitlement, binary signatures, patch inventory, or production secrets inspected.",
+    "No consent-runtime or full sitemap crawl in this security pass."
+  ]
+}

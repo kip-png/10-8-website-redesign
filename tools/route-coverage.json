@@ -1,0 +1,919 @@
+[
+  {
+    "live_url": "https://www.10-8video.com/",
+    "live_path": "/",
+    "status": "unchanged",
+    "destination": "/",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/products",
+    "live_path": "/products",
+    "status": "unchanged",
+    "destination": "/products",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/products/arsenal-in-car",
+    "live_path": "/products/arsenal-in-car",
+    "status": "unchanged",
+    "destination": "/products/arsenal-in-car",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/products/multi-camera-coverage",
+    "live_path": "/products/multi-camera-coverage",
+    "status": "unchanged",
+    "destination": "/products/multi-camera-coverage",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/products/arsenal-mk2-body-camera",
+    "live_path": "/products/arsenal-mk2-body-camera",
+    "status": "unchanged",
+    "destination": "/products/arsenal-mk2-body-camera",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/products/arsenal-storage-server",
+    "live_path": "/products/arsenal-storage-server",
+    "status": "unchanged",
+    "destination": "/products/arsenal-storage-server",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/body-cameras/no-monthly-fees",
+    "live_path": "/body-cameras/no-monthly-fees",
+    "status": "unchanged",
+    "destination": "/body-cameras/no-monthly-fees",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/solutions/small-police-departments",
+    "live_path": "/solutions/small-police-departments",
+    "status": "unchanged",
+    "destination": "/solutions/small-police-departments",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/evidence-management/on-premises-workflow",
+    "live_path": "/evidence-management/on-premises-workflow",
+    "status": "unchanged",
+    "destination": "/evidence-management/on-premises-workflow",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/compare/axon-alternative-for-small-agencies",
+    "live_path": "/compare/axon-alternative-for-small-agencies",
+    "status": "unchanged",
+    "destination": "/compare/axon-alternative-for-small-agencies",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/why-no-contracts",
+    "live_path": "/why-no-contracts",
+    "status": "unchanged",
+    "destination": "/why-no-contracts",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/order",
+    "live_path": "/order",
+    "status": "unchanged",
+    "destination": "/order",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/contact",
+    "live_path": "/contact",
+    "status": "unchanged",
+    "destination": "/contact",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/about",
+    "live_path": "/about",
+    "status": "unchanged",
+    "destination": "/about",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/about/why-10-8",
+    "live_path": "/about/why-10-8",
+    "status": "unchanged",
+    "destination": "/about/why-10-8",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/about/company-facts",
+    "live_path": "/about/company-facts",
+    "status": "unchanged",
+    "destination": "/about/company-facts",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/about/published-coverage",
+    "live_path": "/about/published-coverage",
+    "status": "unchanged",
+    "destination": "/about/published-coverage",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/agency-deployments",
+    "live_path": "/agency-deployments",
+    "status": "unchanged",
+    "destination": "/agency-deployments",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/resources/law-enforcement-camera-procurement",
+    "live_path": "/resources/law-enforcement-camera-procurement",
+    "status": "unchanged",
+    "destination": "/resources/law-enforcement-camera-procurement",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/resources/camera-system-evaluation-checklist",
+    "live_path": "/resources/camera-system-evaluation-checklist",
+    "status": "unchanged",
+    "destination": "/resources/camera-system-evaluation-checklist",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/support",
+    "live_path": "/support",
+    "status": "unchanged",
+    "destination": "/support",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/support/how-to",
+    "live_path": "/support/how-to",
+    "status": "unchanged",
+    "destination": "/support/how-to",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/support/manuals",
+    "live_path": "/support/manuals",
+    "status": "unchanged",
+    "destination": "/support/manuals",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/support/faqs",
+    "live_path": "/support/faqs",
+    "status": "unchanged",
+    "destination": "/support/faqs",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/support/warranty-form",
+    "live_path": "/support/warranty-form",
+    "status": "unchanged",
+    "destination": "/support/warranty-form",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/downloads",
+    "live_path": "/downloads",
+    "status": "unchanged",
+    "destination": "/downloads",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/samples",
+    "live_path": "/samples",
+    "status": "unchanged",
+    "destination": "/samples",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/testimonials",
+    "live_path": "/testimonials",
+    "status": "unchanged",
+    "destination": "/testimonials",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog",
+    "live_path": "/blog",
+    "status": "unchanged",
+    "destination": "/blog",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/upload",
+    "live_path": "/upload",
+    "status": "redirected",
+    "destination": "/support",
+    "reason": "live /upload said \"currently under development\" and should not be indexed; the rebuild keeps a noindex stub, so the address is pointed at the support hub instead"
+  },
+  {
+    "live_url": "https://www.10-8video.com/privacy",
+    "live_path": "/privacy",
+    "status": "unchanged",
+    "destination": "/privacy",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/terms",
+    "live_path": "/terms",
+    "status": "unchanged",
+    "destination": "/terms",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/agency-deployments/scottsboro-police-department-body-camera-deployment",
+    "live_path": "/agency-deployments/scottsboro-police-department-body-camera-deployment",
+    "status": "unchanged",
+    "destination": "/agency-deployments/scottsboro-police-department-body-camera-deployment",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/agency-deployments/parker-city-police-integrated-camera-deployment",
+    "live_path": "/agency-deployments/parker-city-police-integrated-camera-deployment",
+    "status": "unchanged",
+    "destination": "/agency-deployments/parker-city-police-integrated-camera-deployment",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/agency-deployments/deshler-police-body-camera-program",
+    "live_path": "/agency-deployments/deshler-police-body-camera-program",
+    "status": "unchanged",
+    "destination": "/agency-deployments/deshler-police-body-camera-program",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/agency-deployments/brundidge-police-body-camera-deployment",
+    "live_path": "/agency-deployments/brundidge-police-body-camera-deployment",
+    "status": "unchanged",
+    "destination": "/agency-deployments/brundidge-police-body-camera-deployment",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/agency-deployments/lakeshire-police-in-car-video-deployment",
+    "live_path": "/agency-deployments/lakeshire-police-in-car-video-deployment",
+    "status": "unchanged",
+    "destination": "/agency-deployments/lakeshire-police-in-car-video-deployment",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/agency-deployments/independence-county-sheriff-integrated-camera-deployment",
+    "live_path": "/agency-deployments/independence-county-sheriff-integrated-camera-deployment",
+    "status": "unchanged",
+    "destination": "/agency-deployments/independence-county-sheriff-integrated-camera-deployment",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/legal-benefits-dash-cameras-law-enforcement",
+    "live_path": "/blog/legal-benefits-dash-cameras-law-enforcement",
+    "status": "unchanged",
+    "destination": "/blog/legal-benefits-dash-cameras-law-enforcement",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/protecting-protectors-security-shield-dash-cameras-law-enforcement",
+    "live_path": "/blog/protecting-protectors-security-shield-dash-cameras-law-enforcement",
+    "status": "unchanged",
+    "destination": "/blog/protecting-protectors-security-shield-dash-cameras-law-enforcement",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/enhancing-law-enforcement-capabilities-arsenal-body-in-car-cameras",
+    "live_path": "/blog/enhancing-law-enforcement-capabilities-arsenal-body-in-car-cameras",
+    "status": "unchanged",
+    "destination": "/blog/enhancing-law-enforcement-capabilities-arsenal-body-in-car-cameras",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/effective-crowd-control-dash-body-cameras-aid-law-enforcement-protests-events",
+    "live_path": "/blog/effective-crowd-control-dash-body-cameras-aid-law-enforcement-protests-events",
+    "status": "unchanged",
+    "destination": "/blog/effective-crowd-control-dash-body-cameras-aid-law-enforcement-protests-events",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/dash-cams-unsung-heroes-training-new-officers",
+    "live_path": "/blog/dash-cams-unsung-heroes-training-new-officers",
+    "status": "unchanged",
+    "destination": "/blog/dash-cams-unsung-heroes-training-new-officers",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/dash-cams-ultimate-mentors-law-enforcement-training",
+    "live_path": "/blog/dash-cams-ultimate-mentors-law-enforcement-training",
+    "status": "unchanged",
+    "destination": "/blog/dash-cams-ultimate-mentors-law-enforcement-training",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/dash-cam-diaries-unreeling-truths-law-enforcement",
+    "live_path": "/blog/dash-cam-diaries-unreeling-truths-law-enforcement",
+    "status": "unchanged",
+    "destination": "/blog/dash-cam-diaries-unreeling-truths-law-enforcement",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/combatting-war-on-cops-dash-cameras-help-protect-law-enforcement-officers--unfounded-accusations",
+    "live_path": "/blog/combatting-war-on-cops-dash-cameras-help-protect-law-enforcement-officers--unfounded-accusations",
+    "status": "unchanged",
+    "destination": "/blog/combatting-war-on-cops-dash-cameras-help-protect-law-enforcement-officers--unfounded-accusations",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/funding-Implementation-best-practices-body-camera-programs-law-enforcement-agencies",
+    "live_path": "/blog/funding-Implementation-best-practices-body-camera-programs-law-enforcement-agencies",
+    "status": "unchanged",
+    "destination": "/blog/funding-Implementation-best-practices-body-camera-programs-law-enforcement-agencies",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/the-power-of-body-cameras-in-de-escalation",
+    "live_path": "/blog/the-power-of-body-cameras-in-de-escalation",
+    "status": "unchanged",
+    "destination": "/blog/the-power-of-body-cameras-in-de-escalation",
+    "reason": "same path is served by the rebuild"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/pittsburgh-police-department-investing-in-body-cameras-for-2019",
+    "live_path": "/blog/pittsburgh-police-department-investing-in-body-cameras-for-2019",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/five-benefits-of-using-police-officer-dash-cameras",
+    "live_path": "/blog/five-benefits-of-using-police-officer-dash-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/fort-lauderdale-police-launch-body-camera-program",
+    "live_path": "/blog/fort-lauderdale-police-launch-body-camera-program",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/3-tips-for-implementing-body-worn-cameras-in-your-department",
+    "live_path": "/blog/3-tips-for-implementing-body-worn-cameras-in-your-department",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/fundraising-ideas-for-small-departments-to-make-cams-and-data-storage-a-reality",
+    "live_path": "/blog/fundraising-ideas-for-small-departments-to-make-cams-and-data-storage-a-reality",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/far-outweighing-the-cost-how-everyone-benefits-from-police-body-cameras",
+    "live_path": "/blog/far-outweighing-the-cost-how-everyone-benefits-from-police-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-departments-of-toledo-oh-and-lawrence-ks-are-rolling-out-body-camera-programs",
+    "live_path": "/blog/police-departments-of-toledo-oh-and-lawrence-ks-are-rolling-out-body-camera-programs",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/benefits-of-police-body-cameras-seen-in-detroit",
+    "live_path": "/blog/benefits-of-police-body-cameras-seen-in-detroit",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/7-quick-stats-about-police-body-cameras",
+    "live_path": "/blog/7-quick-stats-about-police-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/what-the-future-of-police-body-cameras-will-look-like-part-two",
+    "live_path": "/blog/what-the-future-of-police-body-cameras-will-look-like-part-two",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/what-the-future-of-police-body-cameras-will-look-like-part-one",
+    "live_path": "/blog/what-the-future-of-police-body-cameras-will-look-like-part-one",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/las-vegas-police-department-releases-body-camera-footage-october-mass-shooting",
+    "live_path": "/blog/las-vegas-police-department-releases-body-camera-footage-october-mass-shooting",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/another-drop-in-the-puddle-of-police-departments-that-use-body-cams-dothan-alabama-pd",
+    "live_path": "/blog/another-drop-in-the-puddle-of-police-departments-that-use-body-cams-dothan-alabama-pd",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/chatham-county-police-department-in-north-carolina-implements-body-cams",
+    "live_path": "/blog/chatham-county-police-department-in-north-carolina-implements-body-cams",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/why-police-dash-cam-systems-are-being-put-into-place-in-departments-everywhere",
+    "live_path": "/blog/why-police-dash-cam-systems-are-being-put-into-place-in-departments-everywhere",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/how-body-cameras-might-just-save-your-department",
+    "live_path": "/blog/how-body-cameras-might-just-save-your-department",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/3-applications-for-car-cameras-outside-of-the-police-force",
+    "live_path": "/blog/3-applications-for-car-cameras-outside-of-the-police-force",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-officer-body-cams-current-benefits",
+    "live_path": "/blog/police-officer-body-cams-current-benefits",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/3-important-police-body-camera-considerations-to-remember-before-implementation",
+    "live_path": "/blog/3-important-police-body-camera-considerations-to-remember-before-implementation",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/new-york-city-police-union-fights-body-cameras-despite-their-benefits",
+    "live_path": "/blog/new-york-city-police-union-fights-body-cameras-despite-their-benefits",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/lights-dash-camera-action-the-unbiased-eye-of-the-in-car-video-system",
+    "live_path": "/blog/lights-dash-camera-action-the-unbiased-eye-of-the-in-car-video-system",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/can-your-police-department-cut-back-costs-with-these-data-storage-tips",
+    "live_path": "/blog/can-your-police-department-cut-back-costs-with-these-data-storage-tips",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/3-essential-components-to-seek-out-in-police-body-cameras",
+    "live_path": "/blog/3-essential-components-to-seek-out-in-police-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-body-cameras-a-short-and-simple-faq",
+    "live_path": "/blog/police-body-cameras-a-short-and-simple-faq",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/gun-cameras-become-new-police-body-cams",
+    "live_path": "/blog/gun-cameras-become-new-police-body-cams",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/exploring-3-complex-advantages-of-police-body-cams",
+    "live_path": "/blog/exploring-3-complex-advantages-of-police-body-cams",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/4-pro-tips-optimizing-police-dash-cams-footage",
+    "live_path": "/blog/4-pro-tips-optimizing-police-dash-cams-footage",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/4-key-considerations-to-keep-in-mind-when-investing-in-top-rated-body-cameras",
+    "live_path": "/blog/4-key-considerations-to-keep-in-mind-when-investing-in-top-rated-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/how-body-and-dash-mounted-cameras-are-helping-the-charlotte-pd",
+    "live_path": "/blog/how-body-and-dash-mounted-cameras-are-helping-the-charlotte-pd",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/seattle-mayor-ed-murray-mandates-use-of-body-cameras-on-all-police-officers",
+    "live_path": "/blog/seattle-mayor-ed-murray-mandates-use-of-body-cameras-on-all-police-officers",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/pennsylvania-supreme-court-says-police-dash-cam-footage-must-be-publicly-released",
+    "live_path": "/blog/pennsylvania-supreme-court-says-police-dash-cam-footage-must-be-publicly-released",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/how-dash-cams-keep-both-police-officers-and-civilians-safe",
+    "live_path": "/blog/how-dash-cams-keep-both-police-officers-and-civilians-safe",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/what-are-police-car-cameras-actually-capable-of",
+    "live_path": "/blog/what-are-police-car-cameras-actually-capable-of",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/baltimore-county-police-withhold-body-cam-footage-in-3-police-shootings",
+    "live_path": "/blog/baltimore-county-police-withhold-body-cam-footage-in-3-police-shootings",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/5-benefits-of-implementing-police-camera-technology-into-your-unit",
+    "live_path": "/blog/5-benefits-of-implementing-police-camera-technology-into-your-unit",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/exploring-pros-cons-police-body-cams",
+    "live_path": "/blog/exploring-pros-cons-police-body-cams",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-camera-research-at-risk-due-to-justice-department-budget-cuts",
+    "live_path": "/blog/police-camera-research-at-risk-due-to-justice-department-budget-cuts",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/whats-the-point-of-buying-a-dash-cam",
+    "live_path": "/blog/whats-the-point-of-buying-a-dash-cam",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/debunking-3-common-myths-about-police-body-cameras",
+    "live_path": "/blog/debunking-3-common-myths-about-police-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/midwest-meteor-captured-by-police-officers-dash-cam",
+    "live_path": "/blog/midwest-meteor-captured-by-police-officers-dash-cam",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/dash-and-body-cameras-arent-just-for-big-city-departments",
+    "live_path": "/blog/dash-and-body-cameras-arent-just-for-big-city-departments",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/beginners-guide-to-finding-the-right-dash-cam",
+    "live_path": "/blog/beginners-guide-to-finding-the-right-dash-cam",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/are-police-dash-cameras-and-body-cams-even-effective",
+    "live_path": "/blog/are-police-dash-cameras-and-body-cams-even-effective",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/does-this-dash-cam-footage-prove-the-existence-of-the-yeti",
+    "live_path": "/blog/does-this-dash-cam-footage-prove-the-existence-of-the-yeti",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/departments-that-use-body-cameras-can-help-themselves-and-their-communities",
+    "live_path": "/blog/departments-that-use-body-cameras-can-help-themselves-and-their-communities",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/cmpd-releases-body-cam-footage-after-fatal-shooting-of-keith-lamont-scott",
+    "live_path": "/blog/cmpd-releases-body-cam-footage-after-fatal-shooting-of-keith-lamont-scott",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/5-ways-video-technology-has-enhanced-the-quality-and-accountability-of-police-work",
+    "live_path": "/blog/5-ways-video-technology-has-enhanced-the-quality-and-accountability-of-police-work",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/cincinnatis-city-manager-on-the-benefits-of-police-body-cameras",
+    "live_path": "/blog/cincinnatis-city-manager-on-the-benefits-of-police-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-shootings-have-not-increased-but-media-coverage-has",
+    "live_path": "/blog/police-shootings-have-not-increased-but-media-coverage-has",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/top-5-benefits-of-the-10-8-hd4sd-police-dash-camera-system",
+    "live_path": "/blog/top-5-benefits-of-the-10-8-hd4sd-police-dash-camera-system",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/how-body-cameras-bridge-the-needs-of-police-force-and-the-public",
+    "live_path": "/blog/how-body-cameras-bridge-the-needs-of-police-force-and-the-public",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/3-reasons-dash-cams-are-vital-in-todays-world",
+    "live_path": "/blog/3-reasons-dash-cams-are-vital-in-todays-world",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/the-digital-age-how-the-21st-century-has-changed-law-enforcement",
+    "live_path": "/blog/the-digital-age-how-the-21st-century-has-changed-law-enforcement",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/four-important-facts-about-police-cameras",
+    "live_path": "/blog/four-important-facts-about-police-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/reigning-in-the-age-of-transparency-with-police-car-cameras",
+    "live_path": "/blog/reigning-in-the-age-of-transparency-with-police-car-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/how-police-dash-camera-systems-are-making-a-difference",
+    "live_path": "/blog/how-police-dash-camera-systems-are-making-a-difference",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/new-police-technologies-that-help-police-fight-crime",
+    "live_path": "/blog/new-police-technologies-that-help-police-fight-crime",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/smile-youre-on-police-dash-camera",
+    "live_path": "/blog/smile-youre-on-police-dash-camera",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/3-reasons-why-police-officers-should-have-body-cameras",
+    "live_path": "/blog/3-reasons-why-police-officers-should-have-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/body-worn-cameras-serve-the-police-and-the-public",
+    "live_path": "/blog/body-worn-cameras-serve-the-police-and-the-public",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/the-benefits-of-police-car-dash-cams",
+    "live_path": "/blog/the-benefits-of-police-car-dash-cams",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/the-recent-rise-of-police-car-and-body-cameras",
+    "live_path": "/blog/the-recent-rise-of-police-car-and-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-dash-cameras-protect-the-public-and-the-police",
+    "live_path": "/blog/police-dash-cameras-protect-the-public-and-the-police",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/in-car-dash-cameras-protecting-the-public-and-the-police",
+    "live_path": "/blog/in-car-dash-cameras-protecting-the-public-and-the-police",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/north-las-vegas-police-department-testing-dash-and-body-cameras",
+    "live_path": "/blog/north-las-vegas-police-department-testing-dash-and-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/in-car-camera-systems-protecting-the-police-for-twenty-years-and-counting",
+    "live_path": "/blog/in-car-camera-systems-protecting-the-police-for-twenty-years-and-counting",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/an-extra-pair-of-eyes-vehicle-camera-systems-for-police-officers",
+    "live_path": "/blog/an-extra-pair-of-eyes-vehicle-camera-systems-for-police-officers",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/dash-cameras-for-police-cars-protecting-the-community-as-well-as-cops-themselves",
+    "live_path": "/blog/dash-cameras-for-police-cars-protecting-the-community-as-well-as-cops-themselves",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/an-extra-set-of-eyes-in-car-camera-systems-for-police-officers",
+    "live_path": "/blog/an-extra-set-of-eyes-in-car-camera-systems-for-police-officers",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/three-reasons-police-agencies-need-to-implement-the-use-of-body-cameras",
+    "live_path": "/blog/three-reasons-police-agencies-need-to-implement-the-use-of-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/studies-show-the-benefits-of-police-car-and-body-cameras",
+    "live_path": "/blog/studies-show-the-benefits-of-police-car-and-body-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/how-police-cameras-work-and-why-all-police-departments-should-be-using-them",
+    "live_path": "/blog/how-police-cameras-work-and-why-all-police-departments-should-be-using-them",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/more-police-body-and-car-cameras-being-seen-in-police-agencies-across-the-country",
+    "live_path": "/blog/more-police-body-and-car-cameras-being-seen-in-police-agencies-across-the-country",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-car-cameras-offer-a-solution-to-the-damaged-relationship-between-the-police-and-public",
+    "live_path": "/blog/police-car-cameras-offer-a-solution-to-the-damaged-relationship-between-the-police-and-public",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/governor-christie-signs-legislation-to-require-police-car-cameras",
+    "live_path": "/blog/governor-christie-signs-legislation-to-require-police-car-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/the-benefits-of-video-camera-systems-in-police-cars",
+    "live_path": "/blog/the-benefits-of-video-camera-systems-in-police-cars",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/new-jersey-assemblyman-paul-moriarty-pushing-for-mandatory-police-car-video-recorders",
+    "live_path": "/blog/new-jersey-assemblyman-paul-moriarty-pushing-for-mandatory-police-car-video-recorders",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/three-tips-on-finding-the-highest-quality-in-car-video-camera-system",
+    "live_path": "/blog/three-tips-on-finding-the-highest-quality-in-car-video-camera-system",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/an-in-car-camera-can-be-a-cops-best-friend-and-a-criminals-worst-enemy",
+    "live_path": "/blog/an-in-car-camera-can-be-a-cops-best-friend-and-a-criminals-worst-enemy",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-car-camera-systems-formats",
+    "live_path": "/blog/police-car-camera-systems-formats",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/the-benefits-of-police-car-cameras",
+    "live_path": "/blog/the-benefits-of-police-car-cameras",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/how-police-in-car-cameras-helps-the-department-fight-crime",
+    "live_path": "/blog/how-police-in-car-cameras-helps-the-department-fight-crime",
+    "status": "retired",
+    "destination": "/blog",
+    "reason": "retired: live site serves only the placeholder text \"Content placeholder - full article text to be added.\" - no article body to migrate; no dedicated successor exists"
+  },
+  {
+    "live_url": "https://www.10-8video.com/blog/police-in-car-video-system-prevent-suspects-from-escaping-custody",
+    "live_path": "/blog/police-in-car-video-system-prevent-suspects-from-escaping-custody",
+    "status": "unchanged",
+    "destination": "/blog/police-in-car-video-system-prevent-suspects-from-escaping-custody",
+    "reason": "same path is served by the rebuild"
+  }
+]

@@ -1,0 +1,53 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+
+const deployments = (await getCollection('deployments')).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title),
+);
+
+const states = [...new Set(deployments.map((d) => d.data.state).filter(Boolean))];
+---
+
+<Base
+  title="Agency Deployments | 10-8 Video"
+  description="Where 10-8 Video camera systems are deployed, what was installed, and what each agency got out of it."
+  ogImage="/og/agency-deployments.png"
+  canonicalPath="/agency-deployments"
+>
+  <PageHead
+    title="Agency deployments"
+    lede={`${deployments.length} agencies running 10-8 systems. What they installed, why they chose it, and what changed afterward.`}
+    eyebrow="Company"
+    route="/agency-deployments"
+    ctaLabel="Talk to an agency like yours"
+  />
+
+  <section class="section-pad">
+    <div class="wrap">
+      <ul class="deploy-grid">
+        {
+          deployments.map((entry) => (
+            <li>
+              <a href={`/agency-deployments/${entry.data.slug}`}>
+                <p class="eyebrow">{entry.data.state || 'Deployment'}</p>
+                <h2>{entry.data.title}</h2>
+                <p>{entry.data.description}</p>
+                <span class="text-link">Read the deployment <span aria-hidden="true">→</span></span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+
+      {
+        states.length > 0 && (
+          <p class="deploy-meta">
+            Active in {states.join(', ')} and across the southeast.
+          </p>
+        )
+      }
+    </div>
+  </section>
+</Base>

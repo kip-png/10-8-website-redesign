@@ -1,0 +1,292 @@
+{
+ "rows": [
+  {
+   "route": "/",
+   "vp": "desktop",
+   "total": 6,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/products",
+   "vp": "desktop",
+   "total": 3,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/products/arsenal-mk2-body-camera",
+   "vp": "desktop",
+   "total": 7,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/products/arsenal-in-car",
+   "vp": "desktop",
+   "total": 6,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/compare/axon-alternative-for-small-agencies",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/why-no-contracts",
+   "vp": "desktop",
+   "total": 3,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/support",
+   "vp": "desktop",
+   "total": 3,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/support/faqs",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/contact",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/order",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/about",
+   "vp": "desktop",
+   "total": 4,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/agency-deployments",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/agency-deployments/scottsboro-police-department-body-camera-deployment",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/blog",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/blog/the-power-of-body-cameras-in-de-escalation",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/testimonials",
+   "vp": "desktop",
+   "total": 14,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/privacy",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/does-not-exist",
+   "vp": "desktop",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/",
+   "vp": "mobile",
+   "total": 6,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/products",
+   "vp": "mobile",
+   "total": 3,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/products/arsenal-mk2-body-camera",
+   "vp": "mobile",
+   "total": 7,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/products/arsenal-in-car",
+   "vp": "mobile",
+   "total": 6,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/compare/axon-alternative-for-small-agencies",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/why-no-contracts",
+   "vp": "mobile",
+   "total": 3,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/support",
+   "vp": "mobile",
+   "total": 3,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/support/faqs",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/contact",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/order",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/about",
+   "vp": "mobile",
+   "total": 4,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/agency-deployments",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/agency-deployments/scottsboro-police-department-body-camera-deployment",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/blog",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/blog/the-power-of-body-cameras-in-de-escalation",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/testimonials",
+   "vp": "mobile",
+   "total": 14,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/privacy",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  },
+  {
+   "route": "/does-not-exist",
+   "vp": "mobile",
+   "total": 2,
+   "broken": [],
+   "never_loaded": [],
+   "zero_sized": []
+  }
+ ]
+}

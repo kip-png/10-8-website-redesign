@@ -1,0 +1,222 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import OwnershipNote from '../components/OwnershipNote.astro';
+
+const jsonLd = {
+  '@type': 'WebSite',
+  name: '10-8 Video Systems',
+  url: 'https://www.10-8video.com',
+  publisher: { '@id': 'https://www.10-8video.com/#organization' },
+};
+---
+
+<Base
+  title="Police In-Car Video & Body Camera Systems | 10-8 Video"
+  description="Law-enforcement video systems since 2008. Arsenal in-car video, MK2 body cameras, and agency-controlled evidence storage, with the software included. No mandatory monthly fees on the platform that runs your hardware. American-owned and U.S.-supported."
+  ogImage="/og/default.png"
+  preloadImage="/products/all-products.webp"
+  jsonLd={jsonLd}
+>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-intro">
+      <div>
+        <p class="eyebrow">Arsenal by 10-8 Video</p>
+        <h1 id="hero-title">One system.<br />Every angle.</h1>
+      </div>
+      <div class="hero-action">
+        <p>In-car video. Body cameras.<br />Evidence software. Agency control.</p>
+        <a class="button" href="#hardware">Explore the hardware <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <figure class="lineup">
+      <img
+        src="/products/all-products.webp"
+        width="1600"
+        height="1017"
+        fetchpriority="high"
+        alt="Blender studio visualization of the Arsenal recorder, body camera, front and rear cameras, mirror monitor, and charger"
+      />
+      <figcaption>
+        <span>The Arsenal hardware family</span>
+        <a href="#hardware">Take a closer look <span aria-hidden="true">↘</span></a>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="hardware section-pad" id="hardware" aria-labelledby="hardware-title">
+    <div class="section-top">
+      <h2 id="hardware-title">Built for the job.<br />Worth a closer look.</h2>
+      <a class="text-link" href="/products">All systems <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <div class="hardware-browser">
+      <div class="product-picker" role="group" aria-label="Choose hardware" hidden>
+        <button type="button" data-product="dvr" aria-pressed="true">In-car DVR</button>
+        <button type="button" data-product="body" aria-pressed="false">Body camera</button>
+        <button type="button" data-product="front" aria-pressed="false">Front camera</button>
+        <button type="button" data-product="rear" aria-pressed="false">Rear camera</button>
+        <button type="button" data-product="mirror" aria-pressed="false">Mirror monitor</button>
+        <button type="button" data-product="charger" aria-pressed="false">Charger</button>
+      </div>
+
+      <div class="product-stage" id="product-stage" role="region" aria-label="Selected hardware preview">
+        <img
+          id="product-poster"
+          src="/products/in-car-dvr-hero.webp"
+          width="1400"
+          height="1050"
+          loading="lazy"
+          alt="Studio visualization of the Arsenal in-car DVR"
+        />
+        <div id="viewer-host" hidden></div>
+        <div class="viewer-controls">
+          <button id="enable-3d" type="button" class="button button--white" hidden>Explore in 3D <span aria-hidden="true">↗</span></button>
+          <button id="reset-view" type="button" class="plain-button" hidden>Reset view</button>
+          <button id="close-3d" type="button" class="plain-button" hidden>Back to image</button>
+        </div>
+        <p id="viewer-status" class="viewer-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="product-caption">
+        <div>
+          <p class="eyebrow">Arsenal hardware</p>
+          <h3 id="selected-title">In-car DVR</h3>
+        </div>
+        <p id="selected-description">Multi-channel HD. Solid-state recording. Automatic Wi-Fi offload.</p>
+        <a class="text-link" id="selected-link" href="/products/arsenal-in-car">Product details <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="visualization-note">3D product visualizations. Refer to product specifications for final details.</p>
+    </div>
+
+    <noscript>
+      <p class="no-script-note">
+        Interactive hardware views require JavaScript.
+        <a href="/products/arsenal-mk2-body-camera">Explore the MK2 body camera</a>.
+      </p>
+    </noscript>
+  </section>
+
+  <section class="software section-pad" id="software" aria-labelledby="software-title">
+    <div class="software-brand">
+      <img src="/brand/arsenal.svg" width="5226" height="1247" alt="Arsenal" />
+      <p>Software by 10-8 Video</p>
+    </div>
+    <div class="software-heading">
+      <h2 id="software-title">Arsenal Command.<br />The work after the recording.</h2>
+      <a class="text-link" href="/evidence-management/on-premises-workflow">How it works <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="software-capabilities">
+      <div>
+        <span>Core evidence platform</span>
+        <h3>Ingest. Find.<br />Review. Export.</h3>
+        <p>Included with supported hardware. No mandatory monthly fee.</p>
+      </div>
+      <div>
+        <span>Optional Pro workflows</span>
+        <h3>Redact. Share.<br />Work together.</h3>
+        <p>More capability, sold as a package. Your evidence stays yours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="storage section-pad" id="storage" aria-labelledby="storage-title">
+    <div class="storage-copy">
+      <p class="eyebrow">Agency-controlled storage</p>
+      <h2 id="storage-title">Your evidence.<br />At your agency.</h2>
+      <p>On-premise. Configured for your department.</p>
+      <a class="text-link" href="/products/arsenal-storage-server">Explore storage <span aria-hidden="true">↗</span></a>
+      <button type="button" class="text-link film-trigger" hidden>See it in the field <span aria-hidden="true">▷</span></button>
+    </div>
+    <figure>
+      <img
+        src="/products/arsenal-storage-server-photo.png"
+        width="700"
+        height="900"
+        loading="lazy"
+        alt="Arsenal agency evidence storage server"
+      />
+    </figure>
+  </section>
+
+  <section class="pricing section-pad" id="pricing" aria-labelledby="pricing-title">
+    <div class="section-top">
+      <h2 id="pricing-title">Core included.<br />Pro when you need it.</h2>
+      <p>No long-term contract required.</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan">
+        <div class="plan-label">
+          <h3>Free</h3>
+          <span>Core evidence platform</span>
+        </div>
+        <p class="plan-price">Included<span>with supported hardware</span></p>
+        <p>Capture to export. Local storage.<br />Evidence access stays with you.</p>
+        <a class="text-link" href="/order">Build your system <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="plan plan--pro">
+        <div class="plan-label">
+          <h3>Pro</h3>
+          <span>Optional workflow upgrade</span>
+        </div>
+        <div class="price-row">
+          <p class="plan-price">$35<span>per officer / month</span></p>
+          <span>1–15 officers</span>
+        </div>
+        <div class="price-row">
+          <p class="plan-price">$32<span>per officer / month</span></p>
+          <span>16–30 officers</span>
+        </div>
+        <p class="custom-price">31+ officers <a href="/order">Custom pricing ↗</a></p>
+      </article>
+    </div>
+
+    <details class="terms">
+      <summary>Terms &amp; what is included <span aria-hidden="true">+</span></summary>
+      <div class="terms-body">
+        <div>
+          <h3>Your choice of term.</h3>
+          <p>Month-to-month, 1-year, 2-year, 5-year, or custom. Billing cadence is separate from the license term. Fixed-term cancellation and refunds follow your purchasing agreement.</p>
+          <p>Cancel Pro and continue with Free. No reinstall. No evidence migration. No loss of evidence access.</p>
+        </div>
+        <div>
+          <h3>Included in Free</h3>
+          <p>Video ingestion, tagging, search, playback, core permissions, chain-of-custody tracking, audit logs, manual export, automatic updates, and retention-policy automation.</p>
+          <h3>Added with Pro</h3>
+          <p>Multi-machine workflows, secure sharing, advanced roles and case-building tools, Wireless Download integration, and integrated redaction.</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <OwnershipNote variant="full" />
+
+  <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+    <div>
+      <p class="eyebrow">Law enforcement owned &amp; operated</p>
+      <h2 id="contact-title">Build your system.</h2>
+      <p>Tell us your fleet size and software needs.</p>
+    </div>
+    <a class="button" href="/order">Get a custom quote <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <dialog id="field-film" aria-labelledby="film-title">
+    <div class="film-header">
+      <h2 id="film-title">From capture to agency control.</h2>
+      <button type="button" id="close-film" aria-label="Close field video">Close ×</button>
+    </div>
+    <video id="field-video" controls playsinline preload="none" poster="/stills/dvr.webp" aria-label="Cinematic equipment journey, silent video"></video>
+    <div class="film-picker" role="group" aria-label="Choose field scene">
+      <button type="button" data-film="dvr" aria-pressed="true">In-car</button>
+      <button type="button" data-film="mk2" aria-pressed="false">Body camera</button>
+      <button type="button" data-film="server" aria-pressed="false">Storage</button>
+    </div>
+    <p>Cinematic visualization. Select a scene, then press play.</p>
+  </dialog>
+
+  <script>
+    import '../scripts/home';
+  </script>
+</Base>

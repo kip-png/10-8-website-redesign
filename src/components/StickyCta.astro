@@ -1,0 +1,17 @@
+---
+/**
+ * Audit item 11. The live site's only header CTA is `hidden sm:block`, so under
+ * 640px there is no visible call to action at all. This bar guarantees one on
+ * every page at mobile widths. Hidden above 760px by CSS.
+ */
+import { ORG, QUOTE_HREF } from '../lib/site';
+---
+
+<div class="sticky-cta" role="region" aria-label="Quick actions">
+  <a class="sticky-call" href={ORG.phoneHref}>
+    Call {ORG.phone}
+  </a>
+  <a class="sticky-quote" href={QUOTE_HREF}>
+    Get a custom quote
+  </a>
+</div>

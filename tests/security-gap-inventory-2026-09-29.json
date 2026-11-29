@@ -1,0 +1,3514 @@
+{
+  "schema": 1,
+  "observed_at": "2026-09-30T03:40:19.543010+00:00",
+  "phase": "inventory",
+  "scope": "10-8video.com",
+  "request_count": 51,
+  "scripts_omitted_by_budget": 0,
+  "results": [
+    {
+      "id": "GET http://10-8video.com/",
+      "observed_at": "2026-09-30T03:39:53.091673+00:00",
+      "request": {
+        "url": "http://10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i http://10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "status": 301,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:53 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=UTF-8"
+        ],
+        "location": [
+          "https://10-8video.com/"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a43033f92c35acc2-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 145,
+        "sha256": "a24f2d9304cd5f15de5998a6e85c3e8ace7d109a206620f726b0e35bcb4fefd4",
+        "looks_html": true,
+        "title": "Document Moved",
+        "links": [
+          "https://10-8video.com/"
+        ],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://10-8video.com/",
+      "observed_at": "2026-09-30T03:39:53.523990+00:00",
+      "request": {
+        "url": "https://10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 301 ",
+      "status": 301,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:53 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=UTF-8"
+        ],
+        "location": [
+          "https://www.10-8video.com/"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a43033fbfc33f9a6-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 149,
+        "sha256": "0550c0d07f41fbbdcc9e85ae507aa68028e0a3d00cdc1a168dd14982670178d2",
+        "looks_html": true,
+        "title": "Document Moved",
+        "links": [
+          "https://www.10-8video.com/"
+        ],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET http://www.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:54.064363+00:00",
+      "request": {
+        "url": "http://www.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i http://www.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "status": 301,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:54 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=UTF-8"
+        ],
+        "location": [
+          "https://www.10-8video.com/"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a43033ff39ba7c0e-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 149,
+        "sha256": "0550c0d07f41fbbdcc9e85ae507aa68028e0a3d00cdc1a168dd14982670178d2",
+        "looks_html": true,
+        "title": "Document Moved",
+        "links": [
+          "https://www.10-8video.com/"
+        ],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:54.518111+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:54 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000, stale-while-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034022b0c6769-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 103915,
+        "sha256": "62baa31d424bc5770887850af380a650d694b658fb4e7edbc81feb7396d60299",
+        "looks_html": true,
+        "title": "Police In-Car Video & Body Camera Systems | 10-8 Video",
+        "links": [
+          "https://px.ads.linkedin.com/collect/?[query-redacted]",
+          "https://www.10-8video.com",
+          "https://www.10-8video.com/",
+          "https://www.10-8video.com/Case-Studies.pdf",
+          "https://www.10-8video.com/_next/image?[query-redacted]",
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+          "https://www.10-8video.com/_next/static/css/6a52628aa93edbf9.css",
+          "https://www.10-8video.com/about",
+          "https://www.10-8video.com/about/company-facts",
+          "https://www.10-8video.com/about/published-coverage",
+          "https://www.10-8video.com/about/why-10-8",
+          "https://www.10-8video.com/agency-deployments",
+          "https://www.10-8video.com/agency-deployments/lakeshire-police-in-car-video-deployment",
+          "https://www.10-8video.com/agency-deployments/parker-city-police-integrated-camera-deployment",
+          "https://www.10-8video.com/agency-deployments/scottsboro-police-department-body-camera-deployment",
+          "https://www.10-8video.com/blog",
+          "https://www.10-8video.com/body-cameras/no-monthly-fees",
+          "https://www.10-8video.com/compare/axon-alternative-for-small-agencies",
+          "https://www.10-8video.com/contact",
+          "https://www.10-8video.com/evidence-management/on-premises-workflow",
+          "https://www.10-8video.com/icon.svg?[query-redacted]",
+          "https://www.10-8video.com/order",
+          "https://www.10-8video.com/privacy",
+          "https://www.10-8video.com/products",
+          "https://www.10-8video.com/products/arsenal-in-car",
+          "https://www.10-8video.com/products/arsenal-mk2-body-camera",
+          "https://www.10-8video.com/products/arsenal-storage-server",
+          "https://www.10-8video.com/resources/camera-system-evaluation-checklist",
+          "https://www.10-8video.com/resources/law-enforcement-camera-procurement",
+          "https://www.10-8video.com/samples",
+          "https://www.10-8video.com/solutions/small-police-departments",
+          "https://www.10-8video.com/support",
+          "https://www.10-8video.com/terms",
+          "https://www.10-8video.com/testimonials",
+          "https://www.10-8video.com/upload",
+          "https://www.10-8video.com/why-no-contracts",
+          "https://www.googletagmanager.com/gtag/js?[query-redacted]",
+          "https://www.googletagmanager.com/ns.html?[query-redacted]",
+          "tel:19312972292"
+        ],
+        "script_urls": [
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js"
+        ],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [
+          "<meta name=\"robots\" content=\"index, follow\"/>"
+        ],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET http://dealers.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:55.001567+00:00",
+      "request": {
+        "url": "http://dealers.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i http://dealers.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "status": 301,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:55 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=UTF-8"
+        ],
+        "location": [
+          "https://dealers.10-8video.com/"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a43034051e17a5e9-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 153,
+        "sha256": "5b23227b7ef414652a4b0da21058a1f133c6272228f0cb4fbaf84fea2de6a671",
+        "looks_html": true,
+        "title": "Document Moved",
+        "links": [
+          "https://dealers.10-8video.com/"
+        ],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:55.433520+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:55 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000"
+        ],
+        "vary": [
+          "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303407ef3d6761-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 26732,
+        "sha256": "794db8fadee07c271640934743c7fabf5d954eef3ebbf3f5bf8000276014cabf",
+        "looks_html": true,
+        "title": "Become a 10-8 Video Dealer",
+        "links": [
+          "https://dealers.10-8video.com/",
+          "https://dealers.10-8video.com/_next/image?[query-redacted]",
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/1356-8ac2296275443024.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/page-c6355c04a24cc280.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js",
+          "https://dealers.10-8video.com/_next/static/css/1ffe99b5611e48c0.css",
+          "https://dealers.10-8video.com/apply/dealer",
+          "https://dealers.10-8video.com/apply/sales-rep",
+          "https://dealers.10-8video.com/auth/sign-in/dealer",
+          "https://dealers.10-8video.com/auth/sign-in/sales-rep"
+        ],
+        "script_urls": [
+          "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+          "https://dealers.10-8video.com/_next/static/chunks/1356-8ac2296275443024.js",
+          "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+          "https://dealers.10-8video.com/_next/static/chunks/app/page-c6355c04a24cc280.js",
+          "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+          "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js"
+        ],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET http://develop.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:55.992708+00:00",
+      "request": {
+        "url": "http://develop.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i http://develop.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "status": 301,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:56 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=UTF-8"
+        ],
+        "location": [
+          "https://develop.10-8video.com/"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a430340b4e6e1978-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 153,
+        "sha256": "a0b7e73666dc85697f68039c49db66a34b4402eab233290053905662f51caf50",
+        "looks_html": true,
+        "title": "Document Moved",
+        "links": [
+          "https://develop.10-8video.com/"
+        ],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:56.428696+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://develop.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:57 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430340e1928c6de-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 59774,
+        "sha256": "5948da7726b03e6ccae63603e4ae6e9842ffee7ce16c11717807d77833466b8d",
+        "looks_html": true,
+        "title": "10-8 Video | Judicial-Grade In-Car & Body Camera Systems",
+        "links": [
+          "https://develop.10-8video.com/",
+          "https://develop.10-8video.com/Case-Studies.pdf",
+          "https://develop.10-8video.com/_next/image?[query-redacted]",
+          "https://develop.10-8video.com/_next/static/chunks/app-pages-internals.js",
+          "https://develop.10-8video.com/_next/static/chunks/app/layout.js",
+          "https://develop.10-8video.com/_next/static/chunks/app/not-found.js",
+          "https://develop.10-8video.com/_next/static/chunks/app/page.js",
+          "https://develop.10-8video.com/_next/static/chunks/main-app.js?[query-redacted]",
+          "https://develop.10-8video.com/_next/static/chunks/polyfills.js",
+          "https://develop.10-8video.com/_next/static/chunks/webpack.js?[query-redacted]",
+          "https://develop.10-8video.com/_next/static/css/app/layout.css?[query-redacted]",
+          "https://develop.10-8video.com/about",
+          "https://develop.10-8video.com/about/why-10-8",
+          "https://develop.10-8video.com/blog",
+          "https://develop.10-8video.com/contact",
+          "https://develop.10-8video.com/icon.svg?[query-redacted]",
+          "https://develop.10-8video.com/order",
+          "https://develop.10-8video.com/privacy",
+          "https://develop.10-8video.com/products",
+          "https://develop.10-8video.com/products/arsenal-in-car",
+          "https://develop.10-8video.com/products/arsenal-mk2-body-camera",
+          "https://develop.10-8video.com/products/arsenal-storage-server",
+          "https://develop.10-8video.com/samples",
+          "https://develop.10-8video.com/support",
+          "https://develop.10-8video.com/terms",
+          "https://develop.10-8video.com/testimonials",
+          "https://develop.10-8video.com/upload",
+          "https://develop.10-8video.com/why-no-contracts",
+          "https://www.10-8video.com",
+          "https://www.googletagmanager.com/gtag/js?[query-redacted]",
+          "https://www.googletagmanager.com/ns.html?[query-redacted]",
+          "tel:19312972292"
+        ],
+        "script_urls": [
+          "https://develop.10-8video.com/_next/static/chunks/app-pages-internals.js",
+          "https://develop.10-8video.com/_next/static/chunks/app/layout.js",
+          "https://develop.10-8video.com/_next/static/chunks/app/not-found.js",
+          "https://develop.10-8video.com/_next/static/chunks/app/page.js",
+          "https://develop.10-8video.com/_next/static/chunks/main-app.js?[query-redacted]",
+          "https://develop.10-8video.com/_next/static/chunks/polyfills.js",
+          "https://develop.10-8video.com/_next/static/chunks/webpack.js?[query-redacted]"
+        ],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [
+          "<meta name=\"robots\" content=\"index, follow\"/>"
+        ],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET http://services.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:57.571407+00:00",
+      "request": {
+        "url": "http://services.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i http://services.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "status": 404,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:57 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=us-ascii"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a43034152ea4bca8-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 315,
+        "sha256": "ce7127c38e30e92a021ed2bd09287713c6a923db9ffdb43f126e8965d777fbf0",
+        "looks_html": true,
+        "title": "Not Found",
+        "links": [],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://services.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:58.014832+00:00",
+      "request": {
+        "url": "https://services.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://services.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 404 ",
+      "status": 404,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:58 GMT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a43034180ccc6118-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET http://develop.services.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:58.566261+00:00",
+      "request": {
+        "url": "http://develop.services.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i http://develop.services.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "status": 404,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:58 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=us-ascii"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a430341b798e8bb5-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 315,
+        "sha256": "ce7127c38e30e92a021ed2bd09287713c6a923db9ffdb43f126e8965d777fbf0",
+        "looks_html": true,
+        "title": "Not Found",
+        "links": [],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://develop.services.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:59.028954+00:00",
+      "request": {
+        "url": "https://develop.services.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://develop.services.10-8video.com/",
+      "curl_exit": 35,
+      "error": "curl: (35) LibreSSL/3.3.6: error:1404B410:SSL routines:ST_CONNECT:sslv3 alert handshake failure\n",
+      "status_line": null,
+      "status": null,
+      "headers": {},
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET http://files.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:59.367712+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i http://files.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 403 Forbidden",
+      "status": 403,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:39:59 GMT"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a4303420af0e14c5-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 1233,
+        "sha256": "c55f527e536de44c7980fecece7428ae5a765647495e47008a8a54fa1e434736",
+        "looks_html": true,
+        "title": "403 - Forbidden: Access is denied.",
+        "links": [],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://files.10-8video.com/",
+      "observed_at": "2026-09-30T03:39:59.857283+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://files.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 403 ",
+      "status": 403,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:00 GMT"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "cf-ray": [
+          "a43034239fc0e09e-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 1233,
+        "sha256": "c55f527e536de44c7980fecece7428ae5a765647495e47008a8a54fa1e434736",
+        "looks_html": true,
+        "title": "403 - Forbidden: Access is denied.",
+        "links": [],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET http://updates.10-8video.com/",
+      "observed_at": "2026-09-30T03:40:00.405859+00:00",
+      "request": {
+        "url": "http://updates.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i http://updates.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "status": 301,
+      "headers": {
+        "server": [
+          "CloudFront"
+        ],
+        "date": [
+          "Wed, 30 Sep 2026 03:40:00 GMT"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "content-length": [
+          "167"
+        ],
+        "location": [
+          "https://updates.10-8video.com/"
+        ],
+        "x-cache": [
+          "Redirect from cloudfront"
+        ],
+        "via": [
+          "1.1 67c6abcf8cdeba1c4ea7415581d9656e.cloudfront.net (CloudFront)"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 167,
+        "sha256": "7f5007068d2b56ea9735e2490d60cff2e72cae312024ac1f6c91158eba47d05d",
+        "looks_html": true,
+        "title": "301 Moved Permanently",
+        "links": [],
+        "script_urls": [],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://updates.10-8video.com/",
+      "observed_at": "2026-09-30T03:40:00.789978+00:00",
+      "request": {
+        "url": "https://updates.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://updates.10-8video.com/",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 403 ",
+      "status": 403,
+      "headers": {
+        "content-type": [
+          "application/xml"
+        ],
+        "x-amz-bucket-region": [
+          "us-east-2"
+        ],
+        "server": [
+          "AmazonS3"
+        ],
+        "date": [
+          "Wed, 30 Sep 2026 03:40:00 GMT"
+        ],
+        "x-cache": [
+          "Error from cloudfront"
+        ],
+        "via": [
+          "1.1 bc08c4741561bfef91a350939b871d94.cloudfront.net (CloudFront)"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 111,
+        "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+        "looks_html": false,
+        "sitemap_urls": [],
+        "xml_error_codes": [
+          "AccessDenied"
+        ],
+        "error_markers": [
+          "AccessDenied"
+        ]
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/robots.txt",
+      "observed_at": "2026-09-30T03:40:01.267576+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/robots.txt"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/robots.txt",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:01 GMT"
+        ],
+        "content-type": [
+          "text/plain"
+        ],
+        "cache-control": [
+          "public, max-age=14400, must-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch,Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "EXPIRED"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430342c5865d4a4-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 236,
+        "sha256": "904577cc615e25ed71c1ab148c05ad22074e21c74491d83fa9ebaf2cb81c8e45",
+        "looks_html": false,
+        "public_policy_text": "User-Agent: *\nAllow: /\n\nUser-Agent: OAI-SearchBot\nAllow: /\n\nUser-Agent: ChatGPT-User\nAllow: /\n\nUser-Agent: Googlebot\nAllow: /\n\nUser-Agent: Bingbot\nAllow: /\n\nHost: https://www.10-8video.com\nSitemap: https://www.10-8video.com/sitemap.xml\n",
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/sitemap.xml",
+      "observed_at": "2026-09-30T03:40:01.825291+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/sitemap.xml"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/sitemap.xml",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:02 GMT"
+        ],
+        "content-type": [
+          "application/xml"
+        ],
+        "content-length": [
+          "27094"
+        ],
+        "cache-control": [
+          "public, max-age=0, must-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430342fdd5e7d7b-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 27094,
+        "sha256": "e5c9fc3b26f59b3c03993ca15e38e2624c80fc63536ab33d16deeadb98d80e61",
+        "looks_html": false,
+        "sitemap_urls": [
+          "https://www.10-8video.com/",
+          "https://www.10-8video.com/about",
+          "https://www.10-8video.com/about/company-facts",
+          "https://www.10-8video.com/about/published-coverage",
+          "https://www.10-8video.com/about/why-10-8",
+          "https://www.10-8video.com/agency-deployments",
+          "https://www.10-8video.com/agency-deployments/brundidge-police-body-camera-deployment",
+          "https://www.10-8video.com/agency-deployments/deshler-police-body-camera-program",
+          "https://www.10-8video.com/agency-deployments/independence-county-sheriff-integrated-camera-deployment",
+          "https://www.10-8video.com/agency-deployments/lakeshire-police-in-car-video-deployment",
+          "https://www.10-8video.com/agency-deployments/parker-city-police-integrated-camera-deployment",
+          "https://www.10-8video.com/agency-deployments/scottsboro-police-department-body-camera-deployment",
+          "https://www.10-8video.com/blog",
+          "https://www.10-8video.com/blog/3-applications-for-car-cameras-outside-of-the-police-force",
+          "https://www.10-8video.com/blog/3-essential-components-to-seek-out-in-police-body-cameras",
+          "https://www.10-8video.com/blog/3-important-police-body-camera-considerations-to-remember-before-implementation",
+          "https://www.10-8video.com/blog/3-reasons-dash-cams-are-vital-in-todays-world",
+          "https://www.10-8video.com/blog/3-reasons-why-police-officers-should-have-body-cameras",
+          "https://www.10-8video.com/blog/3-tips-for-implementing-body-worn-cameras-in-your-department",
+          "https://www.10-8video.com/blog/4-key-considerations-to-keep-in-mind-when-investing-in-top-rated-body-cameras",
+          "https://www.10-8video.com/blog/4-pro-tips-optimizing-police-dash-cams-footage",
+          "https://www.10-8video.com/blog/5-benefits-of-implementing-police-camera-technology-into-your-unit",
+          "https://www.10-8video.com/blog/5-ways-video-technology-has-enhanced-the-quality-and-accountability-of-police-work",
+          "https://www.10-8video.com/blog/7-quick-stats-about-police-body-cameras",
+          "https://www.10-8video.com/blog/an-extra-pair-of-eyes-vehicle-camera-systems-for-police-officers",
+          "https://www.10-8video.com/blog/an-extra-set-of-eyes-in-car-camera-systems-for-police-officers",
+          "https://www.10-8video.com/blog/an-in-car-camera-can-be-a-cops-best-friend-and-a-criminals-worst-enemy",
+          "https://www.10-8video.com/blog/another-drop-in-the-puddle-of-police-departments-that-use-body-cams-dothan-alabama-pd",
+          "https://www.10-8video.com/blog/are-police-dash-cameras-and-body-cams-even-effective",
+          "https://www.10-8video.com/blog/baltimore-county-police-withhold-body-cam-footage-in-3-police-shootings",
+          "https://www.10-8video.com/blog/beginners-guide-to-finding-the-right-dash-cam",
+          "https://www.10-8video.com/blog/benefits-of-police-body-cameras-seen-in-detroit",
+          "https://www.10-8video.com/blog/body-worn-cameras-serve-the-police-and-the-public",
+          "https://www.10-8video.com/blog/can-your-police-department-cut-back-costs-with-these-data-storage-tips",
+          "https://www.10-8video.com/blog/chatham-county-police-department-in-north-carolina-implements-body-cams",
+          "https://www.10-8video.com/blog/cincinnatis-city-manager-on-the-benefits-of-police-body-cameras",
+          "https://www.10-8video.com/blog/cmpd-releases-body-cam-footage-after-fatal-shooting-of-keith-lamont-scott",
+          "https://www.10-8video.com/blog/combatting-war-on-cops-dash-cameras-help-protect-law-enforcement-officers--unfounded-accusations",
+          "https://www.10-8video.com/blog/dash-and-body-cameras-arent-just-for-big-city-departments",
+          "https://www.10-8video.com/blog/dash-cam-diaries-unreeling-truths-law-enforcement",
+          "https://www.10-8video.com/blog/dash-cameras-for-police-cars-protecting-the-community-as-well-as-cops-themselves",
+          "https://www.10-8video.com/blog/dash-cams-ultimate-mentors-law-enforcement-training",
+          "https://www.10-8video.com/blog/dash-cams-unsung-heroes-training-new-officers",
+          "https://www.10-8video.com/blog/debunking-3-common-myths-about-police-body-cameras",
+          "https://www.10-8video.com/blog/departments-that-use-body-cameras-can-help-themselves-and-their-communities",
+          "https://www.10-8video.com/blog/does-this-dash-cam-footage-prove-the-existence-of-the-yeti",
+          "https://www.10-8video.com/blog/effective-crowd-control-dash-body-cameras-aid-law-enforcement-protests-events",
+          "https://www.10-8video.com/blog/enhancing-law-enforcement-capabilities-arsenal-body-in-car-cameras",
+          "https://www.10-8video.com/blog/exploring-3-complex-advantages-of-police-body-cams",
+          "https://www.10-8video.com/blog/exploring-pros-cons-police-body-cams",
+          "https://www.10-8video.com/blog/far-outweighing-the-cost-how-everyone-benefits-from-police-body-cameras",
+          "https://www.10-8video.com/blog/five-benefits-of-using-police-officer-dash-cameras",
+          "https://www.10-8video.com/blog/fort-lauderdale-police-launch-body-camera-program",
+          "https://www.10-8video.com/blog/four-important-facts-about-police-cameras",
+          "https://www.10-8video.com/blog/funding-Implementation-best-practices-body-camera-programs-law-enforcement-agencies",
+          "https://www.10-8video.com/blog/fundraising-ideas-for-small-departments-to-make-cams-and-data-storage-a-reality",
+          "https://www.10-8video.com/blog/governor-christie-signs-legislation-to-require-police-car-cameras",
+          "https://www.10-8video.com/blog/gun-cameras-become-new-police-body-cams",
+          "https://www.10-8video.com/blog/how-body-and-dash-mounted-cameras-are-helping-the-charlotte-pd",
+          "https://www.10-8video.com/blog/how-body-cameras-bridge-the-needs-of-police-force-and-the-public",
+          "https://www.10-8video.com/blog/how-body-cameras-might-just-save-your-department",
+          "https://www.10-8video.com/blog/how-dash-cams-keep-both-police-officers-and-civilians-safe",
+          "https://www.10-8video.com/blog/how-police-cameras-work-and-why-all-police-departments-should-be-using-them",
+          "https://www.10-8video.com/blog/how-police-dash-camera-systems-are-making-a-difference",
+          "https://www.10-8video.com/blog/how-police-in-car-cameras-helps-the-department-fight-crime",
+          "https://www.10-8video.com/blog/in-car-camera-systems-protecting-the-police-for-twenty-years-and-counting",
+          "https://www.10-8video.com/blog/in-car-dash-cameras-protecting-the-public-and-the-police",
+          "https://www.10-8video.com/blog/las-vegas-police-department-releases-body-camera-footage-october-mass-shooting",
+          "https://www.10-8video.com/blog/legal-benefits-dash-cameras-law-enforcement",
+          "https://www.10-8video.com/blog/lights-dash-camera-action-the-unbiased-eye-of-the-in-car-video-system",
+          "https://www.10-8video.com/blog/midwest-meteor-captured-by-police-officers-dash-cam",
+          "https://www.10-8video.com/blog/more-police-body-and-car-cameras-being-seen-in-police-agencies-across-the-country",
+          "https://www.10-8video.com/blog/new-jersey-assemblyman-paul-moriarty-pushing-for-mandatory-police-car-video-recorders",
+          "https://www.10-8video.com/blog/new-police-technologies-that-help-police-fight-crime",
+          "https://www.10-8video.com/blog/new-york-city-police-union-fights-body-cameras-despite-their-benefits",
+          "https://www.10-8video.com/blog/north-las-vegas-police-department-testing-dash-and-body-cameras",
+          "https://www.10-8video.com/blog/pennsylvania-supreme-court-says-police-dash-cam-footage-must-be-publicly-released",
+          "https://www.10-8video.com/blog/pittsburgh-police-department-investing-in-body-cameras-for-2019",
+          "https://www.10-8video.com/blog/police-body-cameras-a-short-and-simple-faq",
+          "https://www.10-8video.com/blog/police-camera-research-at-risk-due-to-justice-department-budget-cuts",
+          "https://www.10-8video.com/blog/police-car-camera-systems-formats",
+          "https://www.10-8video.com/blog/police-car-cameras-offer-a-solution-to-the-damaged-relationship-between-the-police-and-public",
+          "https://www.10-8video.com/blog/police-dash-cameras-protect-the-public-and-the-police",
+          "https://www.10-8video.com/blog/police-departments-of-toledo-oh-and-lawrence-ks-are-rolling-out-body-camera-programs",
+          "https://www.10-8video.com/blog/police-in-car-video-system-prevent-suspects-from-escaping-custody",
+          "https://www.10-8video.com/blog/police-officer-body-cams-current-benefits",
+          "https://www.10-8video.com/blog/police-shootings-have-not-increased-but-media-coverage-has",
+          "https://www.10-8video.com/blog/protecting-protectors-security-shield-dash-cameras-law-enforcement",
+          "https://www.10-8video.com/blog/reigning-in-the-age-of-transparency-with-police-car-cameras",
+          "https://www.10-8video.com/blog/seattle-mayor-ed-murray-mandates-use-of-body-cameras-on-all-police-officers",
+          "https://www.10-8video.com/blog/smile-youre-on-police-dash-camera",
+          "https://www.10-8video.com/blog/studies-show-the-benefits-of-police-car-and-body-cameras",
+          "https://www.10-8video.com/blog/the-benefits-of-police-car-cameras",
+          "https://www.10-8video.com/blog/the-benefits-of-police-car-dash-cams",
+          "https://www.10-8video.com/blog/the-benefits-of-video-camera-systems-in-police-cars",
+          "https://www.10-8video.com/blog/the-digital-age-how-the-21st-century-has-changed-law-enforcement",
+          "https://www.10-8video.com/blog/the-power-of-body-cameras-in-de-escalation",
+          "https://www.10-8video.com/blog/the-recent-rise-of-police-car-and-body-cameras",
+          "https://www.10-8video.com/blog/three-reasons-police-agencies-need-to-implement-the-use-of-body-cameras",
+          "https://www.10-8video.com/blog/three-tips-on-finding-the-highest-quality-in-car-video-camera-system",
+          "https://www.10-8video.com/blog/top-5-benefits-of-the-10-8-hd4sd-police-dash-camera-system",
+          "https://www.10-8video.com/blog/what-are-police-car-cameras-actually-capable-of",
+          "https://www.10-8video.com/blog/what-the-future-of-police-body-cameras-will-look-like-part-one",
+          "https://www.10-8video.com/blog/what-the-future-of-police-body-cameras-will-look-like-part-two",
+          "https://www.10-8video.com/blog/whats-the-point-of-buying-a-dash-cam",
+          "https://www.10-8video.com/blog/why-police-dash-cam-systems-are-being-put-into-place-in-departments-everywhere",
+          "https://www.10-8video.com/body-cameras/no-monthly-fees",
+          "https://www.10-8video.com/compare/axon-alternative-for-small-agencies",
+          "https://www.10-8video.com/contact",
+          "https://www.10-8video.com/downloads",
+          "https://www.10-8video.com/evidence-management/on-premises-workflow",
+          "https://www.10-8video.com/order",
+          "https://www.10-8video.com/privacy",
+          "https://www.10-8video.com/products",
+          "https://www.10-8video.com/products/arsenal-in-car",
+          "https://www.10-8video.com/products/arsenal-mk2-body-camera",
+          "https://www.10-8video.com/products/arsenal-storage-server",
+          "https://www.10-8video.com/products/multi-camera-coverage",
+          "https://www.10-8video.com/resources/camera-system-evaluation-checklist",
+          "https://www.10-8video.com/resources/law-enforcement-camera-procurement",
+          "https://www.10-8video.com/samples",
+          "https://www.10-8video.com/solutions/small-police-departments",
+          "https://www.10-8video.com/support",
+          "https://www.10-8video.com/support/faqs",
+          "https://www.10-8video.com/support/how-to",
+          "https://www.10-8video.com/support/manuals",
+          "https://www.10-8video.com/support/warranty-form",
+          "https://www.10-8video.com/terms",
+          "https://www.10-8video.com/testimonials",
+          "https://www.10-8video.com/upload",
+          "https://www.10-8video.com/why-no-contracts"
+        ],
+        "xml_error_codes": [],
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/contact",
+      "observed_at": "2026-09-30T03:40:02.437932+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/contact"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/contact",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:02 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000, stale-while-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303433ba568bb9-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 39131,
+        "sha256": "293683ef90dc4f8acfc9a442cfb4df42c628906bb9e33757717ef9f869b9e599",
+        "looks_html": true,
+        "title": "Contact Sales & Support | 10-8 Video",
+        "links": [
+          "https://px.ads.linkedin.com/collect/?[query-redacted]",
+          "https://www.10-8video.com/",
+          "https://www.10-8video.com/_next/image?[query-redacted]",
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/contact/page-8af62c78c5d70f9b.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+          "https://www.10-8video.com/_next/static/css/6a52628aa93edbf9.css",
+          "https://www.10-8video.com/about",
+          "https://www.10-8video.com/about/company-facts",
+          "https://www.10-8video.com/about/published-coverage",
+          "https://www.10-8video.com/about/why-10-8",
+          "https://www.10-8video.com/agency-deployments",
+          "https://www.10-8video.com/blog",
+          "https://www.10-8video.com/body-cameras/no-monthly-fees",
+          "https://www.10-8video.com/cdn-cgi/l/email-protection",
+          "https://www.10-8video.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+          "https://www.10-8video.com/compare/axon-alternative-for-small-agencies",
+          "https://www.10-8video.com/contact",
+          "https://www.10-8video.com/evidence-management/on-premises-workflow",
+          "https://www.10-8video.com/icon.svg?[query-redacted]",
+          "https://www.10-8video.com/order",
+          "https://www.10-8video.com/privacy",
+          "https://www.10-8video.com/products",
+          "https://www.10-8video.com/products/arsenal-in-car",
+          "https://www.10-8video.com/products/arsenal-mk2-body-camera",
+          "https://www.10-8video.com/products/arsenal-storage-server",
+          "https://www.10-8video.com/resources/camera-system-evaluation-checklist",
+          "https://www.10-8video.com/resources/law-enforcement-camera-procurement",
+          "https://www.10-8video.com/samples",
+          "https://www.10-8video.com/solutions/small-police-departments",
+          "https://www.10-8video.com/support",
+          "https://www.10-8video.com/terms",
+          "https://www.10-8video.com/testimonials",
+          "https://www.10-8video.com/upload",
+          "https://www.10-8video.com/why-no-contracts",
+          "https://www.googletagmanager.com/gtag/js?[query-redacted]",
+          "https://www.googletagmanager.com/ns.html?[query-redacted]",
+          "tel:18887881048",
+          "tel:19312972292"
+        ],
+        "script_urls": [
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/contact/page-8af62c78c5d70f9b.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+          "https://www.10-8video.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+        ],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [
+          "<meta name=\"robots\" content=\"index, follow\"/>"
+        ],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/support/warranty-form",
+      "observed_at": "2026-09-30T03:40:03.006151+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/support/warranty-form"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/support/warranty-form",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:03 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000, stale-while-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034373d9f6cd2-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 54681,
+        "sha256": "420234227de631ae12337b2b9dc6cb892c1f47486942acc3c8b5a660424039a2",
+        "looks_html": true,
+        "title": "Warranty Request Form | Submit Warranty Claim | 10-8 Video",
+        "links": [
+          "https://px.ads.linkedin.com/collect/?[query-redacted]",
+          "https://www.10-8video.com/",
+          "https://www.10-8video.com/_next/image?[query-redacted]",
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/app/support/warranty-form/page-2c947923f7eeaae1.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+          "https://www.10-8video.com/_next/static/css/6a52628aa93edbf9.css",
+          "https://www.10-8video.com/about",
+          "https://www.10-8video.com/about/company-facts",
+          "https://www.10-8video.com/about/published-coverage",
+          "https://www.10-8video.com/about/why-10-8",
+          "https://www.10-8video.com/agency-deployments",
+          "https://www.10-8video.com/blog",
+          "https://www.10-8video.com/body-cameras/no-monthly-fees",
+          "https://www.10-8video.com/compare/axon-alternative-for-small-agencies",
+          "https://www.10-8video.com/contact",
+          "https://www.10-8video.com/evidence-management/on-premises-workflow",
+          "https://www.10-8video.com/icon.svg?[query-redacted]",
+          "https://www.10-8video.com/order",
+          "https://www.10-8video.com/privacy",
+          "https://www.10-8video.com/products",
+          "https://www.10-8video.com/products/arsenal-in-car",
+          "https://www.10-8video.com/products/arsenal-mk2-body-camera",
+          "https://www.10-8video.com/products/arsenal-storage-server",
+          "https://www.10-8video.com/resources/camera-system-evaluation-checklist",
+          "https://www.10-8video.com/resources/law-enforcement-camera-procurement",
+          "https://www.10-8video.com/samples",
+          "https://www.10-8video.com/solutions/small-police-departments",
+          "https://www.10-8video.com/support",
+          "https://www.10-8video.com/support/warranty-form",
+          "https://www.10-8video.com/terms",
+          "https://www.10-8video.com/testimonials",
+          "https://www.10-8video.com/upload",
+          "https://www.10-8video.com/why-no-contracts",
+          "https://www.googletagmanager.com/gtag/js?[query-redacted]",
+          "https://www.googletagmanager.com/ns.html?[query-redacted]",
+          "tel:19312972292"
+        ],
+        "script_urls": [
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/app/support/warranty-form/page-2c947923f7eeaae1.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js"
+        ],
+        "form_actions": [],
+        "input_names": [
+          "address1",
+          "address2",
+          "city",
+          "company",
+          "country",
+          "emailAddress",
+          "firstName",
+          "lastName",
+          "phoneNumber",
+          "postalCode",
+          "privacyPolicyAccepted",
+          "problemDescription",
+          "serialNumber",
+          "state"
+        ],
+        "robots_meta": [
+          "<meta name=\"robots\" content=\"index, follow\"/>"
+        ],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/downloads",
+      "observed_at": "2026-09-30T03:40:03.648487+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/downloads"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/downloads",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:03 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000, stale-while-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430343b3822b073-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 70213,
+        "sha256": "da739ff0d5318811cdc4fc3b1afb6f66d9380b1604f4e131b9a7c926940df0a0",
+        "looks_html": true,
+        "title": "Downloads | Software, Firmware & Utilities | 10-8 Video",
+        "links": [
+          "https://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+          "https://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+          "https://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+          "https://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+          "https://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+          "https://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+          "https://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+          "https://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+          "https://px.ads.linkedin.com/collect/?[query-redacted]",
+          "https://www.10-8video.com/",
+          "https://www.10-8video.com/ARSENAL DVR User Manual.pdf",
+          "https://www.10-8video.com/Content/manuals/10-8_HD4SD-2016r03.pdf",
+          "https://www.10-8video.com/Content/manuals/10-8_Video_Manual_2CH_System_Dual_S.pdf",
+          "https://www.10-8video.com/Content/manuals/10-8_Video_Video_Player_Manual_2016r1.pdf",
+          "https://www.10-8video.com/Content/manuals/2.4ghz_install_and_user_guide.pdf",
+          "https://www.10-8video.com/Content/manuals/ARSENAL-Wiring-Diagram.webp",
+          "https://www.10-8video.com/Content/manuals/BC-2_Body_Camera_Manual_2015BC2r03.pdf",
+          "https://www.10-8video.com/Content/manuals/Body_Camera_Manual_2015r03.pdf",
+          "https://www.10-8video.com/Content/manuals/Install-Guide.pdf",
+          "https://www.10-8video.com/Content/manuals/operator-guide.pdf",
+          "https://www.10-8video.com/New_Arsenal_Brochure.pdf",
+          "https://www.10-8video.com/_next/image?[query-redacted]",
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/downloads/page-4a3a22fc3ebaa2cd.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+          "https://www.10-8video.com/_next/static/css/6a52628aa93edbf9.css",
+          "https://www.10-8video.com/about",
+          "https://www.10-8video.com/about/company-facts",
+          "https://www.10-8video.com/about/published-coverage",
+          "https://www.10-8video.com/about/why-10-8",
+          "https://www.10-8video.com/agency-deployments",
+          "https://www.10-8video.com/blog",
+          "https://www.10-8video.com/body-cameras/no-monthly-fees",
+          "https://www.10-8video.com/cdn-cgi/l/email-protection",
+          "https://www.10-8video.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+          "https://www.10-8video.com/compare/axon-alternative-for-small-agencies",
+          "https://www.10-8video.com/contact",
+          "https://www.10-8video.com/downloads",
+          "https://www.10-8video.com/evidence-management/on-premises-workflow",
+          "https://www.10-8video.com/icon.svg?[query-redacted]",
+          "https://www.10-8video.com/order",
+          "https://www.10-8video.com/privacy",
+          "https://www.10-8video.com/products",
+          "https://www.10-8video.com/products/arsenal-in-car",
+          "https://www.10-8video.com/products/arsenal-mk2-body-camera",
+          "https://www.10-8video.com/products/arsenal-storage-server",
+          "https://www.10-8video.com/resources/camera-system-evaluation-checklist",
+          "https://www.10-8video.com/resources/law-enforcement-camera-procurement",
+          "https://www.10-8video.com/samples",
+          "https://www.10-8video.com/solutions/small-police-departments",
+          "https://www.10-8video.com/support",
+          "https://www.10-8video.com/terms",
+          "https://www.10-8video.com/testimonials",
+          "https://www.10-8video.com/upload",
+          "https://www.10-8video.com/why-no-contracts",
+          "https://www.googletagmanager.com/gtag/js?[query-redacted]",
+          "https://www.googletagmanager.com/ns.html?[query-redacted]",
+          "tel:19312972292"
+        ],
+        "script_urls": [
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/downloads/page-4a3a22fc3ebaa2cd.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+          "https://www.10-8video.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+        ],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [
+          "<meta name=\"robots\" content=\"index, follow\"/>"
+        ],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/upload",
+      "observed_at": "2026-09-30T03:40:04.255724+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/upload"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/upload",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:04 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "s-maxage=31536000, stale-while-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430343f0bd18b6d-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 34204,
+        "sha256": "dceecdde6f2066a81782a6e952701d3b8b81609b865b9031f798720fce144129",
+        "looks_html": true,
+        "title": "Video Upload | 10-8 Video",
+        "links": [
+          "https://px.ads.linkedin.com/collect/?[query-redacted]",
+          "https://www.10-8video.com/",
+          "https://www.10-8video.com/_next/image?[query-redacted]",
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+          "https://www.10-8video.com/_next/static/css/6a52628aa93edbf9.css",
+          "https://www.10-8video.com/about",
+          "https://www.10-8video.com/about/company-facts",
+          "https://www.10-8video.com/about/published-coverage",
+          "https://www.10-8video.com/about/why-10-8",
+          "https://www.10-8video.com/agency-deployments",
+          "https://www.10-8video.com/blog",
+          "https://www.10-8video.com/body-cameras/no-monthly-fees",
+          "https://www.10-8video.com/compare/axon-alternative-for-small-agencies",
+          "https://www.10-8video.com/contact",
+          "https://www.10-8video.com/evidence-management/on-premises-workflow",
+          "https://www.10-8video.com/icon.svg?[query-redacted]",
+          "https://www.10-8video.com/order",
+          "https://www.10-8video.com/privacy",
+          "https://www.10-8video.com/products",
+          "https://www.10-8video.com/products/arsenal-in-car",
+          "https://www.10-8video.com/products/arsenal-mk2-body-camera",
+          "https://www.10-8video.com/products/arsenal-storage-server",
+          "https://www.10-8video.com/resources/camera-system-evaluation-checklist",
+          "https://www.10-8video.com/resources/law-enforcement-camera-procurement",
+          "https://www.10-8video.com/samples",
+          "https://www.10-8video.com/solutions/small-police-departments",
+          "https://www.10-8video.com/support",
+          "https://www.10-8video.com/terms",
+          "https://www.10-8video.com/testimonials",
+          "https://www.10-8video.com/upload",
+          "https://www.10-8video.com/why-no-contracts",
+          "https://www.googletagmanager.com/gtag/js?[query-redacted]",
+          "https://www.googletagmanager.com/ns.html?[query-redacted]",
+          "tel:19312972292"
+        ],
+        "script_urls": [
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js"
+        ],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [
+          "<meta name=\"robots\" content=\"index, follow\"/>"
+        ],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/security-audit-missing-20260929",
+      "observed_at": "2026-09-30T03:40:04.832982+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/security-audit-missing-20260929"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/security-audit-missing-20260929",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 404 ",
+      "status": 404,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:05 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "private, no-cache, no-store, max-age=0, must-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "Next.js",
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303442ab1a5867-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 35425,
+        "sha256": "0c73a2f8537c6a7d740d0289185be8a6ae0bdd999288668c35c6fa0b7aab91df",
+        "looks_html": true,
+        "title": "Police In-Car Video & Body Camera Systems | 10-8 Video",
+        "links": [
+          "https://px.ads.linkedin.com/collect/?[query-redacted]",
+          "https://www.10-8video.com",
+          "https://www.10-8video.com/",
+          "https://www.10-8video.com/_next/image?[query-redacted]",
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+          "https://www.10-8video.com/_next/static/css/6a52628aa93edbf9.css",
+          "https://www.10-8video.com/about",
+          "https://www.10-8video.com/about/company-facts",
+          "https://www.10-8video.com/about/published-coverage",
+          "https://www.10-8video.com/about/why-10-8",
+          "https://www.10-8video.com/agency-deployments",
+          "https://www.10-8video.com/blog",
+          "https://www.10-8video.com/body-cameras/no-monthly-fees",
+          "https://www.10-8video.com/compare/axon-alternative-for-small-agencies",
+          "https://www.10-8video.com/contact",
+          "https://www.10-8video.com/evidence-management/on-premises-workflow",
+          "https://www.10-8video.com/icon.svg?[query-redacted]",
+          "https://www.10-8video.com/order",
+          "https://www.10-8video.com/privacy",
+          "https://www.10-8video.com/products",
+          "https://www.10-8video.com/products/arsenal-in-car",
+          "https://www.10-8video.com/products/arsenal-mk2-body-camera",
+          "https://www.10-8video.com/products/arsenal-storage-server",
+          "https://www.10-8video.com/resources/camera-system-evaluation-checklist",
+          "https://www.10-8video.com/resources/law-enforcement-camera-procurement",
+          "https://www.10-8video.com/samples",
+          "https://www.10-8video.com/solutions/small-police-departments",
+          "https://www.10-8video.com/support",
+          "https://www.10-8video.com/terms",
+          "https://www.10-8video.com/testimonials",
+          "https://www.10-8video.com/upload",
+          "https://www.10-8video.com/why-no-contracts",
+          "https://www.googletagmanager.com/gtag/js?[query-redacted]",
+          "https://www.googletagmanager.com/ns.html?[query-redacted]",
+          "tel:19312972292"
+        ],
+        "script_urls": [
+          "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+          "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+          "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+          "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+          "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+          "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+          "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+          "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+          "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js"
+        ],
+        "form_actions": [],
+        "input_names": [],
+        "robots_meta": [
+          "<meta name=\"robots\" content=\"noindex\"/>",
+          "<meta name=\"robots\" content=\"index, follow\"/>"
+        ],
+        "directory_listing": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/robots.txt",
+      "observed_at": "2026-09-30T03:40:05.401710+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/robots.txt"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://develop.10-8video.com/robots.txt",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:07 GMT"
+        ],
+        "content-type": [
+          "text/plain"
+        ],
+        "cache-control": [
+          "public, max-age=14400, must-revalidate"
+        ],
+        "vary": [
+          "RSC, Next-Router-State-Tree, Next-Router-Prefetch,Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "EXPIRED"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034463b8db469-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 114,
+        "sha256": "9a31c5611d19505e489e9dc7b3bdc28859ff9d46c4ca6ce5bf5b7c384614dfab",
+        "looks_html": false,
+        "public_policy_text": "User-Agent: *\nDisallow: /\n\nHost: https://develop.10-8video.com\nSitemap: https://develop.10-8video.com/sitemap.xml\n",
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+      "observed_at": "2026-09-30T03:40:07.327916+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/_next/static/chunks/1255-d90f22433f14e976.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:07 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "129924"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303452389ab051-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 173382,
+        "sha256": "5a6da4f808bf51fbff35dc6471a5ab51f19c0816fb495f22e222aa393445084d",
+        "looks_html": false,
+        "versions": [
+          "15.5.20"
+        ],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 1,
+          "dangerouslySetInnerHTML": 2,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/_next/static/chunks/1356-8ac2296275443024.js",
+      "observed_at": "2026-09-30T03:40:07.724070+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/_next/static/chunks/1356-8ac2296275443024.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/_next/static/chunks/1356-8ac2296275443024.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:07 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "129924"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303454b9c7bce6-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 13554,
+        "sha256": "9dcc9397da50113318e7c74ae4fe5584705275a73e25caaf7d6847cc6808f130",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+      "observed_at": "2026-09-30T03:40:08.103288+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/_next/static/chunks/2619-3c9e02e22d10480a.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:08 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "129925"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034571aa269b1-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 8538,
+        "sha256": "7fe044bde88179fcddab68e119ff3f40e55f3a0ecd8cec7fc420b14c9f350f9b",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "observed_at": "2026-09-30T03:40:08.472173+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:08 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "129925"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034596eb44519-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 173020,
+        "sha256": "51a7146e32f6a18a96676813fd791cd1b0265c675292acb31196720ca9e79726",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 12,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/_next/static/chunks/app/page-c6355c04a24cc280.js",
+      "observed_at": "2026-09-30T03:40:08.884582+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/_next/static/chunks/app/page-c6355c04a24cc280.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/_next/static/chunks/app/page-c6355c04a24cc280.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:08 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding,Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "129926"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430345bfebb06ee-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 749,
+        "sha256": "9924d1352e9a7155c9c992e99ac60b062f459e9a1eb59529c3e1c9d1b8bc3ff7",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+      "observed_at": "2026-09-30T03:40:09.262413+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/_next/static/chunks/main-app-2c0b75ed79671573.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:09 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding,Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "129926"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430345e59039309-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 560,
+        "sha256": "aeead2b5bba90ea5dbecc491d780c7a5c8b599cd5f944cb7bdca8984c5560713",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "observed_at": "2026-09-30T03:40:09.645941+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:09 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "5827"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303460bf210b6f-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 112594,
+        "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+        "looks_html": false,
+        "versions": [
+          "3.38.1"
+        ],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 1,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js",
+      "observed_at": "2026-09-30T03:40:10.039136+00:00",
+      "request": {
+        "url": "https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://dealers.10-8video.com/_next/static/chunks/webpack-55888b2aa827c546.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:10 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "129927"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430346339d35394-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 3491,
+        "sha256": "640c38c1acc2d0f9c63662ee860f2720c62cca004c751eaddf5cb53a1c4fa7fd",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/app-pages-internals.js",
+      "observed_at": "2026-09-30T03:40:10.413071+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/app-pages-internals.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://develop.10-8video.com/_next/static/chunks/app-pages-internals.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:10 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034658f63de46-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 134011,
+        "sha256": "50b2ba19f76a2503f1bf57f32a567cf0e82f6fae7da52f60c7dd442b90824001",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 21
+        },
+        "error_markers": [],
+        "inline_source_map_count": 11
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/app/layout.js",
+      "observed_at": "2026-09-30T03:40:11.051698+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/app/layout.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://develop.10-8video.com/_next/static/chunks/app/layout.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:11 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303469890cd4cd-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 771972,
+        "sha256": "d784555f2ea27f25d89c32f7d4ec5bc1ec193289d9c88a690d69acc81e5adbf0",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [
+          "/api/image.js",
+          "/api/link.js",
+          "/api/navigation.js"
+        ],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 13,
+          "sourceMappingURL": 93
+        },
+        "error_markers": [],
+        "inline_source_map_count": 52
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/app/not-found.js",
+      "observed_at": "2026-09-30T03:40:11.937093+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/app/not-found.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://develop.10-8video.com/_next/static/chunks/app/not-found.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:12 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430346f3d0e7ba0-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 242458,
+        "sha256": "ebe5bab592cf66958d5d5f70b59aa76cc9e7dea439a966cf12716fcf70e8d922",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 41
+        },
+        "error_markers": [],
+        "inline_source_map_count": 21
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/app/page.js",
+      "observed_at": "2026-09-30T03:40:12.727099+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/app/page.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://develop.10-8video.com/_next/static/chunks/app/page.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:13 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303473fc08c8b3-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 911416,
+        "sha256": "bb93f517eb84d7c739c50c9361665c7a5c79d75466ed9b5706a5269357301625",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [
+          "/api/image.js",
+          "/api/link.js"
+        ],
+        "owned_urls": [
+          "https://www.10-8video.com",
+          "https://www.10-8video.com/search?[query-redacted]"
+        ],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 2,
+          "sourceMappingURL": 82
+        },
+        "error_markers": [],
+        "inline_source_map_count": 46
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/polyfills.js",
+      "observed_at": "2026-09-30T03:40:13.635301+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/polyfills.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://develop.10-8video.com/_next/static/chunks/polyfills.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:13 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303479aec20c1f-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 112594,
+        "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+        "looks_html": false,
+        "versions": [
+          "3.38.1"
+        ],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 1,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+      "observed_at": "2026-09-30T03:40:14.279055+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/2117-1377bd9bffaea885.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:14 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "1680816"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430347dbdf650bc-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 124365,
+        "sha256": "fb3c3822b1c1a2cf233dce926a1e4c20fe1805374c2d8518a3810f1320aee459",
+        "looks_html": false,
+        "versions": [
+          "14.2.35"
+        ],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 6,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 1,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+      "observed_at": "2026-09-30T03:40:14.701898+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/2972-4e8480631b09968f.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:14 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "5379919"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034805d4a53e1-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 26067,
+        "sha256": "209307cfcf16cfbadf4be1952bf14fcc4689fd8aecee77927fa24015bbd3a3b6",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+      "observed_at": "2026-09-30T03:40:15.074510+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/3937-ad8b112119b7b7a4.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:15 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "4184945"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303482ab94f999-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 7880,
+        "sha256": "ed8e6eeef06ff3d12f9676c4aa64100c5c434c0d2ef83a3c83b6216d2019277d",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 9,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+      "observed_at": "2026-09-30T03:40:15.447822+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/5878-ef076a75730cf148.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:15 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "5449756"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303484ff467480-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 13307,
+        "sha256": "dc9adbcd58a0277baf6771fb987f5835926e0e3f509de84fc1d7a7dcbf02ca57",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/app/contact/page-8af62c78c5d70f9b.js",
+      "observed_at": "2026-09-30T03:40:15.814450+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/app/contact/page-8af62c78c5d70f9b.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/app/contact/page-8af62c78c5d70f9b.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:15 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "714113"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034874df764e3-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 17514,
+        "sha256": "047d0836f7f1702cb06860e5c86b1a2eb0379e5d1161f661fc744c4a657e718b",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [
+          "/api/Mail/SendContactNotificationEmail"
+        ],
+        "owned_urls": [
+          "https://services.10-8video.com",
+          "https://www.10-8video.com"
+        ],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 3,
+          "sessionStorage": 3,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/app/downloads/page-4a3a22fc3ebaa2cd.js",
+      "observed_at": "2026-09-30T03:40:16.183788+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/app/downloads/page-4a3a22fc3ebaa2cd.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/app/downloads/page-4a3a22fc3ebaa2cd.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:16 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding,Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "117141"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034899a3e5660-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 303,
+        "sha256": "01c0f7ba534956889913f7352027cf47fffe72d5f1a674179de57c5c40c8bd1f",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+      "observed_at": "2026-09-30T03:40:16.550405+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/app/layout-0b835f6124ccb059.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:16 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "4178566"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430348bdf27fcbc-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 19899,
+        "sha256": "13ef7839ce7a2a36e60bc3435d11a667de53710450a9c0758ad0b2e30d592c42",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [
+          "https://www.10-8video.com"
+        ],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 3,
+          "sessionStorage": 3,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+      "observed_at": "2026-09-30T03:40:16.919445+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/app/page-f65c69e5104ef027.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:16 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "4184946"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430348e2d53757e-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 5770,
+        "sha256": "40dbea86bfd98a71e00db227e348d5cdee4c1c4265058d0fd557c26fa5eac044",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 1,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/app/support/warranty-form/page-2c947923f7eeaae1.js",
+      "observed_at": "2026-09-30T03:40:17.286243+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/app/support/warranty-form/page-2c947923f7eeaae1.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/app/support/warranty-form/page-2c947923f7eeaae1.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:17 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "729755"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034908815ca6b-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 26689,
+        "sha256": "1902dbd7eecb69df3fe4520ed28cc988cab09e37f343587232974dde0d587d8e",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [
+          "/api/Warranty/CreateWarrantyPartsRequest"
+        ],
+        "owned_urls": [
+          "https://services.10-8video.com",
+          "https://www.10-8video.com"
+        ],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 3,
+          "sessionStorage": 3,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+      "observed_at": "2026-09-30T03:40:17.666667+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/fd9d1056-7086931352d3a3a2.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:17 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "5449758"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303492d8a5bcfe-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 172835,
+        "sha256": "a87677f28d0d640a628d81e90ec37a86c6674c1c656277318f17b14c9542d045",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 11,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+      "observed_at": "2026-09-30T03:40:18.062890+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/main-app-4b57e3e93450ffaa.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:18 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding,Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "9636070"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034955d761f3f-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 464,
+        "sha256": "9eadb225c14b35b7d157fff18155dc0cf030118ee87b59039c284ce9c0ff5a99",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "observed_at": "2026-09-30T03:40:18.427550+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:18 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "523397"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a43034979efc1d7e-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 112594,
+        "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+        "looks_html": false,
+        "versions": [
+          "3.38.1"
+        ],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 1,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+      "observed_at": "2026-09-30T03:40:18.818242+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/_next/static/chunks/webpack-a15bf4bce172b2b1.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:18 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "age": [
+          "723643"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430349a0a7c1fbd-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 3722,
+        "sha256": "4f784de904581009286d3c16269b6461e4ea1dc979e20ca53dcd5a5cba4dc73a",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://www.10-8video.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "observed_at": "2026-09-30T03:40:19.189082+00:00",
+      "request": {
+        "url": "https://www.10-8video.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 --max-filesize 4000000 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i https://www.10-8video.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:40:19 GMT"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "1239"
+        ],
+        "cache-control": [
+          "public"
+        ],
+        "vary": [
+          "accept-encoding"
+        ],
+        "x-frame-options": [
+          "DENY"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a430349c5edb3d8a-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 1239,
+        "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [],
+        "owned_urls": [],
+        "source_maps": [],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 0,
+          "sourceMappingURL": 0
+        },
+        "error_markers": []
+      }
+    }
+  ]
+}

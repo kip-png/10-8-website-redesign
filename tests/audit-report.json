@@ -1,0 +1,133 @@
+{
+  "generated_by": "tests/audit_check.py",
+  "dist": "/Users/johnny5/projects/10-8-video-redesign/site/dist",
+  "totals": {
+    "pages_checked": 57,
+    "checks_total": 20,
+    "checks_passed": 20,
+    "checks_failed": 0
+  },
+  "worst_offender": null,
+  "checks": [
+    {
+      "check": "01. exactly one <h1> per page",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "02. <title> present, non-empty, unique site-wide",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "03. no non-home page reuses the homepage title",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "04. meta description present, non-empty, unique",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "05. canonical present and absolute on https://www.10-8video.com",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "06. exactly one non-contradictory <meta name=robots>",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "07. complete Open Graph set",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "08. complete twitter:card set",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "09. og:image / twitter:image resolve to real files in dist/",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "10. referenced og:image is exactly 1200x630 (real PNG bytes)",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "11. <html lang=\"...\"> present",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "12. every <img> has a non-empty alt attribute",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "13. no /_next/image remote optimiser references",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "14. no eager third-party tracker script/link/iframe tags",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "15. sticky mobile CTA element (class \"sticky-cta\") present",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "16. no \"Content placeholder\" text",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "17. no \"currently under development\" text",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "18. no empty, \"#\", or javascript: links",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "19. internal link integrity (every /href resolves in dist/)",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    },
+    {
+      "check": "20. favicon/brand asset set present in dist/",
+      "status": "pass",
+      "pages_failing": 0,
+      "first_offenders": []
+    }
+  ]
+}

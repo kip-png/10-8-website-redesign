@@ -1,0 +1,107 @@
+---
+/**
+ * Page header band, shared by every content page family.
+ *
+ * Breadcrumbs build themselves from the route. A parent crumb only becomes a
+ * link when the route registry says something actually renders there, so this
+ * component cannot emit a dangling link even if a section hub is missing.
+ */
+import { ORG } from '../lib/site';
+import { isKnownRoute } from '../lib/routes';
+
+interface Crumbs {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  title: string;
+  lede?: string;
+  eyebrow?: string;
+  route: string;
+  crumbs?: Crumbs[];
+  ctaLabel?: string;
+  ctaHref?: string;
+  /** Tighter header for scannable pages (FAQ, legal, downloads). */
+  compact?: boolean;
+}
+
+const { title, lede, eyebrow, route, crumbs, ctaLabel = 'Get a custom quote', ctaHref = '/order', compact = false } = Astro.props;
+
+/** Segment -> human label, for the paths a naive title-case gets wrong. */
+const LABELS: Record<string, string> = {
+  'agency-deployments': 'Agency deployments',
+  'why-no-contracts': 'Why no contracts',
+  'evidence-management': 'Evidence management',
+  'body-cameras': 'Body cameras',
+  'company-facts': 'Company facts',
+  'published-coverage': 'Published coverage',
+  'arsenal-in-car': 'Arsenal in-car',
+  'arsenal-mk2-body-camera': 'Arsenal MK2 body camera',
+  'arsenal-storage-server': 'Arsenal storage server',
+  'multi-camera-coverage': 'Multi-camera coverage',
+  'on-premises-workflow': 'On-premises workflow',
+  'no-monthly-fees': 'No monthly fees',
+  'axon-alternative-for-small-agencies': 'Axon alternative',
+  'small-police-departments': 'Small police departments',
+  'law-enforcement-camera-procurement': 'Camera procurement',
+  'camera-system-evaluation-checklist': 'Evaluation checklist',
+  faqs: 'FAQs',
+  'how-to': 'How-to',
+  manuals: 'Manuals',
+  'warranty-form': 'Warranty form',
+  'why-10-8': 'Why 10-8',
+  blog: 'Field Notes',
+};
+
+const humanize = (segment: string) =>
+  LABELS[segment] ?? segment.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+
+const segments = route.split('/').filter(Boolean);
+
+const trail: Crumbs[] =
+  crumbs ??
+  segments.map((segment, index) => ({
+    label: humanize(segment),
+    href: '/' + segments.slice(0, index + 1).join('/'),
+  }));
+
+// The final crumb is the current page: use the real page title rather than a
+// de-slugified guess.
+const resolved = trail.map((crumb, index) => ({
+  ...crumb,
+  label: index === trail.length - 1 ? title : crumb.label,
+}));
+---
+
+<div class:list={['page-head', compact && 'page-head--compact']}>
+  {
+    resolved.length > 0 && (
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li>
+            <a href="/">Home</a>
+          </li>
+          {resolved.map((crumb) => (
+            <li>
+              {crumb.href === route || !isKnownRoute(crumb.href) ? (
+                <span aria-current={crumb.href === route ? 'page' : undefined}>{crumb.label}</span>
+              ) : (
+                <a href={crumb.href}>{crumb.label}</a>
+              )}
+            </li>
+          ))}
+        </ol>
+      </nav>
+    )
+  }
+
+  {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+  <h1>{title}</h1>
+  {lede && <p class="lede">{lede}</p>}
+
+  <div class="page-actions">
+    <a class="button" href={ctaHref}>{ctaLabel} <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href={ORG.phoneHref}>Call {ORG.phone}</a>
+  </div>
+</div>

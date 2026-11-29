@@ -1,0 +1,1155 @@
+{
+  "schema": 1,
+  "observed_at": "2026-09-30T03:45:00.503714+00:00",
+  "phase": "followup",
+  "scope": "10-8video.com",
+  "request_count": 23,
+  "scripts_omitted_by_budget": 0,
+  "results": [
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+      "observed_at": "2026-09-30T03:44:50.623474+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I https://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:50 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "8201985"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "165"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b3ccf1d4f55-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD http://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+      "observed_at": "2026-09-30T03:44:50.986288+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I http://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:51 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "8201985"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "164"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b3efff338c3-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+      "observed_at": "2026-09-30T03:44:51.342886+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I https://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:51 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "988213"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "164"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b4158d353ea-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD http://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+      "observed_at": "2026-09-30T03:44:51.715210+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I http://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:51 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "988213"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "164"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b438e65ca5c-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+      "observed_at": "2026-09-30T03:44:52.062935+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I https://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:52 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "804005"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "164"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b45cd481829-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD http://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+      "observed_at": "2026-09-30T03:44:52.429836+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I http://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:52 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "804005"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "164"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b47fe9d69b1-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+      "observed_at": "2026-09-30T03:44:52.775047+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I https://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:52 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "125639424"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "164"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b4a4ceeac88-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD http://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+      "observed_at": "2026-09-30T03:44:53.146783+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I http://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:53 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "125639424"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "164"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b4c790753f3-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+      "observed_at": "2026-09-30T03:44:53.516311+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I https://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:53 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "75885961"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "163"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b4ede84bf91-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD http://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+      "observed_at": "2026-09-30T03:44:53.883745+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I http://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:53 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "75885961"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "163"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b511d6ea5e9-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+      "observed_at": "2026-09-30T03:44:54.228323+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I https://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:54 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "11838794"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "162"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b535b5add1d-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD http://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+      "observed_at": "2026-09-30T03:44:54.598788+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I http://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:54 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "11838794"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "161"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b558d6bbfff-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+      "observed_at": "2026-09-30T03:44:54.944372+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I https://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:55 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "50572849"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "161"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b57d92a12df-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD http://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+      "observed_at": "2026-09-30T03:44:55.317400+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I http://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:55 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "50572849"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "161"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b5a0c63b01c-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+      "observed_at": "2026-09-30T03:44:55.678412+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I https://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:55 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "28251802"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "160"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b5c6ba60acc-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD http://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+      "observed_at": "2026-09-30T03:44:56.042558+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+        "method": "HEAD"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I http://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:56 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "28251802"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "160"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b5e8d4953d4-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/app/page.js",
+      "observed_at": "2026-09-30T03:44:56.405728+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/app/page.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://develop.10-8video.com/_next/static/chunks/app/page.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:56 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303b613d3b57b4-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 911416,
+        "sha256": "bb93f517eb84d7c739c50c9361665c7a5c79d75466ed9b5706a5269357301625",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [
+          "/api/image.js",
+          "/api/link.js"
+        ],
+        "owned_urls": [
+          "https://www.10-8video.com",
+          "https://www.10-8video.com/search?[query-redacted]"
+        ],
+        "inline_source_map_count": 46,
+        "source_maps": [],
+        "decoded_source_maps": 46,
+        "maps_with_source_content": 14,
+        "application_source_paths": [
+          "webpack://_N_E/./app/page.tsx?7603",
+          "webpack://_N_E/./components/FaqSection.tsx?c587",
+          "webpack://_N_E/./components/FeatureGrid.tsx?da8d",
+          "webpack://_N_E/./components/ImpactStats.tsx?d683",
+          "webpack://_N_E/./components/ScrollReveal.tsx?9f3c"
+        ],
+        "embedded_next_versions": [],
+        "development_markers": [
+          "webpack-internal://"
+        ],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 2,
+          "sourceMappingURL": 82
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://develop.10-8video.com/_next/static/chunks/app/layout.js",
+      "observed_at": "2026-09-30T03:44:57.391769+00:00",
+      "request": {
+        "url": "https://develop.10-8video.com/_next/static/chunks/app/layout.js"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://develop.10-8video.com/_next/static/chunks/app/layout.js",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:57 GMT"
+        ],
+        "content-type": [
+          "application/javascript; charset=UTF-8"
+        ],
+        "cache-control": [
+          "no-store, must-revalidate"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "ARR/3.0",
+          "ASP.NET"
+        ],
+        "cf-cache-status": [
+          "BYPASS"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-ray": [
+          "a4303b671d271b61-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 771972,
+        "sha256": "d784555f2ea27f25d89c32f7d4ec5bc1ec193289d9c88a690d69acc81e5adbf0",
+        "looks_html": false,
+        "versions": [],
+        "api_paths": [
+          "/api/image.js",
+          "/api/link.js",
+          "/api/navigation.js"
+        ],
+        "owned_urls": [],
+        "inline_source_map_count": 52,
+        "source_maps": [],
+        "decoded_source_maps": 52,
+        "maps_with_source_content": 16,
+        "application_source_paths": [
+          "webpack://_N_E/./app/globals.css?f11b",
+          "webpack://_N_E/./components/MainHeader.tsx?750e"
+        ],
+        "embedded_next_versions": [],
+        "development_markers": [
+          "webpack-internal://"
+        ],
+        "security_marker_counts": {
+          "turnstile": 0,
+          "recaptcha": 0,
+          "hcaptcha": 0,
+          "localStorage": 0,
+          "sessionStorage": 0,
+          "authorization": 0,
+          "credentials:": 0,
+          "dangerouslySetInnerHTML": 13,
+          "sourceMappingURL": 93
+        },
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET http://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+      "observed_at": "2026-09-30T03:44:58.303367+00:00",
+      "request": {
+        "url": "http://files.10-8video.com/Downloads/10-8_Player_SD.zip"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 http://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:58 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "804005"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "170"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b6cbe9bb0af-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 804005,
+        "sha256": "ed654764fe5cf8eb88683c1653dc7648b686f7f638f84840ffff90128e7c379b",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+      "observed_at": "2026-09-30T03:44:58.720102+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/10-8_Player_SD.zip"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/2 200 ",
+      "status": 200,
+      "headers": {
+        "date": [
+          "Wed, 30 Sep 2026 03:44:58 GMT"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "content-length": [
+          "804005"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "age": [
+          "171"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "cf-ray": [
+          "a4303b6f6a2a5f08-ATL"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 804005,
+        "sha256": "ed654764fe5cf8eb88683c1653dc7648b686f7f638f84840ffff90128e7c379b",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "HEAD https://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip [origin 173.248.140.111]",
+      "observed_at": "2026-09-30T03:44:59.141727+00:00",
+      "request": {
+        "url": "https://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+        "method": "HEAD",
+        "resolve": "173.248.140.111"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i -I --resolve files.10-8video.com:443:173.248.140.111 https://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 200 OK",
+      "status": 200,
+      "headers": {
+        "content-length": [
+          "50572849"
+        ],
+        "content-type": [
+          "application/x-zip-compressed"
+        ],
+        "server": [
+          "Microsoft-IIS/8.5"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "date": [
+          "Wed, 30 Sep 2026 03:44:56 GMT"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "OPTIONS https://develop.services.10-8video.com/api/Mail/SendContactNotificationEmail [origin 173.248.140.111] [cors https://develop.10-8video.com]",
+      "observed_at": "2026-09-30T03:44:59.640640+00:00",
+      "request": {
+        "url": "https://develop.services.10-8video.com/api/Mail/SendContactNotificationEmail",
+        "method": "OPTIONS",
+        "resolve": "173.248.140.111",
+        "headers": {
+          "Origin": "https://develop.10-8video.com",
+          "Access-Control-Request-Method": "POST",
+          "Access-Control-Request-Headers": "content-type"
+        }
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 -X OPTIONS --resolve develop.services.10-8video.com:443:173.248.140.111 -H 'Origin: https://develop.10-8video.com' -H 'Access-Control-Request-Method: POST' -H 'Access-Control-Request-Headers: content-type' https://develop.services.10-8video.com/api/Mail/SendContactNotificationEmail",
+      "curl_exit": 0,
+      "error": "",
+      "status_line": "HTTP/1.1 204 No Content",
+      "status": 204,
+      "headers": {
+        "vary": [
+          "Origin"
+        ],
+        "server": [
+          "Microsoft-IIS/8.5"
+        ],
+        "access-control-allow-origin": [
+          "https://develop.10-8video.com"
+        ],
+        "access-control-allow-headers": [
+          "content-type"
+        ],
+        "access-control-allow-methods": [
+          "POST"
+        ],
+        "x-powered-by": [
+          "ASP.NET"
+        ],
+        "date": [
+          "Wed, 30 Sep 2026 03:44:56 GMT"
+        ]
+      },
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    },
+    {
+      "id": "GET https://develop.services.10-8video.com/",
+      "observed_at": "2026-09-30T03:45:00.163058+00:00",
+      "request": {
+        "url": "https://develop.services.10-8video.com/"
+      },
+      "command": "curl -sS --max-time 18 --connect-timeout 6 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' -i --max-filesize 4000000 https://develop.services.10-8video.com/",
+      "curl_exit": 35,
+      "error": "curl: (35) LibreSSL/3.3.6: error:1404B410:SSL routines:ST_CONNECT:sslv3 alert handshake failure\n",
+      "status_line": null,
+      "status": null,
+      "headers": {},
+      "cookie_flags": [],
+      "body": {
+        "received_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "looks_html": false,
+        "error_markers": []
+      }
+    }
+  ],
+  "diff": []
+}

@@ -1,0 +1,745 @@
+{
+  "total": 131,
+  "groups": {
+    "prose": [
+      "/products",
+      "/about",
+      "/about/why-10-8",
+      "/about/published-coverage",
+      "/support/how-to",
+      "/upload"
+    ],
+    "product": [
+      "/products/arsenal-in-car",
+      "/products/multi-camera-coverage",
+      "/products/arsenal-mk2-body-camera",
+      "/products/arsenal-storage-server"
+    ],
+    "comparison": [
+      "/body-cameras/no-monthly-fees",
+      "/solutions/small-police-departments",
+      "/evidence-management/on-premises-workflow",
+      "/compare/axon-alternative-for-small-agencies",
+      "/why-no-contracts"
+    ],
+    "form": [
+      "/order",
+      "/contact",
+      "/support/warranty-form"
+    ],
+    "facts": [
+      "/about/company-facts"
+    ],
+    "resource": [
+      "/resources/law-enforcement-camera-procurement",
+      "/resources/camera-system-evaluation-checklist"
+    ],
+    "hub": [
+      "/support"
+    ],
+    "downloads": [
+      "/support/manuals",
+      "/downloads"
+    ],
+    "faq": [
+      "/support/faqs"
+    ],
+    "samples": [
+      "/samples"
+    ],
+    "testimonials": [
+      "/testimonials"
+    ],
+    "legal": [
+      "/privacy",
+      "/terms"
+    ],
+    "deployments": [
+      "scottsboro-police-department-body-camera-deployment",
+      "parker-city-police-integrated-camera-deployment",
+      "deshler-police-body-camera-program",
+      "brundidge-police-body-camera-deployment",
+      "lakeshire-police-in-car-video-deployment",
+      "independence-county-sheriff-integrated-camera-deployment"
+    ],
+    "blog": [
+      "legal-benefits-dash-cameras-law-enforcement",
+      "protecting-protectors-security-shield-dash-cameras-law-enforcement",
+      "enhancing-law-enforcement-capabilities-arsenal-body-in-car-cameras",
+      "effective-crowd-control-dash-body-cameras-aid-law-enforcement-protests-events",
+      "dash-cams-unsung-heroes-training-new-officers",
+      "dash-cams-ultimate-mentors-law-enforcement-training",
+      "dash-cam-diaries-unreeling-truths-law-enforcement",
+      "combatting-war-on-cops-dash-cameras-help-protect-law-enforcement-officers--unfounded-accusations",
+      "funding-Implementation-best-practices-body-camera-programs-law-enforcement-agencies",
+      "the-power-of-body-cameras-in-de-escalation",
+      "pittsburgh-police-department-investing-in-body-cameras-for-2019",
+      "five-benefits-of-using-police-officer-dash-cameras",
+      "fort-lauderdale-police-launch-body-camera-program",
+      "3-tips-for-implementing-body-worn-cameras-in-your-department",
+      "fundraising-ideas-for-small-departments-to-make-cams-and-data-storage-a-reality",
+      "far-outweighing-the-cost-how-everyone-benefits-from-police-body-cameras",
+      "police-departments-of-toledo-oh-and-lawrence-ks-are-rolling-out-body-camera-programs",
+      "benefits-of-police-body-cameras-seen-in-detroit",
+      "7-quick-stats-about-police-body-cameras",
+      "what-the-future-of-police-body-cameras-will-look-like-part-two",
+      "what-the-future-of-police-body-cameras-will-look-like-part-one",
+      "las-vegas-police-department-releases-body-camera-footage-october-mass-shooting",
+      "another-drop-in-the-puddle-of-police-departments-that-use-body-cams-dothan-alabama-pd",
+      "chatham-county-police-department-in-north-carolina-implements-body-cams",
+      "why-police-dash-cam-systems-are-being-put-into-place-in-departments-everywhere",
+      "how-body-cameras-might-just-save-your-department",
+      "3-applications-for-car-cameras-outside-of-the-police-force",
+      "police-officer-body-cams-current-benefits",
+      "3-important-police-body-camera-considerations-to-remember-before-implementation",
+      "new-york-city-police-union-fights-body-cameras-despite-their-benefits",
+      "lights-dash-camera-action-the-unbiased-eye-of-the-in-car-video-system",
+      "can-your-police-department-cut-back-costs-with-these-data-storage-tips",
+      "3-essential-components-to-seek-out-in-police-body-cameras",
+      "police-body-cameras-a-short-and-simple-faq",
+      "gun-cameras-become-new-police-body-cams",
+      "exploring-3-complex-advantages-of-police-body-cams",
+      "4-pro-tips-optimizing-police-dash-cams-footage",
+      "4-key-considerations-to-keep-in-mind-when-investing-in-top-rated-body-cameras",
+      "how-body-and-dash-mounted-cameras-are-helping-the-charlotte-pd",
+      "seattle-mayor-ed-murray-mandates-use-of-body-cameras-on-all-police-officers",
+      "pennsylvania-supreme-court-says-police-dash-cam-footage-must-be-publicly-released",
+      "how-dash-cams-keep-both-police-officers-and-civilians-safe",
+      "what-are-police-car-cameras-actually-capable-of",
+      "baltimore-county-police-withhold-body-cam-footage-in-3-police-shootings",
+      "5-benefits-of-implementing-police-camera-technology-into-your-unit",
+      "exploring-pros-cons-police-body-cams",
+      "police-camera-research-at-risk-due-to-justice-department-budget-cuts",
+      "whats-the-point-of-buying-a-dash-cam",
+      "debunking-3-common-myths-about-police-body-cameras",
+      "midwest-meteor-captured-by-police-officers-dash-cam",
+      "dash-and-body-cameras-arent-just-for-big-city-departments",
+      "beginners-guide-to-finding-the-right-dash-cam",
+      "are-police-dash-cameras-and-body-cams-even-effective",
+      "does-this-dash-cam-footage-prove-the-existence-of-the-yeti",
+      "departments-that-use-body-cameras-can-help-themselves-and-their-communities",
+      "cmpd-releases-body-cam-footage-after-fatal-shooting-of-keith-lamont-scott",
+      "5-ways-video-technology-has-enhanced-the-quality-and-accountability-of-police-work",
+      "cincinnatis-city-manager-on-the-benefits-of-police-body-cameras",
+      "police-shootings-have-not-increased-but-media-coverage-has",
+      "top-5-benefits-of-the-10-8-hd4sd-police-dash-camera-system",
+      "how-body-cameras-bridge-the-needs-of-police-force-and-the-public",
+      "3-reasons-dash-cams-are-vital-in-todays-world",
+      "the-digital-age-how-the-21st-century-has-changed-law-enforcement",
+      "four-important-facts-about-police-cameras",
+      "reigning-in-the-age-of-transparency-with-police-car-cameras",
+      "how-police-dash-camera-systems-are-making-a-difference",
+      "new-police-technologies-that-help-police-fight-crime",
+      "smile-youre-on-police-dash-camera",
+      "3-reasons-why-police-officers-should-have-body-cameras",
+      "body-worn-cameras-serve-the-police-and-the-public",
+      "the-benefits-of-police-car-dash-cams",
+      "the-recent-rise-of-police-car-and-body-cameras",
+      "police-dash-cameras-protect-the-public-and-the-police",
+      "in-car-dash-cameras-protecting-the-public-and-the-police",
+      "north-las-vegas-police-department-testing-dash-and-body-cameras",
+      "in-car-camera-systems-protecting-the-police-for-twenty-years-and-counting",
+      "an-extra-pair-of-eyes-vehicle-camera-systems-for-police-officers",
+      "dash-cameras-for-police-cars-protecting-the-community-as-well-as-cops-themselves",
+      "an-extra-set-of-eyes-in-car-camera-systems-for-police-officers",
+      "three-reasons-police-agencies-need-to-implement-the-use-of-body-cameras",
+      "studies-show-the-benefits-of-police-car-and-body-cameras",
+      "how-police-cameras-work-and-why-all-police-departments-should-be-using-them",
+      "more-police-body-and-car-cameras-being-seen-in-police-agencies-across-the-country",
+      "police-car-cameras-offer-a-solution-to-the-damaged-relationship-between-the-police-and-public",
+      "governor-christie-signs-legislation-to-require-police-car-cameras",
+      "the-benefits-of-video-camera-systems-in-police-cars",
+      "new-jersey-assemblyman-paul-moriarty-pushing-for-mandatory-police-car-video-recorders",
+      "three-tips-on-finding-the-highest-quality-in-car-video-camera-system",
+      "an-in-car-camera-can-be-a-cops-best-friend-and-a-criminals-worst-enemy",
+      "police-car-camera-systems-formats",
+      "the-benefits-of-police-car-cameras",
+      "how-police-in-car-cameras-helps-the-department-fight-crime",
+      "police-in-car-video-system-prevent-suspects-from-escaping-custody"
+    ]
+  },
+  "stale": [
+    {
+      "slug": "pittsburgh-police-department-investing-in-body-cameras-for-2019",
+      "title": "Pittsburgh Police Department Investing In Body Cameras For 2019",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "slug": "five-benefits-of-using-police-officer-dash-cameras",
+      "title": "Five Benefits of Using Police Officer Dash Cameras",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "slug": "fort-lauderdale-police-launch-body-camera-program",
+      "title": "Fort Lauderdale Police Launch Body Camera Program",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "slug": "3-tips-for-implementing-body-worn-cameras-in-your-department",
+      "title": "3 Tips for Implementing Body-Worn Cameras in Your Department",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "fundraising-ideas-for-small-departments-to-make-cams-and-data-storage-a-reality",
+      "title": "Fundraising Ideas For Small Departments To Make Cams And Data Storage A Reality",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "far-outweighing-the-cost-how-everyone-benefits-from-police-body-cameras",
+      "title": "Far Outweighing The Cost: How Everyone Benefits From Police Body Cameras",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "police-departments-of-toledo-oh-and-lawrence-ks-are-rolling-out-body-camera-programs",
+      "title": "Police Departments Of Toledo, OH and Lawrence, KS Are Rolling Out Body Camera Programs",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "benefits-of-police-body-cameras-seen-in-detroit",
+      "title": "Benefits Of Police Body Cameras Seen In Detroit",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "7-quick-stats-about-police-body-cameras",
+      "title": "7 Quick Stats About Police Body Cameras",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "what-the-future-of-police-body-cameras-will-look-like-part-two",
+      "title": "What the Future of Police Body Cameras Will Look Like (Part Two)",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "what-the-future-of-police-body-cameras-will-look-like-part-one",
+      "title": "What the Future of Police Body Cameras Will Look Like (Part One)",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "las-vegas-police-department-releases-body-camera-footage-october-mass-shooting",
+      "title": "Las Vegas Police Department Releases Body Camera Footage From October Mass Shooting",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "another-drop-in-the-puddle-of-police-departments-that-use-body-cams-dothan-alabama-pd",
+      "title": "Another Drop in the Puddle of Police Departments That Use Body Cams: Dothan, Alabama PD",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "chatham-county-police-department-in-north-carolina-implements-body-cams",
+      "title": "Chatham County Police Department in North Carolina Implements Body Cams",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "why-police-dash-cam-systems-are-being-put-into-place-in-departments-everywhere",
+      "title": "Why Police Dash Cam Systems Are Being Put Into Place in Departments Everywhere",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "how-body-cameras-might-just-save-your-department",
+      "title": "How Body Cameras Might Just Save Your Department",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "3-applications-for-car-cameras-outside-of-the-police-force",
+      "title": "3 Applications for Car Cameras Outside of the Police Force",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "police-officer-body-cams-current-benefits",
+      "title": "Police Officer Body Cams: Current Benefits",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "3-important-police-body-camera-considerations-to-remember-before-implementation",
+      "title": "3 Important Police Body Camera Considerations to Remember Before Implementation",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "new-york-city-police-union-fights-body-cameras-despite-their-benefits",
+      "title": "New York City Police Union Fights Body Cameras, Despite Their Benefits",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "lights-dash-camera-action-the-unbiased-eye-of-the-in-car-video-system",
+      "title": "Lights, Dash Camera, Action: The Unbiased Eye of the In Car Video System",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "can-your-police-department-cut-back-costs-with-these-data-storage-tips",
+      "title": "Can Your Police Department Cut Back Costs With These Data Storage Tips?",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "slug": "3-essential-components-to-seek-out-in-police-body-cameras",
+      "title": "3 Essential Components to Seek Out in Police Body Cameras",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "police-body-cameras-a-short-and-simple-faq",
+      "title": "Police Body Cameras: A Short And Simple FAQ",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "gun-cameras-become-new-police-body-cams",
+      "title": "Could Gun Cameras Become The New Police Body Cams?",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "exploring-3-complex-advantages-of-police-body-cams",
+      "title": "Exploring 3 Complex Advantages Of Police Body Cams",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "4-pro-tips-optimizing-police-dash-cams-footage",
+      "title": "4 Pro-Tips For Optimizing Your Police Dash Cam's Footage",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "4-key-considerations-to-keep-in-mind-when-investing-in-top-rated-body-cameras",
+      "title": "4 Key Considerations To Keep In Mind When Investing In Top Rated Body Cameras",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "how-body-and-dash-mounted-cameras-are-helping-the-charlotte-pd",
+      "title": "How Body and Dash-Mounted Cameras Are Helping the Charlotte PD",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "seattle-mayor-ed-murray-mandates-use-of-body-cameras-on-all-police-officers",
+      "title": "Seattle Mayor Ed Murray Mandates Use Of Body Cameras On All Police Officers",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "pennsylvania-supreme-court-says-police-dash-cam-footage-must-be-publicly-released",
+      "title": "Pennsylvania Supreme Court Says Police Dash Cam Footage Must Be Publicly Released",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "how-dash-cams-keep-both-police-officers-and-civilians-safe",
+      "title": "How Dash Cams Keep Both Police Officers And Civilians Safe",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "what-are-police-car-cameras-actually-capable-of",
+      "title": "What Are Police Car Cameras Actually Capable Of?",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "baltimore-county-police-withhold-body-cam-footage-in-3-police-shootings",
+      "title": "Baltimore County Police Withhold Body Cam Footage in 3 Police Shootings",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "5-benefits-of-implementing-police-camera-technology-into-your-unit",
+      "title": "5 Benefits of Implementing Police Camera Technology Into Your Unit",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "exploring-pros-cons-police-body-cams",
+      "title": "Exploring Pros and Cons of Police Body Cams",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "police-camera-research-at-risk-due-to-justice-department-budget-cuts",
+      "title": "Police Camera Research at Risk Due to Justice Department Budget Cuts",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "whats-the-point-of-buying-a-dash-cam",
+      "title": "What's the Point of Buying a Dash Cam?",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "debunking-3-common-myths-about-police-body-cameras",
+      "title": "Debunking 3 Common Myths About Police Body Cameras",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "midwest-meteor-captured-by-police-officers-dash-cam",
+      "title": "Midwest Meteor Captured by Police Officer's Dash Cam",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "dash-and-body-cameras-arent-just-for-big-city-departments",
+      "title": "Dash and Body Cameras Aren't Just for Big City Departments",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "beginners-guide-to-finding-the-right-dash-cam",
+      "title": "Beginner's Guide to Finding the Right Dash Cam",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "are-police-dash-cameras-and-body-cams-even-effective",
+      "title": "Are Police Dash Cameras and Body Cams Even Effective?",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "slug": "does-this-dash-cam-footage-prove-the-existence-of-the-yeti",
+      "title": "Does This Dash Cam Footage Prove the Existence of the Yeti?",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "departments-that-use-body-cameras-can-help-themselves-and-their-communities",
+      "title": "Departments That Use Body Cameras Can Help Themselves and Their Communities",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "cmpd-releases-body-cam-footage-after-fatal-shooting-of-keith-lamont-scott",
+      "title": "CMPD Releases Body Cam Footage After Fatal Shooting of Keith Lamont Scott",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "5-ways-video-technology-has-enhanced-the-quality-and-accountability-of-police-work",
+      "title": "5 Ways Video Technology Has Enhanced the Quality and Accountability of Police Work",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "cincinnatis-city-manager-on-the-benefits-of-police-body-cameras",
+      "title": "Cincinnati's City Manager on the Benefits of Police Body Cameras",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "police-shootings-have-not-increased-but-media-coverage-has",
+      "title": "Police Shootings Have Not Increased, But Media Coverage Has",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "top-5-benefits-of-the-10-8-hd4sd-police-dash-camera-system",
+      "title": "Top 5 Benefits of the 10-8 HD4SD Police Dash Camera System",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "how-body-cameras-bridge-the-needs-of-police-force-and-the-public",
+      "title": "How Body Cameras Bridge the Needs of Police Force and the Public",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "3-reasons-dash-cams-are-vital-in-todays-world",
+      "title": "3 Reasons Dash Cams are Vital In Today's World",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "the-digital-age-how-the-21st-century-has-changed-law-enforcement",
+      "title": "The Digital Age: How the 21st Century Has Changed Law Enforcement",
+      "years": [
+        2016
+      ]
+    },
+    {
+      "slug": "four-important-facts-about-police-cameras",
+      "title": "Four Important Facts About Police Cameras",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "reigning-in-the-age-of-transparency-with-police-car-cameras",
+      "title": "Reigning in the Age of Transparency With Police Car Cameras",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "how-police-dash-camera-systems-are-making-a-difference",
+      "title": "How Police Dash Camera Systems are Making a Difference",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "new-police-technologies-that-help-police-fight-crime",
+      "title": "New Police Technologies That Help Police Fight Crime",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "smile-youre-on-police-dash-camera",
+      "title": "Smile, You're on Police Dash Camera",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "3-reasons-why-police-officers-should-have-body-cameras",
+      "title": "3 Reasons Why Police Officers Should Have Body Cameras",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "body-worn-cameras-serve-the-police-and-the-public",
+      "title": "Body Worn Cameras Serve the Police and the Public",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "the-benefits-of-police-car-dash-cams",
+      "title": "The Benefits of Police Car Dash Cams",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "the-recent-rise-of-police-car-and-body-cameras",
+      "title": "The Recent Rise of Police Car and Body Cameras",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "police-dash-cameras-protect-the-public-and-the-police",
+      "title": "Police Dash Cameras Protect the Public and the Police",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "in-car-dash-cameras-protecting-the-public-and-the-police",
+      "title": "In Car Dash Cameras: Protecting the Public and the Police",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "north-las-vegas-police-department-testing-dash-and-body-cameras",
+      "title": "North Las Vegas Police Department Testing Dash and Body Cameras",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "in-car-camera-systems-protecting-the-police-for-twenty-years-and-counting",
+      "title": "In Car Camera Systems: Protecting the Police For Twenty Years and Counting",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "an-extra-pair-of-eyes-vehicle-camera-systems-for-police-officers",
+      "title": "An Extra Pair of Eyes: Vehicle Camera Systems For Police Officers",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "dash-cameras-for-police-cars-protecting-the-community-as-well-as-cops-themselves",
+      "title": "Dash Cameras For Police Cars: Protecting the Community As Well As Cops Themselves",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "an-extra-set-of-eyes-in-car-camera-systems-for-police-officers",
+      "title": "An Extra Set of Eyes: In Car Camera Systems For Police Officers",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "slug": "three-reasons-police-agencies-need-to-implement-the-use-of-body-cameras",
+      "title": "Three Reasons Police Agencies Need to Implement the Use of Body Cameras",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "studies-show-the-benefits-of-police-car-and-body-cameras",
+      "title": "Studies Show the Benefits of Police Car and Body Cameras",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "how-police-cameras-work-and-why-all-police-departments-should-be-using-them",
+      "title": "How Police Cameras Work and Why All Police Departments Should Be Using Them",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "more-police-body-and-car-cameras-being-seen-in-police-agencies-across-the-country",
+      "title": "More Police Body and Car Cameras Being Seen in Police Agencies Across the Country",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "police-car-cameras-offer-a-solution-to-the-damaged-relationship-between-the-police-and-public",
+      "title": "Police Car Cameras Offer a Solution to the Damaged Relationship Between the Police and Public",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "governor-christie-signs-legislation-to-require-police-car-cameras",
+      "title": "Governor Christie Signs Legislation to Require Police Car Cameras",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "the-benefits-of-video-camera-systems-in-police-cars",
+      "title": "The Benefits of Video Camera Systems in Police Cars",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "new-jersey-assemblyman-paul-moriarty-pushing-for-mandatory-police-car-video-recorders",
+      "title": "New Jersey Assemblyman, Paul Moriarty, Pushing for Mandatory Police Car Video Recorders",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "three-tips-on-finding-the-highest-quality-in-car-video-camera-system",
+      "title": "Three Tips on Finding the Highest Quality In Car Video Camera System",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "an-in-car-camera-can-be-a-cops-best-friend-and-a-criminals-worst-enemy",
+      "title": "An In Car Camera Can Be a Cop's Best Friend and a Criminal's Worst Enemy",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "police-car-camera-systems-formats",
+      "title": "Police Car Camera Systems Formats",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "the-benefits-of-police-car-cameras",
+      "title": "The Benefits of Police Car Cameras",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "how-police-in-car-cameras-helps-the-department-fight-crime",
+      "title": "How Police In-Car Cameras Helps the Department Fight Crime",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "slug": "police-in-car-video-system-prevent-suspects-from-escaping-custody",
+      "title": "Police In Car Video System Prevent Suspects from Escaping Custody",
+      "years": [
+        2014
+      ]
+    }
+  ],
+  "empty": []
+}

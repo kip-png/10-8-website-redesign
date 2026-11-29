@@ -1,0 +1,338 @@
+---
+/**
+ * One form component, three payloads that match the LIVE backend contracts
+ * exactly (verified by reading the deployed client bundles and replaying the
+ * CORS preflight against services.10-8video.com):
+ *
+ *   contact  -> POST /api/Mail/SendContactNotificationEmail
+ *   order    -> POST /api/Mail/SendContactNotificationEmail  (inquiryType: quote)
+ *   warranty -> POST /api/Warranty/CreateWarrantyPartsRequest
+ *
+ * Audit items closed here: loading state (12), error state (13), thank-you
+ * redirect (14), plus spam protection, which the source checklist missed.
+ */
+interface Props {
+  variant: 'contact' | 'order' | 'warranty';
+  heading?: string;
+}
+
+const { variant } = Astro.props;
+
+const API = import.meta.env.PUBLIC_API_BASE ?? 'https://services.10-8video.com';
+// Off until a Turnstile site key exists. A half-configured captcha that silently
+// fails open is worse than no captcha plus a honeypot.
+const TURNSTILE_KEY = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
+
+const ENDPOINTS = {
+  contact: `${API}/api/Mail/SendContactNotificationEmail`,
+  order: `${API}/api/Mail/SendContactNotificationEmail`,
+  warranty: `${API}/api/Warranty/CreateWarrantyPartsRequest`,
+} as const;
+
+const INQUIRY_TYPES = [
+  { value: 'quote', label: 'Request a quote' },
+  { value: 'general', label: 'General question' },
+  { value: 'support', label: 'Technical support' },
+  { value: 'warranty', label: 'Warranty request' },
+  { value: 'after-hours', label: 'After-hours emergency' },
+];
+
+const HEARD_ABOUT = [
+  { value: '', label: 'Prefer not to say' },
+  { value: 'referral', label: 'Referral from another agency' },
+  { value: 'trade-show', label: 'Trade show or conference' },
+  { value: 'search', label: 'Search engine' },
+  { value: 'existing-customer', label: 'Already a 10-8 customer' },
+  { value: 'other', label: 'Somewhere else' },
+];
+
+const WARRANTY_PARTS = [
+  'Arsenal Body Camera', 'Arsenal 1 bay Dock', 'Arsenal 8 bay docking station',
+  'Arsenal Clip', 'Arsenal USB Cable', 'DVR Box - DVR', 'DVR Box - Remote',
+  'DVR Box - GPS Module', 'DVR Box - Keys', 'DVR Box - Power Cable',
+  'DVR Box - Sensor Harness', 'DVR Box - Monitor', 'DVR Box - Camera',
+  'Other (describe below)',
+];
+
+const COUNTRIES = [
+  'United States', 'Canada', 'United Kingdom', 'Australia', 'New Zealand', 'Other',
+];
+---
+
+<form
+  class="form-grid"
+  data-quote-form
+  data-endpoint={ENDPOINTS[variant]}
+  data-variant={variant}
+  novalidate
+>
+  <!-- Bots fill this. People cannot see or reach it. -->
+  <div class="hp-field" aria-hidden="true">
+    <label for={`hp-${variant}`}>Leave this field empty</label>
+    <input type="text" id={`hp-${variant}`} name="hp_confirm" tabindex="-1" autocomplete="off" />
+  </div>
+
+  {variant !== 'warranty' && (
+    <>
+      <div class="field">
+        <label for={`${variant}-inquiryType`}>How can we help?</label>
+        <select id={`${variant}-inquiryType`} name="inquiryType" required>
+          {INQUIRY_TYPES.map((t) => (
+            <option value={t.value} selected={variant === 'order' && t.value === 'quote'}>{t.label}</option>
+          ))}
+        </select>
+      </div>
+      <div class="field">
+        <label for={`${variant}-heardAbout`}>How did you hear about us?</label>
+        <select id={`${variant}-heardAbout`} name="heardAbout">
+          {HEARD_ABOUT.map((h) => <option value={h.value}>{h.label}</option>)}
+        </select>
+      </div>
+      <div class="field">
+        <label for={`${variant}-name`}>Your name</label>
+        <input type="text" id={`${variant}-name`} name="name" autocomplete="name" required />
+      </div>
+      <div class="field">
+        <label for={`${variant}-agency`}>Agency or department</label>
+        <input type="text" id={`${variant}-agency`} name="agency" autocomplete="organization" />
+      </div>
+      <div class="field">
+        <label for={`${variant}-email`}>Work email</label>
+        <input type="email" id={`${variant}-email`} name="email" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for={`${variant}-phone`}>Phone</label>
+        <input type="tel" id={`${variant}-phone`} name="phone" autocomplete="tel" required />
+      </div>
+      <div class="field field--wide">
+        <label for={`${variant}-message`}>What are you looking to cover?</label>
+        <span class="hint" id={`${variant}-message-hint`}>
+          Fleet size, vehicles, officers, and whether you need in-car, body-worn, or both.
+        </span>
+        <textarea id={`${variant}-message`} name="message" aria-describedby={`${variant}-message-hint`} required></textarea>
+      </div>
+    </>
+  )}
+
+  {variant === 'warranty' && (
+    <>
+      <div class="field">
+        <label for="warranty-company">Company</label>
+        <input type="text" id="warranty-company" name="company" autocomplete="organization" required />
+      </div>
+      <div class="field">
+        <label for="warranty-firstName">First name</label>
+        <input type="text" id="warranty-firstName" name="firstName" autocomplete="given-name" required />
+      </div>
+      <div class="field">
+        <label for="warranty-lastName">Last name</label>
+        <input type="text" id="warranty-lastName" name="lastName" autocomplete="family-name" required />
+      </div>
+      <div class="field">
+        <label for="warranty-emailAddress">Email address</label>
+        <input type="email" id="warranty-emailAddress" name="emailAddress" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for="warranty-phoneNumber">Phone number</label>
+        <input type="tel" id="warranty-phoneNumber" name="phoneNumber" autocomplete="tel" required />
+      </div>
+      <div class="field">
+        <label for="warranty-serialNumber">Serial number</label>
+        <span class="hint" id="warranty-serial-hint">On the label of the unit requesting parts.</span>
+        <input type="text" id="warranty-serialNumber" name="serialNumber" aria-describedby="warranty-serial-hint" required />
+      </div>
+      <div class="field field--wide">
+        <label for="warranty-selectedPart">Parts requested</label>
+        <select id="warranty-selectedPart" name="selectedPart" required>
+          <option value="">Choose a part</option>
+          {WARRANTY_PARTS.map((p) => <option value={p}>{p}</option>)}
+        </select>
+      </div>
+      <div class="field">
+        <label for="warranty-address1">Address line 1</label>
+        <input type="text" id="warranty-address1" name="address1" autocomplete="address-line1" required />
+      </div>
+      <div class="field">
+        <label for="warranty-address2">Address line 2 <span class="hint">(optional)</span></label>
+        <input type="text" id="warranty-address2" name="address2" autocomplete="address-line2" />
+      </div>
+      <div class="field">
+        <label for="warranty-city">City</label>
+        <input type="text" id="warranty-city" name="city" autocomplete="address-level2" required />
+      </div>
+      <div class="field">
+        <label for="warranty-warrantyState">State or province</label>
+        <input type="text" id="warranty-warrantyState" name="warrantyState" autocomplete="address-level1" required />
+      </div>
+      <div class="field">
+        <label for="warranty-postalCode">Postal code</label>
+        <input type="text" id="warranty-postalCode" name="postalCode" autocomplete="postal-code" required />
+      </div>
+      <div class="field">
+        <label for="warranty-country">Country</label>
+        <select id="warranty-country" name="country" autocomplete="country-name" required>
+          {COUNTRIES.map((c) => <option value={c}>{c}</option>)}
+        </select>
+      </div>
+      <div class="field field--wide">
+        <label for="warranty-problemDescription">What is happening with the unit?</label>
+        <textarea id="warranty-problemDescription" name="problemDescription" required></textarea>
+      </div>
+    </>
+  )}
+
+  {TURNSTILE_KEY && (
+    <div class="field field--wide">
+      <div class="cf-turnstile" data-sitekey={TURNSTILE_KEY} data-theme="light"></div>
+    </div>
+  )}
+
+  <label class="field field--wide" style="flex-direction:row;align-items:flex-start;gap:12px">
+    <input type="checkbox" name="privacyPolicyAccepted" required style="width:20px;height:20px;min-height:0;flex:none;margin-top:3px" />
+    <span style="font-size:15px">
+      I agree that 10-8 Video Systems may contact me about this request.
+      See the <a href="/privacy" style="color:var(--blue)">privacy policy</a>.
+    </span>
+  </label>
+
+  <p class="form-note">
+    We respond within one business day. Prefer to talk now?
+    Call <a href="tel:19312972292" style="color:var(--blue)">1-931-297-2292</a>.
+  </p>
+
+  <div class="form-actions">
+    <button class="button" type="submit" data-submit>
+      <span data-submit-label>Send request</span>
+      <span aria-hidden="true" data-submit-arrow>↗</span>
+    </button>
+  </div>
+
+  <p class="form-status" data-status hidden role="status" aria-live="polite"></p>
+</form>
+
+<script>
+  const forms = document.querySelectorAll<HTMLFormElement>('[data-quote-form]');
+
+  forms.forEach((form) => {
+    const endpoint = form.dataset.endpoint!;
+    const variant = form.dataset.variant!;
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const submit = form.querySelector<HTMLButtonElement>('[data-submit]')!;
+    const label = form.querySelector<HTMLElement>('[data-submit-label]')!;
+    const arrow = form.querySelector<HTMLElement>('[data-submit-arrow]')!;
+    let focused = false;
+    const mounted = Date.now();
+
+    form.addEventListener('focusin', () => {
+      if (focused) return;
+      focused = true;
+      (window as any).trackEvent?.('lead_form_focus_capture', { form_variant: variant });
+    });
+
+    function setStatus(state: 'error' | 'success', message: string) {
+      status.hidden = false;
+      status.dataset.state = state;
+      status.textContent = message;
+    }
+
+    function setBusy(busy: boolean) {
+      submit.disabled = busy;
+      label.textContent = busy ? 'Sending…' : 'Send request';
+      arrow.hidden = busy;
+      submit.setAttribute('aria-busy', String(busy));
+    }
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+
+      const data = new FormData(form);
+
+      // Honeypot.
+      if (String(data.get('hp_confirm') ?? '').trim() !== '') {
+        setStatus('success', 'Thank you. Your request has been received.');
+        return;
+      }
+      // Sub-3-second completions are bots, not procurement officers.
+      if (Date.now() - mounted < 3000) {
+        setStatus('error', 'That was a little too quick. Please try again.');
+        return;
+      }
+      if (!form.reportValidity()) {
+        setStatus('error', 'Please complete the required fields marked above.');
+        const firstInvalid = form.querySelector<HTMLElement>(':invalid');
+        firstInvalid?.focus();
+        return;
+      }
+
+      (window as any).trackEvent?.('lead_form_submit_attempt', { form_variant: variant });
+      if (variant !== 'warranty') {
+        (window as any).trackEvent?.('contact_form', { form_variant: variant });
+      }
+
+      let payload: Record<string, unknown>;
+      if (variant === 'warranty') {
+        payload = {
+          company: data.get('company'),
+          firstName: data.get('firstName'),
+          lastName: data.get('lastName'),
+          emailAddress: data.get('emailAddress'),
+          phoneNumber: data.get('phoneNumber'),
+          serialNumber: data.get('serialNumber'),
+          selectedPart: data.get('selectedPart'),
+          address1: data.get('address1'),
+          address2: data.get('address2'),
+          city: data.get('city'),
+          warrantyState: data.get('warrantyState'),
+          postalCode: data.get('postalCode'),
+          country: data.get('country'),
+          problemDescription: data.get('problemDescription'),
+          privacyPolicyAccepted: data.get('privacyPolicyAccepted') === 'on',
+        };
+      } else {
+        const heard = String(data.get('heardAbout') ?? '').trim();
+        const message = [String(data.get('message') ?? ''), heard ? `\n\nHeard about us via: ${heard}` : ''].join('');
+        payload = {
+          inquiryType: data.get('inquiryType'),
+          name: data.get('name'),
+          agencyOrDepartment: data.get('agency'),
+          emailAddress: data.get('email'),
+          phoneNumber: data.get('phone'),
+          message,
+        };
+      }
+
+      setBusy(true);
+      status.hidden = true;
+
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          cache: 'no-store',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+        (window as any).trackEvent?.(
+          variant === 'warranty' ? 'warranty_request_success' : 'contact_request_success',
+          { form_variant: variant },
+        );
+        if (variant !== 'warranty') {
+          (window as any).trackEvent?.('generate_lead', { form_variant: variant });
+        }
+
+        // A real URL, so GA and any ad platform can count the conversion.
+        window.location.assign(
+          variant === 'warranty' ? '/thank-you/warranty/?submitted=1' : '/thank-you/?submitted=1',
+        );
+      } catch {
+        setBusy(false);
+        setStatus(
+          'error',
+          'We encountered an issue sending your message. Please try again or call us directly at 1-931-297-2292.',
+        );
+      }
+    });
+  });
+</script>

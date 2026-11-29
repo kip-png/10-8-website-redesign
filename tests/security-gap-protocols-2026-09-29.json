@@ -1,0 +1,132 @@
+{
+  "results": [
+    {
+      "kind": "dns",
+      "observed_at": "2026-09-30T03:44:49.046790+00:00",
+      "command": "dig +noall +answer +comments ftp.10-8video.com A",
+      "raw": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28589\n;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 512\n;; ANSWER SECTION:\nftp.10-8video.com.\t300\tIN\tA\t173.248.140.111\n\n",
+      "exit": 0
+    },
+    {
+      "kind": "dns",
+      "observed_at": "2026-09-30T03:44:49.071107+00:00",
+      "command": "dig +noall +answer +comments mail.10-8video.com A",
+      "raw": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 21228\n;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 512\n;; ANSWER SECTION:\nmail.10-8video.com.\t300\tIN\tA\t198.57.200.61\n\n",
+      "exit": 0
+    },
+    {
+      "kind": "dns",
+      "observed_at": "2026-09-30T03:44:49.094068+00:00",
+      "command": "dig +noall +answer +comments webmail.10-8video.com A",
+      "raw": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 53766\n;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 512\n;; ANSWER SECTION:\nwebmail.10-8video.com.\t300\tIN\tA\t198.57.200.61\n\n",
+      "exit": 0
+    },
+    {
+      "kind": "dns",
+      "observed_at": "2026-09-30T03:44:49.118882+00:00",
+      "command": "dig +noall +answer +comments 10-8video.com CAA",
+      "raw": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26433\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 512\n",
+      "exit": 0
+    },
+    {
+      "kind": "dns",
+      "observed_at": "2026-09-30T03:44:49.165454+00:00",
+      "command": "dig +noall +answer +comments 10-8video.com DS",
+      "raw": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 5205\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 512\n",
+      "exit": 0
+    },
+    {
+      "kind": "dns",
+      "observed_at": "2026-09-30T03:44:49.271620+00:00",
+      "command": "dig +noall +answer +comments _dmarc.10-8video.com TXT",
+      "raw": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 40248\n;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 512\n;; ANSWER SECTION:\n_dmarc.10-8video.com.\t300\tIN\tTXT\t\"v=DMARC1; p=none;\"\n\n",
+      "exit": 0
+    },
+    {
+      "kind": "dns",
+      "observed_at": "2026-09-30T03:44:49.330466+00:00",
+      "command": "dig +noall +answer +comments _smtp._tls.10-8video.com TXT",
+      "raw": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26357\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 512\n",
+      "exit": 0
+    },
+    {
+      "kind": "dns",
+      "observed_at": "2026-09-30T03:44:49.375914+00:00",
+      "command": "dig +noall +answer +comments _mta-sts.10-8video.com TXT",
+      "raw": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 62656\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 512\n",
+      "exit": 0
+    },
+    {
+      "kind": "tls",
+      "observed_at": "2026-09-30T03:44:49.426387+00:00",
+      "command": "openssl s_client -tls1 -connect www.10-8video.com:443 -servername www.10-8video.com </dev/null [output filtered to protocol/cipher/verification]",
+      "raw": "New, TLSv1/SSLv3, Cipher is ECDHE-ECDSA-AES128-SHA\n    Protocol  : TLSv1\n    Cipher    : ECDHE-ECDSA-AES128-SHA\n    Verify return code: 0 (ok)",
+      "exit": 0
+    },
+    {
+      "kind": "tls",
+      "observed_at": "2026-09-30T03:44:49.474326+00:00",
+      "command": "openssl s_client -tls1_1 -connect www.10-8video.com:443 -servername www.10-8video.com </dev/null [output filtered to protocol/cipher/verification]",
+      "raw": "New, TLSv1/SSLv3, Cipher is ECDHE-ECDSA-AES128-SHA\n    Protocol  : TLSv1.1\n    Cipher    : ECDHE-ECDSA-AES128-SHA\n    Verify return code: 0 (ok)",
+      "exit": 0
+    },
+    {
+      "kind": "tls",
+      "observed_at": "2026-09-30T03:44:49.521170+00:00",
+      "command": "openssl s_client -tls1_2 -connect www.10-8video.com:443 -servername www.10-8video.com </dev/null [output filtered to protocol/cipher/verification]",
+      "raw": "New, TLSv1/SSLv3, Cipher is ECDHE-ECDSA-CHACHA20-POLY1305\n    Protocol  : TLSv1.2\n    Cipher    : ECDHE-ECDSA-CHACHA20-POLY1305\n    Verify return code: 0 (ok)",
+      "exit": 0
+    },
+    {
+      "kind": "tls",
+      "observed_at": "2026-09-30T03:44:49.668234+00:00",
+      "command": "openssl s_client -tls1 -connect 173.248.140.111:443 -servername www.10-8video.com </dev/null [output filtered to protocol/cipher/verification]",
+      "raw": "New, TLSv1/SSLv3, Cipher is ECDHE-RSA-AES256-SHA\n    Protocol  : TLSv1\n    Cipher    : ECDHE-RSA-AES256-SHA\n    Verify return code: 0 (ok)",
+      "exit": 0
+    },
+    {
+      "kind": "tls",
+      "observed_at": "2026-09-30T03:44:49.835510+00:00",
+      "command": "openssl s_client -tls1_1 -connect 173.248.140.111:443 -servername www.10-8video.com </dev/null [output filtered to protocol/cipher/verification]",
+      "raw": "New, TLSv1/SSLv3, Cipher is ECDHE-RSA-AES256-SHA\n    Protocol  : TLSv1.1\n    Cipher    : ECDHE-RSA-AES256-SHA\n    Verify return code: 0 (ok)",
+      "exit": 0
+    },
+    {
+      "kind": "tls",
+      "observed_at": "2026-09-30T03:44:49.978636+00:00",
+      "command": "openssl s_client -tls1_2 -connect 173.248.140.111:443 -servername www.10-8video.com </dev/null [output filtered to protocol/cipher/verification]",
+      "raw": "New, TLSv1/SSLv3, Cipher is ECDHE-RSA-AES256-SHA384\n    Protocol  : TLSv1.2\n    Cipher    : ECDHE-RSA-AES256-SHA384\n    Verify return code: 0 (ok)",
+      "exit": 0
+    },
+    {
+      "kind": "ftp-banner",
+      "observed_at": "2026-09-30T03:44:50.105290+00:00",
+      "command": "python3 tools/security_gap_validate.py [TCP 21 greeting then QUIT only]",
+      "raw": "220-FileZilla Server 0.9.60 beta\r\n220-Welcome to the 10-8Video FTP Service.\r\n220 This service is actively monitored.\r\n221 Goodbye\r\n"
+    },
+    {
+      "kind": "vendor-reference",
+      "observed_at": "2026-09-30T03:44:50.257421+00:00",
+      "command": "curl -sS --max-time 30 https://nextjs.org/support-policy",
+      "raw": " Next.js Support Policy | Next.js by Vercel - The React Framework Latest The framework for building agents Frameworks Next.js Svelte Nuxt Nitro SDKs AI SDK Chat SDK Flags SDK Workflow SDK Other Turborepo Shadcn SWR just-bash deepsec Docs Learn Showcase Blog Templates Deploy Search\u2026 \u2318K Ask AI Ask AI Search\u2026 \u2318K Docs Learn Showcase Blog Templates Deploy GitHub Vercel OSS Latest eve Frameworks Next.js Svelte Nuxt Nitro SDKs AI SDK Chat SDK Flags SDK Workflow SDK Other Turborepo Shadcn SWR just-bash deepsec Select a display theme: system light dark Skip to content Search documentation... \u2318K Search... \u2318K Showcase Docs Blog Templates Enterprise Search documentation... \u2318K Search... \u2318K Deploy Learn Support Policy Next.js publishes new versions to the canary channel daily. These pre-release builds undergo extensive internal testing before being promoted to a stable release. While we encourage you to experiment with the latest features on canary , we do not recommend serving production traffic from these versions. Once a major version is released, it enters the long-term support (LTS) phase. We highly encourage you to use the latest version of Next.js when possible and that you serve production applications with either the latest Active or Maintenance LTS release. Active LTS Under the LTS model, a major version of Next.js remains in Active LTS until the subsequent major version is released. During Active LTS, the release benefits from new features, regular bug fixes, performance improvements, and security patches. Being on an Active LTS version will ensure that you stay up to date with the latest developments, while still having a stable foundation for production environments. Maintenance LTS Upon release of a new major, the previous major transitions to Maintenance LTS . During the Maintenance LTS phase, Next.js commits to shipping only critical bug fixes and essential security updates. This limited scope of changes reduces the risk of introducing regressions while still keeping applications secure. Each major version will remain in Maintenance LTS for two years following the initial release. For Maintenance LTS versions, updates will land as semver-minor releases, even if they are breaking changes. In rare circumstances, depending on the severity of the underlying bug, we will patch versions of Next.js that are outside of our LTS policy. Supported Versions Major Version Release Date 16.x ( Active LTS ) Oct. 21, 2025 15.x ( Maintenance LTS ) Oct. 21, 2024 Unsupported Versions Major Version Release Date 14.x Oct. 26, 2023 13.x Oct. 26, 2022 12.x Oct. 26, 2021 11.x Jun 15, 2021 10.x Oct. 27, 2020 9.x Jul. 7, 2019 8.x Feb. 11, 2019 7.x Sept. 19, 2018 6.x Apr. 29, 2018 5.x Feb. 5, 2018 4.x Oct. 9, 2017 3.x Aug. 8, 2017 2.x Mar. 27, 2017 1.x Oct. 25, 2016 Resources Docs Support Policy Learn Showcase Blog Team Analytics Next.js Conf Previews Evals More Next.js Commerce Contact Sales Community GitHub Releases Telemetry Governance Ecosystem Working Group About Vercel Next.js + Vercel Open Source Software GitHub Bluesky X Legal Privacy Policy Cookie Preferences Subscribe to our newsletter Stay updated on new releases and features, guides, and case studies. Subscribe \u00a9 2026 Vercel, Inc. Get started Docs Support Policy Learn Showcase Blog Team Analytics Next.js Conf Previews Evals More Next.js Commerce Contact Sales Community GitHub Releases Telemetry Governance Ecosystem Working Group About Vercel Next.js + Vercel Open Source Software GitHub Bluesky X Legal Privacy Policy Cookie Preferences Subscribe to our newsletter Subscribe Stay updated on new releases and features, guides, and case studies. Select a display theme: system light dark ",
+      "exit": 0,
+      "html_sha256": "c78cd66dfd0cdbcdddf1db0bfec084d48e56216a77470adf48ca600715c80bcf"
+    },
+    {
+      "kind": "vendor-reference",
+      "observed_at": "2026-09-30T03:44:50.438578+00:00",
+      "command": "curl -sS --max-time 30 https://nextjs.org/blog/nextjs-security-update-september-22-2026",
+      "raw": " Next.js Security Update for a Critical Upstream Issue | Next.js Latest The framework for building agents Frameworks Next.js Svelte Nuxt Nitro SDKs AI SDK Chat SDK Flags SDK Workflow SDK Other Turborepo Shadcn SWR just-bash deepsec Docs Learn Showcase Blog Templates Deploy Search\u2026 \u2318K Ask AI Ask AI Search\u2026 \u2318K Docs Learn Showcase Blog Templates Deploy GitHub Vercel OSS Latest eve Frameworks Next.js Svelte Nuxt Nitro SDKs AI SDK Chat SDK Flags SDK Workflow SDK Other Turborepo Shadcn SWR just-bash deepsec Select a display theme: system light dark Skip to content Search documentation... \u2318K Search... \u2318K Showcase Docs Blog Templates Enterprise Search documentation... \u2318K Search... \u2318K Deploy Learn Back to Blog Tuesday, September 22nd 2026 Security Next.js Security Update for a Critical Upstream Issue Posted by Josh Story @ joshcstory Karim Rahal @ karimpwnz Sebastian Silbermann @ sebsilbermann An out-of-band security update is now available in v16.3.6 (Active LTS) and v15.5.26 (Maintenance LTS). These releases upgrade upstream dependencies, including Satori, to address an issue that could lead to remote code execution in affected Next.js versions. Version 15.5.26 includes related hardening, but Next.js 15.x is not affected by the remote code execution issue. Please patch your Next.js dependencies to maintain the security of your applications. Terminal npm install next@16.3.6 # for 16.3 npm install next@15.5.26 # for 15.5 (hardening only) Impact Remote Code Execution in Node.js ImageResponse (Critical Severity) GHSA-vcvr-r3jv-pc5j (Next.js) Related upstream advisory: GHSA-wx4j-mvgx-mqwp (Satori) Next.js versions >=16.2.0 <16.3.6 are affected. The issue affects the Node.js ImageResponse implementation in next/og . Under specific conditions, improper escaping in SVG output generated by Satori could lead to remote code execution due to vulnerabilities in other upstream dependencies. The fix upgrades those dependencies. Applications using the Edge ImageResponse implementation are not affected. Our security program We work with a talented set of researchers to secure Next.js and other open source frameworks through Vercel's Open Source Bug Bounty . Anyone interested in contributing to the security of eligible frameworks is encouraged to participate there. Any questions or concerns regarding our security programs or vulnerability management can be sent to security@vercel.com . On this page Impact Remote Code Execution in Node.js ImageResponse (Critical Severity) Our security program Resources Docs Support Policy Learn Showcase Blog Team Analytics Next.js Conf Previews Evals More Next.js Commerce Contact Sales Community GitHub Releases Telemetry Governance Ecosystem Working Group About Vercel Next.js + Vercel Open Source Software GitHub Bluesky X Legal Privacy Policy Cookie Preferences Subscribe to our newsletter Stay updated on new releases and features, guides, and case studies. Subscribe \u00a9 2026 Vercel, Inc. Get started Docs Support Policy Learn Showcase Blog Team Analytics Next.js Conf Previews Evals More Next.js Commerce Contact Sales Community GitHub Releases Telemetry Governance Ecosystem Working Group About Vercel Next.js + Vercel Open Source Software GitHub Bluesky X Legal Privacy Policy Cookie Preferences Subscribe to our newsletter Subscribe Stay updated on new releases and features, guides, and case studies. Select a display theme: system light dark ",
+      "exit": 0,
+      "html_sha256": "d302bdd267858618a8717b94533a197a762b4a54caabca5e11029b54101e43a8"
+    },
+    {
+      "kind": "vendor-reference",
+      "observed_at": "2026-09-30T03:44:50.566888+00:00",
+      "command": "curl -sS --max-time 30 https://nextjs.org/blog/upcoming-nextjs-security-release-september-2026",
+      "raw": " Upcoming Next.js September Security Release | Next.js Latest The framework for building agents Frameworks Next.js Svelte Nuxt Nitro SDKs AI SDK Chat SDK Flags SDK Workflow SDK Other Turborepo Shadcn SWR just-bash deepsec Docs Learn Showcase Blog Templates Deploy Search\u2026 \u2318K Ask AI Ask AI Search\u2026 \u2318K Docs Learn Showcase Blog Templates Deploy GitHub Vercel OSS Latest eve Frameworks Next.js Svelte Nuxt Nitro SDKs AI SDK Chat SDK Flags SDK Workflow SDK Other Turborepo Shadcn SWR just-bash deepsec Select a display theme: system light dark Skip to content Search documentation... \u2318K Search... \u2318K Showcase Docs Blog Templates Enterprise Search documentation... \u2318K Search... \u2318K Deploy Learn Back to Blog Wednesday, September 23rd 2026 Security Upcoming Next.js September Security Release Posted by Josh Story @ joshcstory Karim Rahal @ karimpwnz Sebastian Silbermann @ sebsilbermann September 29, 2026: Next.js 16.3.7 was published with a bug fix. It does not include the security fixes planned for September 30. We now expect those fixes in 16.3.8 and 15.5.27 . Next.js is preparing a scheduled security release for September 30, 2026 . This advance notice gives teams time to plan upgrades before patches are published. Upcoming September release The September 30 release will address nine vulnerabilities in Next.js: one critical , two high , five medium , and one low . We plan to publish 16.3.8 and 15.5.27 alongside the full advisories, including impact, affected versions, and upgrade instructions. We recommend upgrading to a patched version once the release is available. Our security program We work with security researchers to secure Next.js and other open source frameworks through Vercel's Open Source Bug Bounty . Anyone interested in contributing to the security of eligible frameworks is encouraged to participate there. Any questions or concerns regarding our security programs or vulnerability management can be sent to security@vercel.com . Resources Docs Support Policy Learn Showcase Blog Team Analytics Next.js Conf Previews Evals More Next.js Commerce Contact Sales Community GitHub Releases Telemetry Governance Ecosystem Working Group About Vercel Next.js + Vercel Open Source Software GitHub Bluesky X Legal Privacy Policy Cookie Preferences Subscribe to our newsletter Stay updated on new releases and features, guides, and case studies. Subscribe \u00a9 2026 Vercel, Inc. Get started Docs Support Policy Learn Showcase Blog Team Analytics Next.js Conf Previews Evals More Next.js Commerce Contact Sales Community GitHub Releases Telemetry Governance Ecosystem Working Group About Vercel Next.js + Vercel Open Source Software GitHub Bluesky X Legal Privacy Policy Cookie Preferences Subscribe to our newsletter Subscribe Stay updated on new releases and features, guides, and case studies. Select a display theme: system light dark ",
+      "exit": 0,
+      "html_sha256": "d268da81cbba0eb50e28f46c66bc8923939f1e57e1c2391c0bba3201f22414e4"
+    }
+  ]
+}

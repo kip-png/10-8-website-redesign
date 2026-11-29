@@ -1,0 +1,244 @@
+[
+  {
+    "url": "https://www.10-8video.com/",
+    "resolve": "173.248.140.111"
+  },
+  {
+    "url": "https://dealers.10-8video.com/",
+    "resolve": "173.248.140.111"
+  },
+  {
+    "url": "https://develop.10-8video.com/",
+    "resolve": "173.248.140.111"
+  },
+  {
+    "url": "https://services.10-8video.com/",
+    "resolve": "173.248.140.111"
+  },
+  {
+    "url": "https://files.10-8video.com/",
+    "resolve": "173.248.140.111"
+  },
+  {
+    "url": "https://develop.services.10-8video.com/",
+    "resolve": "173.248.140.111"
+  },
+  {
+    "url": "https://dealers.10-8video.com/.env"
+  },
+  {
+    "url": "https://dealers.10-8video.com/.git/HEAD"
+  },
+  {
+    "url": "https://dealers.10-8video.com/web.config"
+  },
+  {
+    "url": "https://develop.10-8video.com/.env"
+  },
+  {
+    "url": "https://develop.10-8video.com/.git/HEAD"
+  },
+  {
+    "url": "https://develop.10-8video.com/web.config"
+  },
+  {
+    "url": "https://files.10-8video.com/.env"
+  },
+  {
+    "url": "https://files.10-8video.com/.git/HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/web.config"
+  },
+  {
+    "url": "https://services.10-8video.com/.env"
+  },
+  {
+    "url": "https://services.10-8video.com/.git/HEAD"
+  },
+  {
+    "url": "https://services.10-8video.com/web.config"
+  },
+  {
+    "url": "https://services.10-8video.com/swagger/index.html"
+  },
+  {
+    "url": "https://services.10-8video.com/swagger/v1/swagger.json"
+  },
+  {
+    "url": "https://services.10-8video.com/api/Mail/SendContactNotificationEmail",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://www.10-8video.com",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://services.10-8video.com/api/Mail/SendContactNotificationEmail",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://evil.example",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://services.10-8video.com/api/Mail/SendContactNotificationEmail",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "null",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://services.10-8video.com/api/Mail/SendContactNotificationEmail",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://develop.10-8video.com",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "http://services.10-8video.com/api/Mail/SendContactNotificationEmail",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://www.10-8video.com",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://www.10-8video.com",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://evil.example",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "null",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://develop.10-8video.com",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "http://services.10-8video.com/api/Warranty/CreateWarrantyPartsRequest",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://www.10-8video.com",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://services.10-8video.com/api/Mail/SendContactNotificationEmail",
+    "resolve": "173.248.140.111",
+    "method": "OPTIONS",
+    "headers": {
+      "Origin": "https://www.10-8video.com",
+      "Access-Control-Request-Method": "POST",
+      "Access-Control-Request-Headers": "content-type"
+    }
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/10-8_Player_2_Channel_Dual_SD_Card.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/10-8_Player_CF.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/10-8_Player_SD.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/10-8_Video_HDPlayer_WIN_8.23.09.14-ftp.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/10-8_Video_HD_Player.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/Firmware_Update_ver_13103001.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/dvr-JH8A323-1080P-E8-4G-Ept-T24031440.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/dvr-JS2-HD-E4-4G-Ept-T22101701.zip",
+    "method": "HEAD"
+  },
+  {
+    "url": "https://files.10-8video.com/Downloads/"
+  },
+  {
+    "url": "http://files.10-8video.com/Downloads/"
+  },
+  {
+    "url": "https://develop.10-8video.com/_next/static/chunks/app/page.js"
+  },
+  {
+    "url": "https://develop.10-8video.com/_next/static/chunks/app/layout.js"
+  }
+]

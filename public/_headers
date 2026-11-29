@@ -1,0 +1,67 @@
+# Security and caching headers.
+#
+# Audit item 7: the live site ships zero security headers and actively leaks its
+# stack ("X-Powered-By: Next.js" / ARR 3.0 / ASP.NET). This file is consumed by
+# Cloudflare Pages and Netlify as-is; on other hosts apply the same values at the
+# edge. The header set below is the whole point: nothing here is optional.
+
+/*
+  # Do not advertise the stack. The origin must also be configured to drop
+  # X-Powered-By; the empty value here is a belt-and-braces override.
+  X-Powered-By:
+  Server:
+
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+
+  # CSP.
+  #  - script-src keeps 'unsafe-inline' because Astro and the consent manager
+  #    emit small inline bootstrap scripts. Tighten to hashes or a nonce when
+  #    there is time; it is the one remaining soft spot here.
+  #  - gstatic is allowed because <model-viewer> pulls its Draco/KTX2 decoders
+  #    from Google's CDN. Self-host those and this entry can go.
+  #  - the tracker origins are listed so that consent-granted tags can load, but
+  #    no tag loads without consent (see src/components/Consent.astro).
+  #  - frame-ancestors 'none' is the real clickjacking control; X-Frame-Options
+  #    stays for old browsers.
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://snapshot.leadintel.io https://cdn.chatbase.co https://www.chatbase.co https://www.gstatic.com https://snap.licdn.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://px.ads.linkedin.com https://snap.licdn.com https://cdn.chatbase.co https://www.chatbase.co; media-src 'self'; connect-src 'self' https://services.10-8video.com https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://px.ads.linkedin.com https://snapshot.leadintel.io https://www.chatbase.co https://api.chatbase.co https://www.gstatic.com; frame-src https://td.doubleclick.net https://www.googletagmanager.com; manifest-src 'self'
+
+# Immutable build assets: safe to cache hard.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/brand/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/models/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/stills/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/vid/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/og/*
+  Cache-Control: public, max-age=604800
+
+/uploads/*
+  Cache-Control: public, max-age=604800
+
+# HTML: always revalidate so a content fix is live immediately.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/
+  Cache-Control: public, max-age=0, must-revalidate

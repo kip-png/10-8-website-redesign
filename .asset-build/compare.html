@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Barlow; src: url('file:///Users/johnny5/projects/10-8-video-redesign/site/public/fonts/barlow-400.ttf') format('truetype'); font-weight: 400; font-display: block; }
+  @font-face { font-family: Barlow; src: url('file:///Users/johnny5/projects/10-8-video-redesign/site/public/fonts/barlow-600.ttf') format('truetype'); font-weight: 600; font-display: block; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: Barlow, sans-serif;
+    background: #f5f6f8;
+    color: #18202a;
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    grid-template-rows: auto 1fr auto;
+    padding: 58px 64px 52px;
+    gap: 0 24px;
+  }
+  .brand { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; }
+  .brand img { height: 46px; width: auto; }
+  .kind { font-size: 15px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #1133da; text-align: right; }
+  .copy { align-self: center; max-width: 660px; padding-right: 12px; }
+  h1 {
+    font-size: 62px; font-weight: 600; line-height: 1.02; letter-spacing: -.035em; text-wrap: balance;
+  }
+  h1.long { font-size: 48px; }
+  .sub { margin-top: 26px; font-size: 23px; line-height: 1.4; color: #515d6a; max-width: 30ch; }
+  .art { align-self: center; border: 1px solid #c6cdd5; background: #adb2b6; height: 372px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .art img { width: 100%; height: 100%; object-fit: contain; }
+  .art.plain { border: 0; background: none; }
+  .foot { grid-column: 1 / -1; display: flex; align-items: baseline; justify-content: space-between; border-top: 1px solid #c6cdd5; padding-top: 24px; font-size: 19px; color: #515d6a; }
+  .foot strong { font-weight: 600; color: #18202a; }
+  .rule { width: 60px; height: 4px; background: #1133da; margin-bottom: 26px; }
+</style>
+</head>
+<body>
+  <div class="brand">
+    <img src="file:///Users/johnny5/projects/10-8-video-redesign/site/public/brand/10-8-color.svg" alt="10-8 Video">
+    <span class="kind">Comparison</span>
+  </div>
+
+  <div class="copy">
+    <div class="rule"></div>
+    <h1 class="">10-8 Video vs. Axon</h1>
+    <p class="sub">A side-by-side for smaller agencies.</p>
+  </div>
+
+  <div class="art plain"></div>
+
+  <div class="foot">
+    <span><strong>10-8 Video Systems, LLC</strong> · Law enforcement owned &amp; operated</span>
+    <span>1-931-297-2292 · 10-8video.com</span>
+  </div>
+</body>
+</html>

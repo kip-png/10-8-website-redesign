@@ -1,0 +1,3036 @@
+[
+ {
+  "route": "/",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "home-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 6,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3492,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "One system.\nEvery angle.",
+  "title": "Police In-Car Video & Body Camera Systems | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/products",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "products-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 3,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 4000,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "The Arsenal Ecosystem",
+  "title": "The Arsenal Ecosystem | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/products/arsenal-mk2-body-camera",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "products-arsenal-mk2-body-camera-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Products",
+   "Privacy Policy",
+   "Terms of Service"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 7,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 7020,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Arsenal MK2 Body Camera",
+  "title": "Arsenal MK2 Body Camera | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/products/arsenal-in-car",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "products-arsenal-in-car-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Products",
+   "Privacy Policy",
+   "Terms of Service"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 6,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 6863,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Arsenal In-Car Video System",
+  "title": "Arsenal In-Car Video System | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/compare/axon-alternative-for-small-agencies",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "compare-axon-alternative-for-small-agencies-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Compare",
+   "Privacy Policy",
+   "Terms of Service"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 7773,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "10-8 Video vs. Axon for Smaller Agencies",
+  "title": "10-8 Video vs. Axon for Smaller Agencies | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/why-no-contracts",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "why-no-contracts-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 3,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 8563,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "No Contracts. No Cloud Tax.",
+  "title": "No Contracts. No Cloud Tax. | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/support",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "support-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 3,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 2957,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Mission Critical Support",
+  "title": "Mission Critical Support | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/support/faqs",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "support-faqs-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Support",
+   "Privacy Policy",
+   "Terms of Service"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 2826,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Frequently Asked Questions",
+  "title": "Frequently Asked Questions | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/contact",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "contact-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 2111,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Contact 10-8 Video",
+  "title": "Contact 10-8 Video | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/order",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "order-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 2270,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Request a Tactical Quote",
+  "title": "Request a Tactical Quote | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/about",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "about-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 4,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 4833,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "The Witness That Never Blinks",
+  "title": "The Witness That Never Blinks | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/agency-deployments",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "agency-deployments-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3067,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Agency deployments",
+  "title": "Agency Deployments | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/agency-deployments/scottsboro-police-department-body-camera-deployment",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "agency-deployments-scottsboro-police-department-body-camera-deployment-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Deployments",
+   "Privacy Policy",
+   "Terms of Service"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 4227,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Scottsboro Police Department",
+  "title": "Scottsboro Police Department | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/blog",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "blog-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3918,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Field Notes",
+  "title": "Field Notes | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/blog/the-power-of-body-cameras-in-de-escalation",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "blog-the-power-of-body-cameras-in-de-escalation-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Field Notes",
+   "Privacy Policy",
+   "Terms of Service"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3904,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Revolutionizing Policing Tactics with 10-8 Video: The Power of Body Cameras in De-Escalation",
+  "title": "Revolutionizing Policing Tactics with 10-8 Video: The Power of Body Cameras in De-Escalation | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/testimonials",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "testimonials-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 14,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 6149,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Trusted By Thousands",
+  "title": "Trusted By Thousands | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/privacy",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "privacy-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 4028,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Privacy Policy",
+  "title": "Privacy Policy | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/does-not-exist",
+  "viewport": "desktop",
+  "width": 1440,
+  "file": "does-not-exist-desktop.png",
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "docClientWidth": 1440,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 88,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 241,
+    "visible": true
+   },
+   {
+    "txt": "Hardware",
+    "right": 689,
+    "visible": true
+   },
+   {
+    "txt": "Software",
+    "right": 804,
+    "visible": true
+   },
+   {
+    "txt": "Compare",
+    "right": 917,
+    "visible": true
+   },
+   {
+    "txt": "Support",
+    "right": 1024,
+    "visible": true
+   },
+   {
+    "txt": "Company",
+    "right": 1140,
+    "visible": true
+   },
+   {
+    "txt": "Get a quote\n\u2197",
+    "right": 1361,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": false,
+   "txt": "Menu +",
+   "right": 0
+  },
+  "visibleNavLinks": [
+   "Hardware",
+   "Software",
+   "Compare",
+   "Support",
+   "Company",
+   "Get a quote\n\u2197",
+   "All systems",
+   "In-Car Video System",
+   "MK2 Body Camera",
+   "Multi-Camera Coverag"
+  ],
+  "stickyBottom": {
+   "h": 217,
+   "top": 669,
+   "right": 534,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 1568,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "That page is not here.",
+  "title": "Page not found | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "home-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 6,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3482,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "One system.\nEvery angle.",
+  "title": "Police In-Car Video & Body Camera Systems | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/products",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "products-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 3,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3990,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "The Arsenal Ecosystem",
+  "title": "The Arsenal Ecosystem | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/products/arsenal-mk2-body-camera",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "products-arsenal-mk2-body-camera-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Products",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 7,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 7010,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Arsenal MK2 Body Camera",
+  "title": "Arsenal MK2 Body Camera | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/products/arsenal-in-car",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "products-arsenal-in-car-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Products",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 6,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 6853,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Arsenal In-Car Video System",
+  "title": "Arsenal In-Car Video System | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/compare/axon-alternative-for-small-agencies",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "compare-axon-alternative-for-small-agencies-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Compare",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 7763,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "10-8 Video vs. Axon for Smaller Agencies",
+  "title": "10-8 Video vs. Axon for Smaller Agencies | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/why-no-contracts",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "why-no-contracts-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 3,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 8553,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "No Contracts. No Cloud Tax.",
+  "title": "No Contracts. No Cloud Tax. | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/support",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "support-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 3,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 2947,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Mission Critical Support",
+  "title": "Mission Critical Support | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/support/faqs",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "support-faqs-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Support",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 2816,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Frequently Asked Questions",
+  "title": "Frequently Asked Questions | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/contact",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "contact-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 2101,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Contact 10-8 Video",
+  "title": "Contact 10-8 Video | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/order",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "order-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 2260,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Request a Tactical Quote",
+  "title": "Request a Tactical Quote | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/about",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "about-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 4,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 4823,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "The Witness That Never Blinks",
+  "title": "The Witness That Never Blinks | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/agency-deployments",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "agency-deployments-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3057,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Agency deployments",
+  "title": "Agency Deployments | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/agency-deployments/scottsboro-police-department-body-camera-deployment",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "agency-deployments-scottsboro-police-department-body-camera-deployment-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Deployments",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 4217,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Scottsboro Police Department",
+  "title": "Scottsboro Police Department | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/blog",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "blog-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3908,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Field Notes",
+  "title": "Field Notes | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/blog/the-power-of-body-cameras-in-de-escalation",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "blog-the-power-of-body-cameras-in-de-escalation-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Field Notes",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 3894,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Revolutionizing Policing Tactics with 10-8 Video: The Power of Body Cameras in De-Escalation",
+  "title": "Revolutionizing Policing Tactics with 10-8 Video: The Power of Body Cameras in De-Escalation | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/testimonials",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "testimonials-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 14,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 6139,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Trusted By Thousands",
+  "title": "Trusted By Thousands | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/privacy",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "privacy-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "Home",
+   "Privacy Policy",
+   "Terms of Service",
+   "Published coverage"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 4018,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "Privacy Policy",
+  "title": "Privacy Policy | 10-8 Video",
+  "status": "ok"
+ },
+ {
+  "route": "/does-not-exist",
+  "viewport": "mobile",
+  "width": 390,
+  "file": "does-not-exist-mobile.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "docClientWidth": 390,
+  "overflow": 0,
+  "htmlOverflowX": "clip",
+  "bodyOverflowX": "clip",
+  "offendersCount": 0,
+  "offenders": [],
+  "header": true,
+  "headerHeight": 78,
+  "headerControls": [
+   {
+    "txt": "10-8 Video home",
+    "right": 156,
+    "visible": true
+   },
+   {
+    "txt": "Menu +",
+    "right": 372,
+    "visible": true
+   }
+  ],
+  "headerControlsVisible": [
+   "10-8 Video home",
+   "Menu +"
+  ],
+  "headerControlsClipped": [],
+  "menuToggle": {
+   "tag": "button",
+   "cls": "menu-toggle",
+   "vis": true,
+   "txt": "Menu +",
+   "right": 372
+  },
+  "visibleNavLinks": [
+   "All systems",
+   "In-Car Video System",
+   "MK2 Body Camera",
+   "Multi-Camera Coverag",
+   "Agency Storage Serve",
+   "Downloads",
+   "Arsenal Command",
+   "No Monthly Fees",
+   "No Contracts",
+   "10-8 vs. Axon"
+  ],
+  "stickyBottom": {
+   "h": 229,
+   "top": 537,
+   "right": 380,
+   "text": "Cookies on this site We use first-party analytics to understand which ",
+   "overflowsRight": false,
+   "cls": "consent"
+  },
+  "footer": true,
+  "footerLinks": 24,
+  "imgTotal": 2,
+  "imgBroken": [],
+  "imgBrokenCount": 0,
+  "imgZeroSized": 0,
+  "bodyTextLen": 1558,
+  "bodyColor": "rgb(24, 32, 42)",
+  "bodyBg": "rgb(245, 246, 248)",
+  "h1": "That page is not here.",
+  "title": "Page not found | 10-8 Video",
+  "status": "ok"
+ }
+]
