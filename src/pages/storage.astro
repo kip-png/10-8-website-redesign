@@ -1,37 +1,24 @@
 ---
 import Shell from '../layouts/Shell.astro';
+import SceneFlight from '../components/SceneFlight.astro';
 ---
 
 <Shell
   title="Arsenal Agency Storage Server | 10-8 Video"
   description="Dedicated on-premise police evidence storage (6 TB to 60 TB+) with RAID redundancy, AES-256 encryption, UPS backup, and complete workstation hardware."
 >
-  <section class="cinema-hero">
-    <div class="cinema-hero__bg">
-      <img src="/10-8-website-redesign/stills/server.webp" alt="Arsenal on-premise evidence storage server" />
-    </div>
-    <div class="wrap cinema-hero__grid">
-      <div class="cinema-hero__copy">
-        <p class="eyebrow">03 · Agency Vault</p>
-        <h1>Your evidence.<br />Inside your walls.</h1>
-        <p class="lede">
-          A dedicated, near-silent tower server built specifically for 10-8 Video workflows. Sized
-          for your fleet and retention rules once, owned outright, with zero per-gigabyte cloud
-          invoices climbing every fiscal year.
-        </p>
-        <div class="tag-row">
-          <span class="tag">6 TB to 60 TB+ Usable</span>
-          <span class="tag">Hardware RAID</span>
-          <span class="tag">UPS Backup Included</span>
-          <span class="tag">AES-256 Encryption</span>
-        </div>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="#estimator">Estimate Your Storage ↓</a>
-          <a class="btn btn--ghost" href="/10-8-website-redesign/quote/">Request Server Quote ↗</a>
-        </div>
-      </div>
+  <SceneFlight
+    id='vault-flight'
+    chapter='03'
+    clip='/10-8-website-redesign/vid/server.mp4'
+    still='/10-8-website-redesign/stills/server.webp'
+    alt='Camera flight into the agency evidence room and the Arsenal storage server'
+    beats={[{ label: 'The vault', eyebrow: 'Agency vault', title: 'Your evidence.<br />Inside your walls.', body: 'A dedicated, near-silent server built for 10-8 Video footage. It sits in your building and you own it outright.', tags: ['On-premise', 'AES-256', 'Hardware RAID'] }, { label: 'Sized once', eyebrow: 'Sized for your retention rules', title: '6 to 60 TB+, sized once.', body: 'We size it to your fleet and how long you have to keep footage. Monitor, keyboard and UPS battery backup come in the box.', tags: ['6 to 60 TB+', 'UPS included', '27" monitor'] }, { label: 'Owned', eyebrow: 'No cloud meter running', title: 'No per-gigabyte bill. Ever.', body: 'Cloud storage invoices climb every budget year. A server you own does not.', primary: { label: 'Estimate your storage', href: '#estimator' }, secondary: { label: 'Request a server quote', href: '/10-8-website-redesign/quote/' } }]}
+  />
 
-      <div class="telemetry-strip" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+  <section class="after-flight flight-strip">
+    <div class="wrap">
+      <div class="telemetry-strip" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
         <div class="telemetry-cell">
           <strong>6 to 60 TB+</strong>
           <span>Expandable usable RAID storage</span>

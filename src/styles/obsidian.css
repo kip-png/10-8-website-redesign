@@ -779,3 +779,15 @@ body.sw-flight-passed .flight-shell .sw-scrollbar {
   html { scroll-behavior: auto; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
 }
+
+/* ---------- Inner-page flights: stat strip that glides up over the stage ---------- */
+.flight-strip { padding: clamp(28px, 4vw, 48px) 0; }
+.flight-strip .telemetry-strip { margin: 0; }
+@media (max-width: 860px) {
+  .flight-strip .telemetry-strip { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+
+.quote-hero__bg img { opacity: 0.34; object-position: center 40%; filter: saturate(0.9); }
+.quote-hero__bg::after { background:
+  linear-gradient(90deg, rgba(5,8,13,.97) 0%, rgba(5,8,13,.86) 45%, rgba(5,8,13,.6) 100%),
+  linear-gradient(180deg, rgba(5,8,13,.5) 0%, transparent 30%, rgba(5,8,13,1) 100%); }

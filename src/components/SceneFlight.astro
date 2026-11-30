@@ -1,0 +1,250 @@
+---
+/**
+ * SceneFlight: the home-page Scroll-World flythrough, packaged for inner pages.
+ * A bounded sticky stage (not viewport-fixed) whose camera footage is scrubbed by
+ * this section's own scroll progress, with Scroll-World style copy beats and a
+ * route rail. Two modes:
+ *   - clip:   one pre-rendered camera flight (mp4), scrubbed frame-accurately
+ *   - stills: a slow push through several stills, crossfaded (no video needed)
+ */
+export interface FlightBeat {
+  eyebrow: string;
+  title: string;
+  body?: string;
+  tags?: string[];
+  primary?: { label: string; href: string };
+  secondary?: { label: string; href: string };
+  label?: string; // route-rail label
+}
+interface Props {
+  id: string;
+  chapter: string;           // e.g. "01" (matches home flight numbering)
+  clip?: string;
+  still: string;             // poster / reduced-motion frame
+  stills?: string[];         // stills mode
+  alt: string;
+  beats: FlightBeat[];
+  runway?: number;           // viewport heights per beat
+  clipEnd?: number;          // stop scrubbing at this second (trim a shared clip's hand-off tail)
+  h1?: boolean;              // first beat title is the page's <h1>
+}
+const { id, chapter, clip, still, stills, alt, beats, runway = 0.95, h1 = true, clipEnd } = Astro.props;
+const frames = stills && stills.length ? stills : [still];
+const total = String(beats.length).padStart(2, '0');
+---
+
+<section
+  class="sf"
+  id={id}
+  data-sf
+  data-clip={clip || ''}
+  data-clip-end={clipEnd ?? ''}
+  data-mode={clip ? 'clip' : 'stills'}
+  style={`--sf-run:${beats.length * runway + 0.7}`}
+  aria-label={alt}
+>
+  <div class="sf__stage">
+    <div class="sf__media" aria-hidden="true">
+      {frames.map((src, i) => (
+        <img class="sf__still" data-sf-still={i} src={src} alt="" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" style={i === 0 ? 'opacity:1' : 'opacity:0'} />
+      ))}
+      {clip && <video class="sf__video" data-sf-video muted playsinline preload="none" poster={still}></video>}
+      <div class="sf__shade"></div>
+      <div class="sf__grain"></div>
+    </div>
+
+    <div class="sf__copylayer">
+      {beats.map((b, i) => (
+        <div class={`sf__copy${i === 0 ? ' is-on' : ''}`} data-sf-beat={i}>
+          <span class="sf__num">{chapter} · {String(i + 1).padStart(2, '0')} / {total}</span>
+          <span class="sf__eyebrow">{b.eyebrow}</span>
+          {i === 0 && h1 ? <h1 class="sf__title" set:html={b.title} /> : <h2 class="sf__title" set:html={b.title} />}
+          {b.body && <p class="sf__body">{b.body}</p>}
+          {b.tags && b.tags.length > 0 && (
+            <ul class="sf__tags">{b.tags.map((t) => <li>{t}</li>)}</ul>
+          )}
+          {(b.primary || b.secondary) && (
+            <div class="sf__cta">
+              {b.primary && <a class="sf__btn sf__btn--primary" href={b.primary.href}>{b.primary.label}</a>}
+              {b.secondary && <a class="sf__btn sf__btn--ghost" href={b.secondary.href}>{b.secondary.label}</a>}
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+
+    <nav class="sf__route" aria-label="Section chapters">
+      {beats.map((b, i) => (
+        <button type="button" class={`sf__dot${i === 0 ? ' is-active' : ''}`} data-sf-dot={i} aria-label={b.label || b.eyebrow}>
+          <i></i><span class="sf__label">{b.label || b.eyebrow}</span>
+        </button>
+      ))}
+    </nav>
+
+    <div class="sf__hint" data-sf-hint><i></i>Scroll</div>
+    <div class="sf__bar"><span data-sf-bar></span></div>
+  </div>
+</section>
+
+<style>
+  .sf { position: relative; height: calc(var(--sf-run) * 100vh); background: #05080d; }
+  .sf__stage { position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: hidden; }
+  .sf__media { position: absolute; inset: 0; }
+  .sf__still, .sf__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; will-change: transform, opacity; }
+  .sf__still { transition: opacity .2s linear; }
+  .sf__video { opacity: 0; transition: opacity .35s ease; }
+  .sf.is-playing .sf__video { opacity: 1; }
+  .sf__shade { position: absolute; inset: 0; pointer-events: none; background:
+      linear-gradient(90deg, rgba(5,8,13,.97) 0%, rgba(5,8,13,.84) 28%, rgba(5,8,13,.38) 56%, transparent 78%, rgba(2,7,12,.18) 100%),
+      linear-gradient(180deg, rgba(5,8,13,.72) 0%, transparent 22%, transparent 72%, rgba(5,8,13,.96) 100%); }
+  .sf__grain { position: absolute; inset: 0; pointer-events: none; opacity: .05; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+  .sf__copylayer { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+  .sf__copy { position: absolute; left: var(--edge); top: 54%; width: min(44vw, 560px); opacity: 0; transform: translateY(calc(-50% + 26px)); transition: opacity .5s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .sf__copy.is-on { opacity: 1; transform: translateY(-50%); pointer-events: auto; }
+  .sf__num { font-family: ui-monospace, Menlo, monospace; font-size: .74rem; letter-spacing: .12em; color: #71879b; }
+  .sf__eyebrow { display: block; margin-top: 18px; font-weight: 700; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: #54bcff; }
+  .sf__title { font-weight: 700; color: var(--ink); font-size: clamp(2.3rem, 4.6vw, 4rem); line-height: 1.0; margin: 12px 0 0; letter-spacing: -.045em; text-wrap: balance; text-shadow: 0 2px 22px rgba(5,8,13,.7); }
+  .sf__body { margin: 18px 0 0; font-size: clamp(1rem, 1.25vw, 1.15rem); line-height: 1.55; color: #b9c7d5; max-width: 44ch; text-shadow: 0 2px 18px rgba(0,0,0,.75); }
+  .sf__tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; padding: 0; }
+  .sf__tags li { font-size: .82rem; font-weight: 600; color: #a9dcfb; padding: 7px 14px; border-radius: 999px; background: rgba(40,152,221,.12); border: 1px solid rgba(86,188,246,.30); backdrop-filter: blur(6px); }
+  .sf__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .sf__btn { text-decoration: none; font-weight: 600; font-size: .95rem; padding: 13px 24px; border-radius: 999px; transition: transform .2s; }
+  .sf__btn:hover { transform: translateY(-2px); }
+  .sf__btn--primary { color: #04101a; background: #e9f6ff; }
+  .sf__btn--ghost { color: #d5e8f5; border: 1.5px solid rgba(206,233,248,.34); }
+
+  .sf__route { position: absolute; right: clamp(14px, 2.4vw, 30px); top: 50%; z-index: 4; transform: translateY(-50%); display: flex; flex-direction: column; gap: 22px; padding: 18px 10px; }
+  .sf__route::before { content: ""; position: absolute; left: 50%; top: 22px; bottom: 22px; width: 2px; transform: translateX(-50%); background: #239ae4; opacity: .34; }
+  .sf__dot { position: relative; border: 0; background: transparent; cursor: pointer; width: 14px; height: 14px; display: grid; place-items: center; padding: 0; }
+  .sf__dot i { width: 9px; height: 9px; border-radius: 50%; background: rgba(65,171,232,.44); transition: transform .3s, background .3s, box-shadow .3s; }
+  .sf__dot:hover i { transform: scale(1.25); background: #53bdff; }
+  .sf__dot.is-active i { background: #53bdff; transform: scale(1.4); box-shadow: 0 0 0 5px rgba(75,185,246,.22); }
+  .sf__label { position: absolute; right: 24px; top: 50%; transform: translateY(-50%) translateX(6px); white-space: nowrap; font-size: .78rem; font-weight: 600; color: #dbeaf5; background: rgba(8,20,31,.86); padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(117,191,244,.22); opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; }
+  .sf__dot:hover .sf__label, .sf__dot.is-active .sf__label { opacity: 1; transform: translateY(-50%) translateX(0); }
+
+  .sf__hint { position: absolute; left: 50%; bottom: 26px; z-index: 4; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: #8ea5b7; transition: opacity .3s; }
+  .sf__hint i { width: 22px; height: 34px; border-radius: 12px; border: 2px solid rgba(194,220,236,.36); position: relative; }
+  .sf__hint i::after { content: ""; position: absolute; left: 50%; top: 7px; width: 4px; height: 7px; border-radius: 2px; background: #54bcff; transform: translateX(-50%); animation: sfwheel 1.7s ease-in-out infinite; }
+  @keyframes sfwheel { 0% { opacity: 0; top: 6px } 40% { opacity: 1 } 100% { opacity: 0; top: 17px } }
+  .sf.is-moving .sf__hint { opacity: 0; }
+  .sf__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; z-index: 4; background: rgba(82,185,255,.12); }
+  .sf__bar span { display: block; height: 100%; width: 100%; transform-origin: 0 50%; transform: scaleX(0); background: #52b9ff; }
+
+  @media (max-width: 860px) {
+    .sf__shade { background: linear-gradient(0deg, rgba(5,8,13,.98) 6%, rgba(5,8,13,.72) 44%, rgba(5,8,13,.15) 72%, rgba(5,8,13,.55) 100%); }
+    .sf__still, .sf__video { object-position: center 46%; }
+    .sf__copy { left: 18px; right: 18px; width: auto; top: auto; bottom: calc(clamp(56px, 12dvh, 110px) + env(safe-area-inset-bottom)); transform: translateY(22px); }
+    .sf__copy.is-on { transform: none; }
+    .sf__title { font-size: clamp(2rem, 8.4vw, 2.8rem); }
+    .sf__body { font-size: 1rem; max-width: none; }
+    .sf__route { right: 6px; gap: 16px; }
+    .sf__label { display: none; }
+    .sf__hint { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sf__copy { transition: opacity .2s linear; }
+  }
+</style>
+
+<script>
+  const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const saveData = (navigator as any).connection?.saveData === true;
+
+  function mount(root: HTMLElement) {
+    const beats = Array.from(root.querySelectorAll<HTMLElement>('[data-sf-beat]'));
+    const dots = Array.from(root.querySelectorAll<HTMLElement>('[data-sf-dot]'));
+    const stills = Array.from(root.querySelectorAll<HTMLImageElement>('[data-sf-still]'));
+    const video = root.querySelector<HTMLVideoElement>('[data-sf-video]');
+    const bar = root.querySelector<HTMLElement>('[data-sf-bar]')!;
+    const N = beats.length;
+    let target = 0, prog = 0, active = -1, ready = false, seeking = false, want = 0;
+
+    // ----- clip mode: fetch as Blob so every host is seekable, then scrub -----
+    if (video && root.dataset.clip && !reduce && !saveData) {
+      const load = () => fetch(root.dataset.clip!).then((r) => (r.ok ? r.blob() : Promise.reject(r.status))).then((blob) => {
+        video.src = URL.createObjectURL(blob);
+        video.addEventListener('loadeddata', () => {
+          ready = true;
+          video.currentTime = 0.001;
+          root.classList.add('is-playing');
+        }, { once: true });
+        video.addEventListener('seeked', () => {
+          seeking = false;
+          if (Math.abs(video.currentTime - want) > 1 / 48) seek(want);
+        });
+        video.load();
+      }).catch(() => { /* keep the still */ });
+      const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: '400px 0px' });
+      io.observe(root);
+      // iOS: a muted video that was never played will not paint seeked frames
+      window.addEventListener('touchstart', () => { video.play().then(() => video.pause()).catch(() => {}); }, { once: true, passive: true });
+    }
+    function seek(t: number) {
+      if (!video || !ready) return;
+      want = t;
+      if (seeking) return;
+      seeking = true;
+      try { (video as any).fastSeek && Math.abs(video.currentTime - t) > 1.5 ? (video as any).fastSeek(t) : (video.currentTime = t); } catch { seeking = false; }
+    }
+
+    function measure() {
+      const r = root.getBoundingClientRect();
+      const span = root.offsetHeight - window.innerHeight;
+      target = clamp(-r.top / Math.max(1, span));
+      root.classList.toggle('is-moving', target > 0.02);
+    }
+    window.addEventListener('scroll', measure, { passive: true });
+    window.addEventListener('resize', measure);
+    measure();
+    prog = target;
+
+    dots.forEach((d, i) => d.addEventListener('click', () => {
+      const span = root.offsetHeight - window.innerHeight;
+      const top = root.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top: top + span * ((i + 0.45) / N), behavior: reduce ? 'auto' : 'smooth' });
+    }));
+
+    function tick() {
+      requestAnimationFrame(tick);
+      const r = root.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) return;
+      prog += (target - prog) * (reduce ? 1 : 0.14);
+      if (Math.abs(target - prog) < 0.0004) prog = target;
+
+      // footage
+      if (video && ready) {
+        const d = Math.min(video.duration || 8, Number(root.dataset.clipEnd) || Infinity);
+        seek(clamp(prog, 0, 0.999) * (d - 0.05));
+      }
+      if (stills.length > 1) {
+        const f = prog * (stills.length - 1);
+        stills.forEach((s, i) => {
+          const o = clamp(1 - Math.abs(f - i) * 1.4);
+          s.style.opacity = o.toFixed(3);
+          s.style.transform = `scale(${(1.04 + 0.1 * clamp(f - i + 0.5)).toFixed(4)})`;
+        });
+      } else if (stills[0] && !(video && ready)) {
+        stills[0].style.transform = `scale(${(1.02 + prog * 0.12).toFixed(4)})`;
+      }
+
+      // copy beats
+      const a = Math.min(N - 1, Math.floor(prog * N * 0.999));
+      if (a !== active) {
+        active = a;
+        beats.forEach((b, i) => b.classList.toggle('is-on', i === a));
+        dots.forEach((d, i) => d.classList.toggle('is-active', i === a));
+      }
+      bar.style.transform = `scaleX(${prog.toFixed(4)})`;
+    }
+    requestAnimationFrame(tick);
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-sf]').forEach((el) => {
+    if (el.dataset.wired) return;
+    el.dataset.wired = '1';
+    mount(el);
+  });
+</script>

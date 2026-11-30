@@ -1,5 +1,6 @@
 ---
 import Shell from '../layouts/Shell.astro';
+import SceneFlight from '../components/SceneFlight.astro';
 import Stage3D, { type StageItem } from '../components/Stage3D.astro';
 
 const vehicleItems: StageItem[] = [
@@ -42,32 +43,18 @@ const vehicleItems: StageItem[] = [
   title="Arsenal In-Car Video System | 10-8 Video"
   description="Multi-channel 1080p police in-car MDVR with 60-second pre-event buffer, 8 automatic triggers, solid-state storage, and automatic Wi-Fi offload."
 >
-  <section class="cinema-hero">
-    <div class="cinema-hero__bg">
-      <img src="/10-8-website-redesign/stills/dvr.webp" alt="Arsenal in-car video system mounted in patrol cruiser" />
-    </div>
-    <div class="wrap cinema-hero__grid">
-      <div class="cinema-hero__copy">
-        <p class="eyebrow">01 · Vehicle Capture</p>
-        <h1>Arsenal In-Car<br />Video System.</h1>
-        <p class="lede">
-          Four synchronized 1080p channels, solid-state Mil-Spec hardware, and automatic station
-          Wi-Fi offload. Engineered to capture probable cause before the officer even touches a
-          switch.
-        </p>
-        <div class="tag-row">
-          <span class="tag">Up to 4x 1080p AHD</span>
-          <span class="tag">60s Pre-Event Buffer</span>
-          <span class="tag">8 Auto Triggers</span>
-          <span class="tag">AES-256 + FIPS 140-2</span>
-        </div>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="/10-8-website-redesign/quote/">Quote Your Fleet ↗</a>
-          <a class="btn btn--ghost" href="#in-car-3d">Inspect Hardware in 3D ↓</a>
-        </div>
-      </div>
+  <SceneFlight
+    id='incar-flight'
+    chapter='01'
+    clip='/10-8-website-redesign/vid/dvr.mp4'
+    still='/10-8-website-redesign/stills/dvr.webp'
+    alt='Camera flight into a patrol car fitted with the Arsenal in-car video system'
+    beats={[{ label: 'The system', eyebrow: 'In-car capture', title: 'Arsenal In-Car<br />Video System.', body: 'Up to four synchronized 1080p cameras on one solid-state recorder that lives in the trunk and records every stop.', tags: ['Up to 4x 1080p', 'Solid-state', 'AES-256'] }, { label: 'Auto record', eyebrow: 'Before anyone reaches for a switch', title: 'It was already recording.', body: 'A 60-second pre-event buffer and eight automatic triggers mean the moment that matters is on the record, even if the officer never touches a button.', tags: ['60s pre-event buffer', '8 auto triggers'] }, { label: 'Offload', eyebrow: 'Back at the station', title: 'The footage walks itself inside.', body: 'When the car pulls in, video offloads over station Wi-Fi on its own. No cards to pull, no laptops to dock.', primary: { label: 'Quote your fleet', href: '/10-8-website-redesign/quote/' }, secondary: { label: 'Inspect the hardware', href: '#in-car-3d' } }]}
+  />
 
-      <div class="telemetry-strip" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+  <section class="after-flight flight-strip">
+    <div class="wrap">
+      <div class="telemetry-strip" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
         <div class="telemetry-cell">
           <strong>-40°F to 176°F</strong>
           <span>Tested operating thermal range</span>

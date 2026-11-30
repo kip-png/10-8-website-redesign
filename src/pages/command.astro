@@ -1,5 +1,6 @@
 ---
 import Shell from '../layouts/Shell.astro';
+import SceneFlight from '../components/SceneFlight.astro';
 
 const stages = [
   { num: '01', title: 'Capture', body: 'In-car and body-worn cameras stamp every clip with officer ID, vehicle ID, timestamp, and activation trigger.' },
@@ -17,24 +18,18 @@ const stages = [
   title="Arsenal Command Evidence Software | 10-8 Video"
   description="Agency-controlled digital evidence software: ingest, hash verification, review, audit logging, and courtroom export included free with supported hardware, plus optional Pro workflows."
 >
-  <section class="cinema-hero grid-atmosphere" style="min-height: 66vh;">
-    <div class="wrap cinema-hero__grid">
-      <div class="cinema-hero__copy">
-        <p class="eyebrow">04 · Evidence Platform</p>
-        <img src="/10-8-website-redesign/brand/arsenal-dark.svg" width="320" height="76" alt="Arsenal" style="margin-bottom: 22px;" />
-        <h1>Everything after<br />the recording stops.</h1>
-        <p class="lede">
-          Arsenal Command turns raw shift video into courtroom-ready evidence under your own roof.
-          Core ingest, search, audit logging, and export ship included with supported 10-8 hardware
-          at zero monthly fee.
-        </p>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="/10-8-website-redesign/quote/">Request a Demo &amp; Quote ↗</a>
-          <a class="btn btn--ghost" href="#tiers">Compare Free vs. Pro ↓</a>
-        </div>
-      </div>
+  <SceneFlight
+    id='command-flight'
+    chapter='04'
+    stills={['/10-8-website-redesign/stills/dvr.webp', '/10-8-website-redesign/stills/mk2.webp', '/10-8-website-redesign/stills/server.webp']}
+    still='/10-8-website-redesign/stills/dvr.webp'
+    alt='Footage from the car, the officer and the agency vault coming together in Arsenal Command'
+    beats={[{ label: 'The platform', eyebrow: 'Evidence platform', title: 'Everything after<br />the recording stops.', body: 'Arsenal Command turns raw shift video into evidence you can search, track and hand to a prosecutor, all under your own roof.', tags: ['Ingest', 'Search', 'Audit log', 'Export'] }, { label: 'One place', eyebrow: 'Car, camera and vault', title: 'Every source lands in one place.', body: 'In-car video, body camera footage and the agency server feed one library, so finding a stop means one search instead of three systems.' }, { label: 'Free or Pro', eyebrow: 'Priced like you own it', title: '$0 for the core. Pro if you want it.', body: 'Core Command ships free with supported 10-8 hardware. Pro is $35 per officer a month for 1 to 15 officers, $32 for 16 to 30. Cancel Pro and you stay on Free.', primary: { label: 'Compare Free vs. Pro', href: '#tiers' }, secondary: { label: 'Request a demo', href: '/10-8-website-redesign/quote/' } }]}
+  />
 
-      <div class="telemetry-strip" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+  <section class="after-flight flight-strip">
+    <div class="wrap">
+      <div class="telemetry-strip" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
         <div class="telemetry-cell">
           <strong>$0 / mo</strong>
           <span>Core platform with hardware</span>

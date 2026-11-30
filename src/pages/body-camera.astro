@@ -1,5 +1,6 @@
 ---
 import Shell from '../layouts/Shell.astro';
+import SceneFlight from '../components/SceneFlight.astro';
 import Stage3D, { type StageItem } from '../components/Stage3D.astro';
 
 const mk2Items: StageItem[] = [
@@ -26,32 +27,19 @@ const mk2Items: StageItem[] = [
   title="Arsenal MK2 Body Camera | 10-8 Video"
   description="Rugged police body camera with 12+ hour hot-swappable power, Fight Mode physical slider, built-in field review screen, and zero mandatory monthly fees."
 >
-  <section class="cinema-hero">
-    <div class="cinema-hero__bg">
-      <img src="/10-8-website-redesign/stills/mk2.webp" alt="Arsenal MK2 police body camera in field conditions" />
-    </div>
-    <div class="wrap cinema-hero__grid">
-      <div class="cinema-hero__copy">
-        <p class="eyebrow">02 · Officer Worn</p>
-        <h1>Arsenal MK2<br />Body Camera.</h1>
-        <p class="lede">
-          Designed around the reality of patrol: hot-swappable shift power, an unmistakable
-          physical Fight Mode slider, built-in field playback, and automatic remote activation from
-          any patrol car light switch.
-        </p>
-        <div class="tag-row">
-          <span class="tag">12+ Hr Hot-Swap Battery</span>
-          <span class="tag">Fight Mode Slider</span>
-          <span class="tag">Built-In Review Screen</span>
-          <span class="tag">Zero Monthly Fees</span>
-        </div>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="/10-8-website-redesign/quote/">Quote MK2 Units ↗</a>
-          <a class="btn btn--ghost" href="#mk2-3d">Inspect MK2 in 3D ↓</a>
-        </div>
-      </div>
+  <SceneFlight
+    id='mk2-flight'
+    chapter='02'
+    clip='/10-8-website-redesign/vid/mk2.mp4'
+    clipEnd={6.8}
+    still='/10-8-website-redesign/stills/mk2.webp'
+    alt='Camera flight toward an officer wearing the Arsenal MK2 body camera'
+    beats={[{ label: 'The camera', eyebrow: 'Officer worn', title: 'Arsenal MK2<br />Body Camera.', body: 'Built around the reality of patrol: rain, low light, long shifts and calls that go sideways fast.', tags: ['140° stabilized', 'IP65', 'Built-in screen'] }, { label: 'Full shift', eyebrow: 'Shift power', title: 'Twelve hours. Then swap and keep going.', body: 'A 12+ hour battery that swaps hot, so a double shift never means a dead camera halfway through.', tags: ['12+ hr battery', 'Hot-swap'] }, { label: 'Control', eyebrow: 'Hands on, not eyes on', title: 'Fight Mode is a switch, not a menu.', body: 'A physical slider the officer can find by feel, plus an optional kit that starts recording when the patrol car lights come on.', primary: { label: 'Quote MK2 units', href: '/10-8-website-redesign/quote/' }, secondary: { label: 'Inspect in 3D', href: '#mk2-3d' } }]}
+  />
 
-      <div class="telemetry-strip" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+  <section class="after-flight flight-strip">
+    <div class="wrap">
+      <div class="telemetry-strip" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
         <div class="telemetry-cell">
           <strong>140°</strong>
           <span>Ultra-wide stabilized FOV</span>
