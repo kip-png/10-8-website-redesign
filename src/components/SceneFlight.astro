@@ -38,6 +38,7 @@ const total = String(beats.length).padStart(2, '0');
   id={id}
   data-sf
   data-clip={clip || ''}
+  data-clip-mobile={clip ? clip.replace(/\.mp4$/, '-m.mp4') : ''}
   data-clip-end={clipEnd ?? ''}
   data-mode={clip ? 'clip' : 'stills'}
   style={`--sf-run:${beats.length * runway + 0.7}`}
@@ -164,7 +165,9 @@ const total = String(beats.length).padStart(2, '0');
 
     // ----- clip mode: fetch as Blob so every host is seekable, then scrub -----
     if (video && root.dataset.clip && !reduce && !saveData) {
-      const load = () => fetch(root.dataset.clip!).then((r) => (r.ok ? r.blob() : Promise.reject(r.status))).then((blob) => {
+      const small = window.matchMedia('(max-width: 860px)').matches;
+      const src = (small && root.dataset.clipMobile) || root.dataset.clip!;
+      const load = () => fetch(src).then((r) => (r.ok ? r.blob() : Promise.reject(r.status))).then((blob) => {
         video.src = URL.createObjectURL(blob);
         video.addEventListener('loadeddata', () => {
           ready = true;

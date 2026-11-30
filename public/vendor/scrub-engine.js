@@ -240,9 +240,12 @@ function mountScrollWorld(container, config) {
       const pr = clamp((y - seg.start) / (seg.end - seg.start), 0, 1);
       const before = y < seg.start, after = y > seg.end;
       let cop;
-      if (i === 0) cop = after ? 0 : smooth(1 - pr / 0.62);            // greets on landing
-      else if (i === N - 1) cop = before ? 0 : smooth(pr / 0.4);       // holds CTA at the end
-      else cop = (before || after) ? 0 : smooth(1 - Math.abs(pr - 0.5) / 0.5);
+      // plateau copy: hold each headline at full strength for most of its scene,
+      // so there is never a long dark stretch with nothing on screen
+      const H = (config.copyEdge != null) ? config.copyEdge : 0.16;
+      if (i === 0) cop = after ? 0 : smooth((1 - pr) / H);                       // greets on landing, holds
+      else if (i === N - 1) cop = before ? 0 : smooth(pr / H);                    // holds CTA at the end
+      else cop = (before || after) ? 0 : smooth(Math.min(pr, 1 - pr) / H);
       const c = copies[i];
       c.style.opacity = cop;
       c.style.transform = reduce ? 'none' : `translateY(${(0.5 - pr) * 4}vh)`;
